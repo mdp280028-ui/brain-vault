@@ -1,7 +1,7 @@
 ---
 asset: btc
-last_updated: 2026-11-20
-row_count: 153
+last_updated: 2026-11-29
+row_count: 155
 ---
 
 # BTC outlook history (Casper)
@@ -163,3 +163,5 @@ Append-only. Newest entries at bottom.
 | 2026-11-19 | months | ↑ | 2 | Bitcoin is chopping near 62K with the analyst expecting a sweep of Saturday's low (~61.9K) and possibly a drop toward 54K, while he stays a long-term spot buyer on new macro lows (targets below 40K... | FdmdW1Ack_g | /Users/mmm2/brain/channels/casper/briefs/2026-11-19_FdmdW1Ack_g.md |
 | 2026-11-19 | weeks | ↓ | 3 | Bitcoin is chopping near 62K with the analyst expecting a sweep of Saturday's low (~61.9K) and possibly a drop toward 54K, while he stays a long-term spot buyer on new macro lows (targets below 40K... | FdmdW1Ack_g | /Users/mmm2/brain/channels/casper/briefs/2026-11-19_FdmdW1Ack_g.md |
 | 2026-11-19 | days | ↓ | 3 | Bitcoin is chopping near 62K with the analyst expecting a sweep of Saturday's low (~61.9K) and possibly a drop toward 54K, while he stays a long-term spot buyer on new macro lows (targets below 40K... | FdmdW1Ack_g | /Users/mmm2/brain/channels/casper/briefs/2026-11-19_FdmdW1Ack_g.md |
+| 2026-11-29 | months | ↑ | 4 | Bitcoin is about 52% below its ~$126K all-time high and the analyst says this could be the bottom, but he is preparing for a deeper capitulation toward $50K or the 30Ks, where he plans to buy aggre... | B7hGBf8QI-Q | /Users/mmm2/brain/channels/casper/briefs/2026-11-29_B7hGBf8QI-Q.md |
+| 2026-11-29 | weeks | ↓ | 2 | Bitcoin is about 52% below its ~$126K all-time high and the analyst says this could be the bottom, but he is preparing for a deeper capitulation toward $50K or the 30Ks, where he plans to buy aggre... | B7hGBf8QI-Q | /Users/mmm2/brain/channels/casper/briefs/2026-11-29_B7hGBf8QI-Q.md |
