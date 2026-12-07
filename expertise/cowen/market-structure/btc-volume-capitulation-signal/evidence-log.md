@@ -1,8 +1,8 @@
 ---
 topic_slug: btc-volume-capitulation-signal
 group: market-structure
-last_updated: 2026-11-24
-entry_count: 6
+last_updated: 2026-12-04
+entry_count: 7
 ---
 
 # Evidence log: Btc Volume Capitulation Signal
@@ -20,3 +20,5 @@ Append-only. Newest entries at bottom.
 - 2026-10-30 (g2MQiby7_qY): Cowen says historical bear-market lows came with a massive volume spike and this one has had none, while noting a price-based capitulation below the realized price has happened in every midterm-year Q4. He guesses Bitcoin eventually drops toward the realized price or the rainbow chart, and calls a fast FTX-style capitulation before the midterms and a post-midterm final low equally likely. "this bare market, there hasn't been any spikes in volume, right? It's just been trending down." [1:03:25]
 
 - 2026-11-24 (L62dFZxfjEk): The brief does not discuss weekly volume spikes directly, but it treats the Q4 midterm-year lower low as normal and argues against calling a bottom, since Bitcoin historically falls below the realized price (~$53K), bottoms after metals, and shows no whale accumulation (index about 0.1 now vs. 0.7–0.9 at past lows). Cowen says "the realized price is what Bitcoin has historically fallen below" [09:14], and that the window of weakness may stay open, with a bottom more plausible in 2027.
+
+- 2026-12-04 (RXdyoj1V_mA): Cowen says his whale activity index has risen to about 0.6, versus about 0.9 near the 2014–15, 2018 and 2022 four-year lows, and that it hit 0.7 in February without being the bottom. He wants a high index, high trading volume and a four-year-cycle low to line up, and notes that past lows came on volume spikes and volume is now starting to rise. He frames this as Bitcoin possibly nearing capitulation rather than a confirmed bottom: "This does not mean that we have reached rock bottom." [09:46]

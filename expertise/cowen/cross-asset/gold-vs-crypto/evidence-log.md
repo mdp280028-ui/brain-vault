@@ -1,8 +1,8 @@
 ---
 topic_slug: gold-vs-crypto
 group: cross-asset
-last_updated: 2026-08-05
-entry_count: 9
+last_updated: 2026-12-04
+entry_count: 10
 ---
 
 # Evidence log: Gold vs Crypto
@@ -26,3 +26,5 @@ Append-only. Newest entries at bottom.
 - 2026-07-22 (ylHfYEFDGs0): Cowen reiterates his base case that gold's midterm-year low will land between July and October 2026, comparing 2026's year-to-date ROI directly against 2022's trajectory and noting gold is at exactly the same point in the cycle now, "It just feels worse this time because we came from more elevated levels, but this is where gold was." Averaging the 2018 (mid-August) and 2022 (late-September) midterm-year bottoms, he lands on an August-September window as the current best estimate: "we're right at the average of the last two midterm years. And on average, they bottomed in the August to September time frame."
 
 - 2026-08-05 (mo9PUWbEJ-4): Cowen reiterates that gold's ~30% correction is normal midterm-year weakness, not a bull-market top, pointing to 2026's YTD ROI tracking almost identically to 2022 and similarly to 2018 — both years relieved around this point before one more later dip — and averaging all midterm years puts gold's typical bottom in early July, framing a June-October window. He now describes gold as in a "massive consolidation period" resembling 2022's move-up/consolidate pattern, expects a near-term bounce, and says renewed weakness would likely front-run (and bottom before) a stock correction he doesn't expect until "probably sometime in late September," with gold projected to rise ~13% on average through the 2027 pre-election year. Quote: [07:16] "if the bull market's intact,"
+
+- 2026-12-04 (RXdyoj1V_mA): Cowen compares Bitcoin with silver, noting both rose by a similar amount last cycle (silver $17 to $120, Bitcoin $15.5K to $126K). He says silver and gold already made a February low, a summer low, a failed support hold and then a sharp drop, and that Bitcoin is now following that path. He pairs this with a whale activity index near 0.6, short of the ~0.9 seen near past four-year lows, so he doesn't call the bottom. In his words: "Silver shows" [16:20] "you what Bitcoin will do. And now Bitcoin is" [16:23] doing it.
