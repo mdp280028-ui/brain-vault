@@ -1,8 +1,8 @@
 ---
 topic_slug: btc-asymmetric-quantile-model
 group: market-structure
-last_updated: 2026-07-30
-brief_count: 6
+last_updated: 2026-12-06
+brief_count: 7
 ---
 
 # Btc Asymmetric Quantile Model
@@ -11,19 +11,20 @@ Auto-created topic. Seed description pending operator review. Slug-as-words: btc
 
 ## Current Thesis
 
-Cowen's asymmetric tail curvature quantile model fits Bitcoin's lower and upper price tails with mathematically distinct curvature, superseding his earlier regression rainbow and non-rigorous quantile attempts. As of late June 2026, BTC had crossed below Q1 (~$62K), placing it in the historical dislocation zone with conditional bear-case floors mapped at ~$58K, ~$52K, ~$48K, and ~$40K, with the realized price (~$53–54K) standing as the model's primary unmet condition for cycle-bottom confirmation. Neither the July 9 nor July 30 streams directly revisited the quantile model itself; instead the panels have leaned on adjacent indicators — on-chain bottom signals in July 9's case, and macro/Fed-driven seasonality (rate-hike risk, midterm-year correction pattern) in the July 30 stream — to argue for a probable Q4 2026 cycle-bottom timing, which is directionally consistent with the quantile model's dislocation-zone thesis but not a restatement of it. Cowen's base case of an eventual test of the deeper analog floors (~$52K, ~$48K) remains uncontradicted and is now reinforced by the panel's explicit lean toward a further correction before a Q4 bottom.
+Cowen's asymmetric tail curvature quantile model fits Bitcoin's lower and upper price tails with mathematically distinct curvature, superseding his earlier regression rainbow and non-rigorous quantile attempts. BTC crossed below Q1 (~$62K) in June 2026, and the model's conditional bear-case floors (~$58K, ~$52K, ~$48K, ~$40K) have since been tested: by early December BTC trades near $46K, below the ~$48K analog and the realized price (~$53–54K), which satisfies the long-flagged unmet bear-market condition. The December 6 video does not revisit the quantile model directly. It relies on adjacent indicators (on-chain risk below 0.1, whale activity at past capitulation levels) to argue that a drawn-out bottoming process is under way, and it advises DCA-ing down the risk levels over calling the low. This is consistent with the model's deeper-floor thesis, though the ~$40K floor remains an open downside target and Cowen says price could go lower.
 
 ## Key Evidence
 
-- Bitcoin crossed below Q1 (1st percentile floor, ~$62K) during the June 2026 stream, confirming a live Q1 dislocation event consistent with historical precedents (prior)
-- The four historical Q1 dislocation analogs map to today's conditional bear-case floors: ~$58K (FTX-crash equivalent), ~$52K (March 2020 equivalent), ~$48K (August 2015 analog), ~$40K (balance price ~$38.65K) (prior)
-- The realized price (~$53–54K) sits inside the Q1 dislocation floor sequence and has not been breached; Cowen explicitly flagged this as an unmet bear market condition as of June 22 (prior)
-- Time between Q1 dislocation events: ~238 weeks (2015→2020), ~139 weeks (2020→2022); at ~185 weeks since 2022, a late-2026 Q1 dislocation falls within historical range (prior)
-- Adjacent bottom-signal indicators (>50% of on-chain supply held at a loss, 17-year-low monthly RSI, ~1.5 SD on-chain valuation Z-score, price on the cusp of the 200-week SMA) were cited as having fired, complementing but not extending the quantile model's dislocation-zone read (prior)
-- Panel (Ben) now frames a likely Fed rate hike and midterm-year seasonality as the probable trigger for a further correction into a Q4 2026 bottom, estimating under 50% odds the bottom is already in — consistent with the quantile model's still-unmet deeper floors (q2QLLihl6cc)
+- Bitcoin crossed below Q1 (~$62K) in June 2026, confirming a live Q1 dislocation event consistent with historical precedents (prior)
+- The four historical Q1 dislocation analogs map to conditional bear-case floors: ~$58K (FTX-crash equivalent), ~$52K (March 2020 equivalent), ~$48K (August 2015 analog), ~$40K (balance price ~$38.65K) (prior)
+- The realized price (~$53–54K) was flagged through June as an unmet bear-market condition; by December BTC (~$46K) is trading below it (prior; oGzMA9J2Qr0)
+- Time between Q1 dislocation events: ~238 weeks (2015→2020), ~139 weeks (2020→2022); ~185 weeks since 2022 puts a late-2026 dislocation within historical range (prior)
+- On-chain risk at ~0.09 (dip to ~0.079), below the 0.1 level that has usually marked the start of bottoming, and whale activity at levels near past four-year lows, complement the model's dislocation-zone read without extending it (oGzMA9J2Qr0)
+- Risk 0.25 maps to ~$40K and risk 0.2 to ~$36K, with Cowen saying price could even reach the 20-somethings, so deeper floors stay live (oGzMA9J2Qr0)
 
 ## Recent Updates
 
+- 2026-12-06 (oGzMA9J2Qr0): No direct discussion of the quantile model; Cowen says BTC (~$46K) is in a drawn-out bottoming process, citing on-chain risk below 0.1 and whale-activity capitulation levels, and recommends DCA-ing down the risk levels, consistent with the model's deeper floors (~$40K) staying in play.
 - 2026-07-30 (q2QLLihl6cc): No direct discussion of the quantile model; panel argues a likely Fed rate hike (possibly September) and midterm-year seasonality point to a further correction before a Q4 2026 Bitcoin cycle bottom, with Ben estimating less than 50% odds the bottom is already in.
 - 2026-07-09 (OgvqZ2BiHZw): No direct discussion of the asymmetric quantile model; panel instead cites adjacent bottom-signal indicators (supply in loss, RSI, Z-score, 200-week SMA) as having fired while BTC trades range-bound around 60-68K, with confirmation still pending on a sustained SMA recovery and ETF/Coinbase-premium strength.
 - 2026-06-22 (d71wYhwKpFY): Cowen reiterates the realized price as an unmet bear market condition, stating BTC "normally goes below it in bear markets" and hasn't yet, reinforcing the asymmetric model's deeper analog floors ($52K, $48K) as live targets and supporting his base case that a further breakdown is likely later in 2026.

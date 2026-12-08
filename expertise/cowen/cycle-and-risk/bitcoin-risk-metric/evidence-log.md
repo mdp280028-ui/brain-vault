@@ -1,8 +1,8 @@
 ---
 topic_slug: bitcoin-risk-metric
 group: cycle-and-risk
-last_updated: 2026-11-10
-entry_count: 4
+last_updated: 2026-12-06
+entry_count: 5
 ---
 
 # Evidence log: Bitcoin Risk Metric
@@ -16,3 +16,5 @@ Append-only. Newest entries at bottom.
 - 2026-06-21 (5feBKA1-w-Q): This brief provides no updated metric reading but supplies the macro rationale for why the risk metric has remained in accumulation territory: Cowen frames Bitcoin as sitting at "the furthest thing up the risk curve," meaning prolonged high rates and QT keep it suppressed and keep the metric low until a regime change occurs. The trigger he identifies — equity weakness in late Q3/early Q4 2026 forcing a Fed pivot — is the event that would eventually drive price recovery and push the metric toward the distribution zone. No tools or indicators were referenced in this video.
 
 - 2026-11-10 (cpjk4LSO6dg): The brief gives no new risk metric reading but covers adjacent on-chain evidence: realized price (~54K) and balance price (~38K) have not been breached this bear market, although every prior bear market breached them. Cowen sets out a higher-low scenario (low 60s, weaker 2027, later drop to realized price) against a 2018-style lower low that resets on-chain indicators. He says "If we drop and and form a lower low, I would actually be more bullish because then then all the onchain indicators reset." [5:19:31]
+
+- 2026-12-06 (oGzMA9J2Qr0): With Bitcoin near $46K, on-chain risk is about 0.09 after dipping to ~0.079, below the 0.1 level that has usually marked the start of a bottoming process; prior cycle lows were about 0.07, 0.01, 0.02–0.03 and ~0.0075. Cowen cites price levels for risk 0.25 (~$40K) and 0.2 (~$36K), and says whale activity is at capitulation-type levels, but warns against relying on any single indicator. His approach is to keep DCA-ing as price moves down the risk levels: "You don't have to be right to" [09:12].

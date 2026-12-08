@@ -1,8 +1,8 @@
 ---
 topic_slug: btc-asymmetric-quantile-model
 group: market-structure
-last_updated: 2026-07-30
-entry_count: 6
+last_updated: 2026-12-06
+entry_count: 7
 ---
 
 # Evidence log: Btc Asymmetric Quantile Model
@@ -20,3 +20,5 @@ Append-only. Newest entries at bottom.
 - 2026-07-09 (OgvqZ2BiHZw): This brief does not engage the asymmetric quantile model by name or restate its Q1 dislocation floors; instead the panel (Nick, Rob, Cowen) discusses adjacent bottom-signal indicators — on-chain supply held at a loss (>50%), a 17-year-low monthly RSI, an on-chain valuation Z-score near 1.5 SD, and price sitting on the cusp of the 200-week SMA — as tentative evidence a bottom may be forming. Nick frames the near-term range as 62-68K pending confirmation via sustained ETF inflows and Coinbase premium strength: "many of the bottom signals have fired, eh? We've had like more than 50% of the on-chain Bitcoin supply is held at a loss." [01:10] This is complementary context rather than a direct update to the quantile model's dislocation-floor framework.
 
 - 2026-07-30 (q2QLLihl6cc): The brief contains no direct reference to the asymmetric quantile model itself; instead, Ben (Into the Cryptoverse) argues the Bitcoin cycle bottom is probably not yet in, tying the call to Fed rate-hike risk and midterm-year seasonality rather than the model's percentile/floor framework. His stated odds — "I would say it's probably less than 50% would be my guess that it's already in" [25:32] — with Q4 2026 flagged as the more likely bottom window, is directionally consistent with the quantile model's still-unbreached deeper analog floors (~$52K, ~$48K) but does not update the model's parameters or floors.
+
+- 2026-12-06 (oGzMA9J2Qr0): The brief does not mention the quantile model directly, but it places BTC at about $46K, below the model's ~$48K analog floor and the realized price, with on-chain risk at ~0.09 and whale activity at past capitulation levels. Cowen says price could still fall further, noting risk 0.25 is about $40K and risk 0.2 about $36K, which keeps the model's ~$40K floor in play. On timing he says "Typically, when on-chain risk drops below" 0.1 the bottoming process has begun [05:23], and describes bottoming as a drawn-out process with strong setbacks.

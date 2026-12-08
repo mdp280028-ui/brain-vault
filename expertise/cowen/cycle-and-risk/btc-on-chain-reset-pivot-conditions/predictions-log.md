@@ -1,8 +1,8 @@
 ---
 topic_slug: btc-on-chain-reset-pivot-conditions
 group: cycle-and-risk
-last_updated: 2026-08-04
-entry_count: 7
+last_updated: 2026-12-06
+entry_count: 8
 ---
 
 # Predictions log: Btc On Chain Reset Pivot Conditions
@@ -19,3 +19,5 @@ Append-only. Newest entries at bottom.
 
 - 2026-08-04 (3yiYSG8sOFE): Bitcoin's market cycle bottom is expected to follow the stock market's second/later-year correction (i.e., after the August/September S&P correction plays out), not before.
 - 2026-08-04 (3yiYSG8sOFE): Possible (not confident) scenario: S&P retests a longer-term trendline back toward 6,000, which would likely break Bitcoin's ~60K support.
+
+- 2026-12-06 (71R8qEDFxgU): People will probably look back in a year or two and call the current network risk level (~0.08) the tipping point or moment of reset, though it is hard to know how low it falls first and risk will likely spend some time below 0.1.

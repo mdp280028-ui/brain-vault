@@ -1,8 +1,8 @@
 ---
 topic_slug: btc-on-chain-reset-pivot-conditions
 group: cycle-and-risk
-last_updated: 2026-08-04
-entry_count: 5
+last_updated: 2026-12-06
+entry_count: 6
 ---
 
 # Evidence log: Btc On Chain Reset Pivot Conditions
@@ -18,3 +18,5 @@ Append-only. Newest entries at bottom.
 - 2026-08-03 (WRftdLFrepU): Cowen describes Bitcoin as caught between a falling bear market resistance band (~$69K) and a rising 200-week moving average (~$63.7K), a squeeze he expects will force a decisive breakout or breakdown within the next couple of months and no later than year-end. He ties this directly to the on-chain reset condition, noting the NVRV Z-score is close to bottoming out below zero but likely needs another move lower later in the year to fully reset — "what I am saying is that these two levels are going to force Bitcoin to make a decision, and once the decision is made, volatility is going to pick up a lot" [04:06].
 
 - 2026-08-04 (3yiYSG8sOFE): Cowen used a fractal comparison across 2014, 2018, and 2022 to argue that Bitcoin's market cycle bottom follows the stock market's second, later-year correction rather than an earlier one, and since 2026 already saw its first correction earlier in the year, he expects the true reset trigger to be an anticipated August/September S&P correction: "sometime in September getting that correction that then ushers in what I would consider to be the market cycle bottom for Bitcoin" [09:13]. He added that a deep enough S&P retest (possibly toward 6,000) "would very likely cause Bitcoin to lose that support that it has at at 60K" [16:09], while hedging with the 2018 precedent where Bitcoin held its $6,000 support most of the year despite the S&P's smaller first correction.
+
+- 2026-12-06 (71R8qEDFxgU): Cowen says network risk is now 0.082, compared with a low of about 0.065 in the last cycle (he also says 0.06, so the figures are inconsistent) and about 0.01 the cycle before. He says "We are currently at 0.08. So we are within the window when the network indicators are reset" ([00:28]–[00:30]). He expects people to look back on this as the tipping point in a year or two, but notes it is hard to know how low risk will fall first and that after a reset the market usually spends some time below 0.1.
