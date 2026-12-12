@@ -697,9 +697,20 @@ gh auth login
 
 ---
 
-### D075 — Opportunity Scout Agent (business-idea discovery, separate from Agent A)
+### D075 — Opportunity Scout Agent (business-idea discovery, separate from Agent A) — ✅ BUILT 2026-12-11 (OPP-SCOUT-1)
 
-**Status:** Deferred. Trigger: Agent A (Research/Opportunity = pain-point miner) ships and burns ~1 week clean.
+**Status:** Built and scheduled 2026-12-11 on Mark's instruction (OPP-SCOUT-1 plus the "agent operators" amendment). `~/agents` commit `83ce53c`. Runs Mon/Wed/Fri 03:10. Build report: `docs/AITEAM_Opportunity_Scout_Build_Report.md`.
+
+**What was built differs from the design below** (the rulings in OPP-SCOUT-1 replaced it):
+- Three separate Opus sessions per run: FIND (web research) → CHECK+SCORE (reopens every link) → LOAD+RENDER (Python). No Reddit/HN pollers, no Sonnet rubric.
+- Ledger is `opp_ideas` / `opp_evidence` / `opp_runs` / `opp_seed_imports` in `~/store/aiteam.db`, not a separate `opportunities.db`.
+- Nothing is filtered for scoring low and there is no fit bonus or coverage check against existing sites: the research step is told nothing about the operator.
+- Output is one ranked file, `opportunities/AITEAM_Opportunity_Ideas_Ranked.md`, plus one Telegram message per run. Pick with `~/agents/opportunity-scout/pick.sh ID`.
+- First numbers: 35 ideas imported from three old docs, 25 new ideas from the first Monday run (13 min, Max-sub value $3.19).
+
+**Left open** (see the report, "Left open"): timeout-killed sessions report no tokens; `workspace/runs/` is never pruned; Indie Hackers and Acquire block fetches.
+
+**Original entry (kept for the record; status was "Deferred. Trigger: Agent A ships and burns ~1 week clean."):**
 
 **Distinct from Agent A:**
 - Agent A makes asbestoshq.com better → output is *slugs* fed weekly into drafter_queue.txt.

@@ -1,0 +1,181 @@
+From a2ed13bd6352a4582204818893a46390589877e5 Mon Sep 17 00:00:00 2001
+From: AITEAM Builder <builder@aiteam.local>
+Date: Fri, 11 Dec 2026 21:58:57 -0800
+Subject: [PATCH] watchdog: watch the 15 site-care jobs and the 18:00 summary
+ (FC3-09)
+
+The watchdog knew none of site-care's 16 launchd labels; the 11-04
+migration note was never applied. Each job is a sqlite_row probe on its
+own audit rows (job_ok, job_partial, job_not_checked; job_failed reads as
+missing), with the migration note's max ages. The summary writes no audit
+row, so its launchd log mtime is the signal.
+
+Dry run on today's DB: 15 healthy, site-care-job08 missing (it has never
+succeeded; FC3-07).
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+---
+ watchdog/expected_schedule.yaml | 150 ++++++++++++++++++++++++++++++++
+ 1 file changed, 150 insertions(+)
+
+diff --git a/watchdog/expected_schedule.yaml b/watchdog/expected_schedule.yaml
+index 7e42f22..da68285 100644
+--- a/watchdog/expected_schedule.yaml
++++ b/watchdog/expected_schedule.yaml
+@@ -573,3 +573,153 @@ agents:
+     grace_minutes: 120
+     check_window_hours: 80
+     description: "Mon/Wed/Fri 03:10 opportunity scout run (complete, partial or deliberate skip)"
++
++  # --- site-care (FLEET-CHECK-3 FC3-09, 2026-12-11) ------------------------
++  # ~/projects/ssg-site-care: 15 launchd jobs + an 18:00 summary. Until now the
++  # watchdog knew none of them (docs/MIGRATION_watchdog_entries.md was never
++  # applied). Each job writes one audit row per run: actor site-care, target
++  # job<N>, action job_ok | job_partial | job_failed | job_not_checked. A
++  # failed run is NOT listed, so a job that only fails reads as missing once
++  # its window passes. Windows are the migration note's max ages.
++  - actor_id: site-care-job01
++    cron_pattern: "40 22 * * *"
++    signal_type: sqlite_row
++    sqlite_db: /Users/mmm2/store/aiteam.db
++    sqlite_query: "SELECT MAX(ts) FROM audit_log WHERE actor_id='site-care' AND target='job1' AND action IN ('job_ok','job_partial','job_not_checked')"
++    grace_minutes: 60
++    check_window_hours: 26
++    description: "site-care job 1 (com.aiteam.site-care.job01), daily 22:40"
++
++  - actor_id: site-care-job02
++    cron_pattern: "0 10 * * 1"
++    signal_type: sqlite_row
++    sqlite_db: /Users/mmm2/store/aiteam.db
++    sqlite_query: "SELECT MAX(ts) FROM audit_log WHERE actor_id='site-care' AND target='job2' AND action IN ('job_ok','job_partial','job_not_checked')"
++    grace_minutes: 60
++    check_window_hours: 192
++    description: "site-care job 2 (com.aiteam.site-care.job02), Mon 10:00 + 1st 10:00"
++
++  - actor_id: site-care-job03
++    cron_pattern: "30 10 * * *"
++    signal_type: sqlite_row
++    sqlite_db: /Users/mmm2/store/aiteam.db
++    sqlite_query: "SELECT MAX(ts) FROM audit_log WHERE actor_id='site-care' AND target='job3' AND action IN ('job_ok','job_partial','job_not_checked')"
++    grace_minutes: 60
++    check_window_hours: 26
++    description: "site-care job 3 (com.aiteam.site-care.job03), daily 10:30"
++
++  - actor_id: site-care-job04
++    cron_pattern: "0 10 * * 2"
++    signal_type: sqlite_row
++    sqlite_db: /Users/mmm2/store/aiteam.db
++    sqlite_query: "SELECT MAX(ts) FROM audit_log WHERE actor_id='site-care' AND target='job4' AND action IN ('job_ok','job_partial','job_not_checked')"
++    grace_minutes: 60
++    check_window_hours: 192
++    description: "site-care job 4 (com.aiteam.site-care.job04), Tue 10:00"
++
++  - actor_id: site-care-job05
++    cron_pattern: "0 11 * * *"
++    signal_type: sqlite_row
++    sqlite_db: /Users/mmm2/store/aiteam.db
++    sqlite_query: "SELECT MAX(ts) FROM audit_log WHERE actor_id='site-care' AND target='job5' AND action IN ('job_ok','job_partial','job_not_checked')"
++    grace_minutes: 60
++    check_window_hours: 26
++    description: "site-care job 5 (com.aiteam.site-care.job05), daily 11:00"
++
++  - actor_id: site-care-job06
++    cron_pattern: "0 12 * * *"
++    signal_type: sqlite_row
++    sqlite_db: /Users/mmm2/store/aiteam.db
++    sqlite_query: "SELECT MAX(ts) FROM audit_log WHERE actor_id='site-care' AND target='job6' AND action IN ('job_ok','job_partial','job_not_checked')"
++    grace_minutes: 60
++    check_window_hours: 26
++    description: "site-care job 6 (com.aiteam.site-care.job06), daily 12:00"
++
++  - actor_id: site-care-job07
++    cron_pattern: "0 10 2 * *"
++    signal_type: sqlite_row
++    sqlite_db: /Users/mmm2/store/aiteam.db
++    sqlite_query: "SELECT MAX(ts) FROM audit_log WHERE actor_id='site-care' AND target='job7' AND action IN ('job_ok','job_partial','job_not_checked')"
++    grace_minutes: 60
++    check_window_hours: 768
++    description: "site-care job 7 (com.aiteam.site-care.job07), 2nd 10:00 + Dec 3-19 10:00"
++
++  - actor_id: site-care-job08
++    cron_pattern: "0 10 3 * *"
++    signal_type: sqlite_row
++    sqlite_db: /Users/mmm2/store/aiteam.db
++    sqlite_query: "SELECT MAX(ts) FROM audit_log WHERE actor_id='site-care' AND target='job8' AND action IN ('job_ok','job_partial','job_not_checked')"
++    grace_minutes: 60
++    check_window_hours: 768
++    description: "site-care job 8 (com.aiteam.site-care.job08), 3rd 10:00"
++
++  - actor_id: site-care-job09
++    cron_pattern: "0 10 * * 3"
++    signal_type: sqlite_row
++    sqlite_db: /Users/mmm2/store/aiteam.db
++    sqlite_query: "SELECT MAX(ts) FROM audit_log WHERE actor_id='site-care' AND target='job9' AND action IN ('job_ok','job_partial','job_not_checked')"
++    grace_minutes: 60
++    check_window_hours: 192
++    description: "site-care job 9 (com.aiteam.site-care.job09), Wed 10:00"
++
++  - actor_id: site-care-job10
++    cron_pattern: "0 10 4 * *"
++    signal_type: sqlite_row
++    sqlite_db: /Users/mmm2/store/aiteam.db
++    sqlite_query: "SELECT MAX(ts) FROM audit_log WHERE actor_id='site-care' AND target='job10' AND action IN ('job_ok','job_partial','job_not_checked')"
++    grace_minutes: 60
++    check_window_hours: 768
++    description: "site-care job 10 (com.aiteam.site-care.job10), 4th 10:00"
++
++  - actor_id: site-care-job11
++    cron_pattern: "0 10 * * 4"
++    signal_type: sqlite_row
++    sqlite_db: /Users/mmm2/store/aiteam.db
++    sqlite_query: "SELECT MAX(ts) FROM audit_log WHERE actor_id='site-care' AND target='job11' AND action IN ('job_ok','job_partial','job_not_checked')"
++    grace_minutes: 60
++    check_window_hours: 192
++    description: "site-care job 11 (com.aiteam.site-care.job11), Thu 10:00"
++
++  - actor_id: site-care-job12
++    cron_pattern: "*/15 * * * *"
++    signal_type: sqlite_row
++    sqlite_db: /Users/mmm2/store/aiteam.db
++    sqlite_query: "SELECT MAX(ts) FROM audit_log WHERE actor_id='site-care' AND target='job12' AND action IN ('job_ok','job_partial','job_not_checked')"
++    grace_minutes: 0
++    check_window_hours: 1
++    description: "site-care job 12 (com.aiteam.site-care.job12), every 15 min"
++
++  - actor_id: site-care-job13
++    cron_pattern: "0 7 * * *"
++    signal_type: sqlite_row
++    sqlite_db: /Users/mmm2/store/aiteam.db
++    sqlite_query: "SELECT MAX(ts) FROM audit_log WHERE actor_id='site-care' AND target='job13' AND action IN ('job_ok','job_partial','job_not_checked')"
++    grace_minutes: 60
++    check_window_hours: 26
++    description: "site-care job 13 (com.aiteam.site-care.job13), daily 07:00"
++
++  - actor_id: site-care-job14
++    cron_pattern: "0 13 * * *"
++    signal_type: sqlite_row
++    sqlite_db: /Users/mmm2/store/aiteam.db
++    sqlite_query: "SELECT MAX(ts) FROM audit_log WHERE actor_id='site-care' AND target='job14' AND action IN ('job_ok','job_partial','job_not_checked')"
++    grace_minutes: 60
++    check_window_hours: 26
++    description: "site-care job 14 (com.aiteam.site-care.job14), daily 13:00"
++
++  - actor_id: site-care-job15
++    cron_pattern: "30 23 * * *"
++    signal_type: sqlite_row
++    sqlite_db: /Users/mmm2/store/aiteam.db
++    sqlite_query: "SELECT MAX(ts) FROM audit_log WHERE actor_id='site-care' AND target='job15' AND action IN ('job_ok','job_partial','job_not_checked')"
++    grace_minutes: 60
++    check_window_hours: 26
++    description: "site-care job 15 (com.aiteam.site-care.job15), daily 23:30 + after site-care ships"
++
++  - actor_id: site-care-summary
++    cron_pattern: "0 18 * * *"
++    signal_type: logfile_mtime
++    logfile_path: /Users/mmm2/projects/ssg-site-care/logs/launchd/summary.out.log
++    grace_minutes: 60
++    check_window_hours: 26
++    description: "site-care 18:00 summary line (com.aiteam.site-care.summary); writes no audit row, so its launchd log is the signal"
+-- 
+2.54.0
+

@@ -1,0 +1,11 @@
+{
+  "detected_at": "2026-12-12T06:00:00Z",
+  "actor_id": "domain-lab",
+  "expected_actions": [],
+  "check_window_hours": 26,
+  "last_seen_ts": 1795363938,
+  "last_seen_action": "sqlite_row",
+  "signal_type": "sqlite_row",
+  "description": "Domain hunter v2 (launchd com.aiteam.domain-lab), 07:15 daily; digest row written after notify.sh returns 0, from a run whose model step worked",
+  "watchdog_state": "missing"
+}
