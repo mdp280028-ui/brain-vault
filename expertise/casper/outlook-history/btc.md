@@ -1,7 +1,7 @@
 ---
 asset: btc
-last_updated: 2026-12-05
-row_count: 160
+last_updated: 2026-12-12
+row_count: 162
 ---
 
 # BTC outlook history (Casper)
@@ -170,3 +170,5 @@ Append-only. Newest entries at bottom.
 | 2026-12-01 | days | ↑ | 3 | Bitcoin is holding the prior day's low and could squeeze toward $66K, but the analyst sees that area as a short entry, still gives about a 66% chance the bottom is in, and leaves a 33% chance of lo... | He3eHPu7uEY | /Users/mmm2/brain/channels/casper/briefs/2026-12-01_He3eHPu7uEY.md |
 | 2026-12-04 | months | ↑ | 4 | Bitcoin is testing the ~$48.6K–$49.5K area, and the analyst expects a likely final capitulation toward the $39K–$40K zone (786 Fibonacci) while being bullish long-term and buying spot, with a small... | INhcp2S5sD0 | /Users/mmm2/brain/channels/casper/briefs/2026-12-04_INhcp2S5sD0.md |
 | 2026-12-04 | weeks | ↓ | 3 | Bitcoin is testing the ~$48.6K–$49.5K area, and the analyst expects a likely final capitulation toward the $39K–$40K zone (786 Fibonacci) while being bullish long-term and buying spot, with a small... | INhcp2S5sD0 | /Users/mmm2/brain/channels/casper/briefs/2026-12-04_INhcp2S5sD0.md |
+| 2026-12-09 | weeks | ↑ | 2 | After the FOMC's unanimous 25bp hike, the analyst is short Bitcoin for a likely lower high and a retest of ~$48.8K–$44K, while the 4-hour chart still makes them want to buy dips around $45K. | HScGOwgIC20 | /Users/mmm2/brain/channels/casper/briefs/2026-12-09_HScGOwgIC20.md |
+| 2026-12-09 | days | ↓ | 3 | After the FOMC's unanimous 25bp hike, the analyst is short Bitcoin for a likely lower high and a retest of ~$48.8K–$44K, while the 4-hour chart still makes them want to buy dips around $45K. | HScGOwgIC20 | /Users/mmm2/brain/channels/casper/briefs/2026-12-09_HScGOwgIC20.md |

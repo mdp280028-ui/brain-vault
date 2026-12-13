@@ -1,8 +1,8 @@
 ---
 topic_slug: btc-balance-price
 group: market-structure
-last_updated: 2026-12-04
-entry_count: 9
+last_updated: 2026-12-10
+entry_count: 10
 ---
 
 # Evidence log: Btc Balance Price
@@ -26,3 +26,5 @@ NONE
 - 2026-11-12 (QcJlPjcOZjw): Cowen argues that Bitcoin lows have historically been below the realized price (~54K), in 2014, 2018, 2020 and 2022, and asks why this time would differ. He says a much lower low would reset on-chain indicators and set up a strong 2027 bull market, while a higher low would be bullish for only three to six months before a later realized-price test. The balance price appears only in his list of indicators, with no new level or discussion. He says: "Historically, Bitcoin lows have been lower than the realized price." [09:58]
 
 - 2026-12-04 (SFkr4lFrZuk): Cowen rebuts the view that Bitcoin is un-investable or heading to zero if it falls to its realized or balanced price. He says it has always fallen to both in bear markets, so he sees no reason to call it broken for doing so again. He frames the opposing view as an attempt to justify why this time is different and asks what happens if history simply repeats. "is broken if it does what it always" [00:20]
+
+- 2026-12-10 (D04zbG0MW-Y): This 43-second panel clip does not discuss the balance price or realized price. It covers a "time-price imbalance" view, in which a speaker whose identity isn't clear says a significant shift from bulls to bears doesn't mean an immediate drop to the bottom, only that rebounds are less likely to rise very high. It also includes a poll on whether Bitcoin is still correlated with the Nasdaq. The brief adds no evidence on this topic. Closest quote: [00:04] "indicates a significant shift from bulls".

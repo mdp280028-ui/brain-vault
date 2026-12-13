@@ -1,8 +1,8 @@
 ---
 topic_slug: bitcoin-risk-metric
 group: cycle-and-risk
-last_updated: 2026-12-07
-entry_count: 6
+last_updated: 2026-12-08
+entry_count: 7
 ---
 
 # Evidence log: Bitcoin Risk Metric
@@ -20,3 +20,5 @@ Append-only. Newest entries at bottom.
 - 2026-12-06 (oGzMA9J2Qr0): With Bitcoin near $46K, on-chain risk is about 0.09 after dipping to ~0.079, below the 0.1 level that has usually marked the start of a bottoming process; prior cycle lows were about 0.07, 0.01, 0.02–0.03 and ~0.0075. Cowen cites price levels for risk 0.25 (~$40K) and 0.2 (~$36K), and says whale activity is at capitulation-type levels, but warns against relying on any single indicator. His approach is to keep DCA-ing as price moves down the risk levels: "You don't have to be right to" [09:12].
 
 - 2026-12-07 (K5maYvK9XKY): Cowen says he doesn't want to spend his life guessing the lowest point, attributing that urge to fear of missing the bottom. His alternative is to check the risk level: if it is below his buying threshold he buys, and if it is higher he does other things like chess, tennis or disc golf. The clip gives no new risk reading. As he puts it: "If it's below my threshold for buying," [00:16].
+
+- 2026-12-08 (jAnTd9nBcsU): In a 46-second clip, Cowen says normalizing on-chain indicators from 0 to 1 gives cyclical behavior, so he doesn't have to ask whether each one is bullish or bearish. He puts Bitcoin's on-chain risk at about 0.16–0.18 and says gradually accumulating below 0.2 is probably the right path, with rock bottom historically coming below 0.1, when all the on-chain indicators reset. He calls the assumptions "dubious" and hedges with "things can change". As he puts it: [00:34] "below 0.2 is probably the right path."
