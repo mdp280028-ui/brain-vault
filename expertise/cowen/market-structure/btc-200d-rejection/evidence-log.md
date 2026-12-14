@@ -1,8 +1,8 @@
 ---
 topic_slug: btc-200d-rejection
 group: market-structure
-last_updated: 2026-06-11
-entry_count: 11
+last_updated: 2026-12-12
+entry_count: 12
 ---
 
 # Evidence log: Btc 200d Rejection
@@ -30,3 +30,5 @@ Append-only. Newest entries at bottom.
 - 2026-06-08 (SG3tuA8zqs8): With the February low swept and BTC closing back above the 200-week EMA, Cowen tentatively reads the 200D rejection sequence as now complete at the June low stage — but stresses low conviction, saying "the reason why this is dubious speculation is because it's still fairly early on in June to know for sure" [00:54]. He frames the 200-week EMA hold as the critical near-term confirmation signal: a second consecutive weekly close above it would meaningfully increase odds of the counter-trend rally into July that the 200D rejection framework predicted all along, with the final bear market low still expected in Q4.
 
 - 2026-06-11 (R9vEpIpyj2s): Cowen introduces the realized price (~$53–54K) as an on-chain condition that has been met before every prior cycle bottom (2011, 2014–15, 2018, 2020) but has not yet been met in the current cycle — directly extending the bear case established by the 200D rejection and leaving open the possibility of a lower low below ~$59K. He states: "throughout all these bear markets, Bitcoin has historically gone below the realized price before the market cycle bottom was in" [01:13], and explicitly leans toward models (including the terminal price) that say the low is not yet in, consistent with the 200D rejection sequence pointing to a second-half 2026 final bottom.
+
+- 2026-12-12 (BgIZGStJ6CU): This short brief is mainly about stocks and election-cycle seasonality, not Bitcoin. It matters to this topic only because Cowen says the 2018 analog, which the 200D rejection sequence was built on, is still in force. He expects a few more weeks of stock weakness and renewed interest in early 2027, and calls it low conviction. In his words, "playing out right now in 2026 is very" [00:26] similar to 2018. There is no new BTC price, 200D or realized-price evidence.

@@ -1,8 +1,8 @@
 ---
 topic_slug: june-seasonal-turning-point
 group: cycle-and-risk
-last_updated: 2026-08-13
-entry_count: 17
+last_updated: 2026-12-12
+entry_count: 18
 ---
 
 # Evidence log: June Seasonal Turning Point
@@ -42,3 +42,5 @@ Append-only. Newest entries at bottom.
 - 2026-08-10 (zsnxQO7tC9M): Cowen frames Bitcoin as repeating the midterm-year pattern of a summer "low" (citing 2018, 2022, and 2026 as examples) followed by drying volatility and a late-year "crunch" event that kicks off the next bull market. He notes social interest has fallen to 0.2, matching August 2018 exactly ("in 2018, in August of 2018, the social risk was also 0.2. So, we've been here before" [02:12]), while on-chain reset indicators still haven't flashed a bottom signal ("that's a really interesting indicator that shows you that Bitcoin normally bottoms out when the NVRVZ score goes below zero. Hasn't done that yet" [03:25]). He leans toward one more breakdown before the final low, expected by late November with October most likely.
 
 - 2026-08-13 (6V6rlIV2Zek): Cowen says the June/July low and July rally fit the 2018 and 2022 pattern (red May/June, green July), and that midterm-year Augusts average roughly -10-11% and Septembers about -8%, which from ~$63K would mean ~56K and then the low 50s. He adds that the ROI-from-low model (now day 1360, prior lows on days 1432 and 1436) and bear-market-length comparisons put a cycle low around October, with November possible. "I would say the odds of the low being in October are probably equivalent to the odds of the low being in every other month combined." [11:09]
+
+- 2026-12-12 (BgIZGStJ6CU): In a short video, Cowen says 2026 is still tracking the 2018 analog in the near term, implying a few more weeks of stock-market weakness before interest returns, perhaps in early 2027. He also notes pre-election years (i.e. 2027) are on average the most bullish in the US election cycle, barring a recession or scare like 2015, but defers that discussion to next year. He labels the call low-conviction: "That's my dubious speculation on the" [00:42].

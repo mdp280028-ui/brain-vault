@@ -1,8 +1,8 @@
 ---
 topic_slug: btc-200d-rejection
 group: market-structure
-last_updated: 2026-06-11
-entry_count: 20
+last_updated: 2026-12-12
+entry_count: 22
 ---
 
 # Predictions log: Btc 200d Rejection
@@ -39,3 +39,6 @@ Append-only. Newest entries at bottom.
 
 - 2026-06-11 (R9vEpIpyj2s): If historical patterns hold, Bitcoin is likely to dip below the realized price (~$53–54K) before the cycle bottom initiated by the 200D rejection is confirmed — implying the ~$59K June low is not the final low.
 - 2026-06-11 (R9vEpIpyj2s): Cycle bottom likely in the second half of 2026, consistent with midterm-year historical patterns and the bear sequence initiated by the 200D rejection.
+
+- 2026-12-12 (BgIZGStJ6CU): If the 2018 analog holds, stocks (SPX) stay weak for the next two to three weeks from mid-December 2026. This is a stock call, not BTC, and Cowen labels it "dubious speculation".
+- 2026-12-12 (BgIZGStJ6CU): Renewed interest in the stock market, perhaps in early 2027, following the 2018 analog. No BTC call is made.
