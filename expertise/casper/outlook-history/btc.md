@@ -1,7 +1,7 @@
 ---
 asset: btc
-last_updated: 2026-12-12
-row_count: 162
+last_updated: 2026-12-16
+row_count: 165
 ---
 
 # BTC outlook history (Casper)
@@ -172,3 +172,6 @@ Append-only. Newest entries at bottom.
 | 2026-12-04 | weeks | ↓ | 3 | Bitcoin is testing the ~$48.6K–$49.5K area, and the analyst expects a likely final capitulation toward the $39K–$40K zone (786 Fibonacci) while being bullish long-term and buying spot, with a small... | INhcp2S5sD0 | /Users/mmm2/brain/channels/casper/briefs/2026-12-04_INhcp2S5sD0.md |
 | 2026-12-09 | weeks | ↑ | 2 | After the FOMC's unanimous 25bp hike, the analyst is short Bitcoin for a likely lower high and a retest of ~$48.8K–$44K, while the 4-hour chart still makes them want to buy dips around $45K. | HScGOwgIC20 | /Users/mmm2/brain/channels/casper/briefs/2026-12-09_HScGOwgIC20.md |
 | 2026-12-09 | days | ↓ | 3 | After the FOMC's unanimous 25bp hike, the analyst is short Bitcoin for a likely lower high and a retest of ~$48.8K–$44K, while the 4-hour chart still makes them want to buy dips around $45K. | HScGOwgIC20 | /Users/mmm2/brain/channels/casper/briefs/2026-12-09_HScGOwgIC20.md |
+| 2026-12-15 | months | ↑ | 3 | The analyst is long Bitcoin from the fib/value-area-low zone for a bounce toward $48K–$49K, but expects a likely retest of the low and a bottoming range over the coming weeks rather than a V-shaped... | HMAVTHSaxrs | /Users/mmm2/brain/channels/casper/briefs/2026-12-15_HMAVTHSaxrs.md |
+| 2026-12-15 | weeks | → | 3 | The analyst is long Bitcoin from the fib/value-area-low zone for a bounce toward $48K–$49K, but expects a likely retest of the low and a bottoming range over the coming weeks rather than a V-shaped... | HMAVTHSaxrs | /Users/mmm2/brain/channels/casper/briefs/2026-12-15_HMAVTHSaxrs.md |
+| 2026-12-15 | days | ↑ | 2 | The analyst is long Bitcoin from the fib/value-area-low zone for a bounce toward $48K–$49K, but expects a likely retest of the low and a bottoming range over the coming weeks rather than a V-shaped... | HMAVTHSaxrs | /Users/mmm2/brain/channels/casper/briefs/2026-12-15_HMAVTHSaxrs.md |
