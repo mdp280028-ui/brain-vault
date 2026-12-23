@@ -1,7 +1,7 @@
 ---
 asset: btc
-last_updated: 2026-12-16
-row_count: 165
+last_updated: 2026-12-22
+row_count: 168
 ---
 
 # BTC outlook history (Casper)
@@ -175,3 +175,6 @@ Append-only. Newest entries at bottom.
 | 2026-12-15 | months | ↑ | 3 | The analyst is long Bitcoin from the fib/value-area-low zone for a bounce toward $48K–$49K, but expects a likely retest of the low and a bottoming range over the coming weeks rather than a V-shaped... | HMAVTHSaxrs | /Users/mmm2/brain/channels/casper/briefs/2026-12-15_HMAVTHSaxrs.md |
 | 2026-12-15 | weeks | → | 3 | The analyst is long Bitcoin from the fib/value-area-low zone for a bounce toward $48K–$49K, but expects a likely retest of the low and a bottoming range over the coming weeks rather than a V-shaped... | HMAVTHSaxrs | /Users/mmm2/brain/channels/casper/briefs/2026-12-15_HMAVTHSaxrs.md |
 | 2026-12-15 | days | ↑ | 2 | The analyst is long Bitcoin from the fib/value-area-low zone for a bounce toward $48K–$49K, but expects a likely retest of the low and a bottoming range over the coming weeks rather than a V-shaped... | HMAVTHSaxrs | /Users/mmm2/brain/channels/casper/briefs/2026-12-15_HMAVTHSaxrs.md |
+| 2026-12-21 | months | ↑ | 2 | The analyst is still long Bitcoin from range support for a move toward ~$48K, where they would look to short, but they doubt the low is in and are watching the 786 Fib below. | cmJDqKnVOvU | /Users/mmm2/brain/channels/casper/briefs/2026-12-21_cmJDqKnVOvU.md |
+| 2026-12-21 | weeks | → | 3 | The analyst is still long Bitcoin from range support for a move toward ~$48K, where they would look to short, but they doubt the low is in and are watching the 786 Fib below. | cmJDqKnVOvU | /Users/mmm2/brain/channels/casper/briefs/2026-12-21_cmJDqKnVOvU.md |
+| 2026-12-21 | days | ↑ | 2 | The analyst is still long Bitcoin from range support for a move toward ~$48K, where they would look to short, but they doubt the low is in and are watching the 786 Fib below. | cmJDqKnVOvU | /Users/mmm2/brain/channels/casper/briefs/2026-12-21_cmJDqKnVOvU.md |
