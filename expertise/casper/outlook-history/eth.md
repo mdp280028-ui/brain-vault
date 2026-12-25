@@ -1,7 +1,7 @@
 ---
 asset: eth
-last_updated: 2026-11-04
-row_count: 16
+last_updated: 2026-12-24
+row_count: 18
 ---
 
 # ETH outlook history (Casper)
@@ -26,3 +26,5 @@ Append-only. Newest entries at bottom.
 | 2026-08-07 | months | ↑ | 2 | Casper remains bullish above $64K on high timeframe signals (weekly bullish divergence not seen since Nov 2022) targeting $67-68K then $74K, while flagging lower timeframe bearish divergences and a... | n-9KtAqEuIo | /Users/mmm2/brain/channels/casper/briefs/2026-08-07_n-9KtAqEuIo.md |
 | 2026-08-11 | days | ↓ | 2 | Casper is long Bitcoin from a golden-pocket bounce area but expects a continued move lower toward the $63K value area low (and possibly the $60K "bygone" zone) before any resumption higher. | lq5VPxKI4Gs | /Users/mmm2/brain/channels/casper/briefs/2026-08-11_lq5VPxKI4Gs.md |
 | 2026-11-03 | months | ↑ | 3 | Bitcoin is holding a key support zone with bullish divergences and squeezable shorts, so the analyst is long and expects a bounce toward historic resistance, but he also flags a possible fake-out l... | UdH-uHQlzsg | /Users/mmm2/brain/channels/casper/briefs/2026-11-03_UdH-uHQlzsg.md |
+| 2026-12-23 | months | ↑ | 2 | The analyst thinks Bitcoin is forming a bottoming range (about $37K–$55K) and, after rejecting near $49.1K, expects a possible pullback toward $45K before a move to $55K–$58K, with a break of the $... | 1Xm8zWrmvwE | /Users/mmm2/brain/channels/casper/briefs/2026-12-23_1Xm8zWrmvwE.md |
+| 2026-12-23 | days | ↓ | 2 | The analyst thinks Bitcoin is forming a bottoming range (about $37K–$55K) and, after rejecting near $49.1K, expects a possible pullback toward $45K before a move to $55K–$58K, with a break of the $... | 1Xm8zWrmvwE | /Users/mmm2/brain/channels/casper/briefs/2026-12-23_1Xm8zWrmvwE.md |

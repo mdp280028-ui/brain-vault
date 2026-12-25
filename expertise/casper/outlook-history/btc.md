@@ -1,7 +1,7 @@
 ---
 asset: btc
-last_updated: 2026-12-22
-row_count: 168
+last_updated: 2026-12-24
+row_count: 171
 ---
 
 # BTC outlook history (Casper)
@@ -178,3 +178,6 @@ Append-only. Newest entries at bottom.
 | 2026-12-21 | months | ↑ | 2 | The analyst is still long Bitcoin from range support for a move toward ~$48K, where they would look to short, but they doubt the low is in and are watching the 786 Fib below. | cmJDqKnVOvU | /Users/mmm2/brain/channels/casper/briefs/2026-12-21_cmJDqKnVOvU.md |
 | 2026-12-21 | weeks | → | 3 | The analyst is still long Bitcoin from range support for a move toward ~$48K, where they would look to short, but they doubt the low is in and are watching the 786 Fib below. | cmJDqKnVOvU | /Users/mmm2/brain/channels/casper/briefs/2026-12-21_cmJDqKnVOvU.md |
 | 2026-12-21 | days | ↑ | 2 | The analyst is still long Bitcoin from range support for a move toward ~$48K, where they would look to short, but they doubt the low is in and are watching the 786 Fib below. | cmJDqKnVOvU | /Users/mmm2/brain/channels/casper/briefs/2026-12-21_cmJDqKnVOvU.md |
+| 2026-12-23 | months | ↑ | 2 | The analyst thinks Bitcoin is forming a bottoming range (about $37K–$55K) and, after rejecting near $49.1K, expects a possible pullback toward $45K before a move to $55K–$58K, with a break of the $... | 1Xm8zWrmvwE | /Users/mmm2/brain/channels/casper/briefs/2026-12-23_1Xm8zWrmvwE.md |
+| 2026-12-23 | weeks | → | 3 | The analyst thinks Bitcoin is forming a bottoming range (about $37K–$55K) and, after rejecting near $49.1K, expects a possible pullback toward $45K before a move to $55K–$58K, with a break of the $... | 1Xm8zWrmvwE | /Users/mmm2/brain/channels/casper/briefs/2026-12-23_1Xm8zWrmvwE.md |
+| 2026-12-23 | days | ↓ | 3 | The analyst thinks Bitcoin is forming a bottoming range (about $37K–$55K) and, after rejecting near $49.1K, expects a possible pullback toward $45K before a move to $55K–$58K, with a break of the $... | 1Xm8zWrmvwE | /Users/mmm2/brain/channels/casper/briefs/2026-12-23_1Xm8zWrmvwE.md |
