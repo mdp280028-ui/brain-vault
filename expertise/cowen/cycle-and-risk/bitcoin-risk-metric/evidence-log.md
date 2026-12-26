@@ -1,8 +1,8 @@
 ---
 topic_slug: bitcoin-risk-metric
 group: cycle-and-risk
-last_updated: 2026-12-08
-entry_count: 7
+last_updated: 2026-12-22
+entry_count: 8
 ---
 
 # Evidence log: Bitcoin Risk Metric
@@ -22,3 +22,5 @@ Append-only. Newest entries at bottom.
 - 2026-12-07 (K5maYvK9XKY): Cowen says he doesn't want to spend his life guessing the lowest point, attributing that urge to fear of missing the bottom. His alternative is to check the risk level: if it is below his buying threshold he buys, and if it is higher he does other things like chess, tennis or disc golf. The clip gives no new risk reading. As he puts it: "If it's below my threshold for buying," [00:16].
 
 - 2026-12-08 (jAnTd9nBcsU): In a 46-second clip, Cowen says normalizing on-chain indicators from 0 to 1 gives cyclical behavior, so he doesn't have to ask whether each one is bullish or bearish. He puts Bitcoin's on-chain risk at about 0.16–0.18 and says gradually accumulating below 0.2 is probably the right path, with rock bottom historically coming below 0.1, when all the on-chain indicators reset. He calls the assumptions "dubious" and hedges with "things can change". As he puts it: [00:34] "below 0.2 is probably the right path."
+
+- 2026-12-22 (XxW1KzUENe4): The brief gives no risk metric reading; its relevance is through Cowen's separate liquidity risk indicator, which stayed below 0.75 from 2009 until 2022 and has been very high since, signaling tight conditions. He says at [11:28] that sustained outperformance over "years will not begin until the liquidity risk indicator" returns to zero. He also notes the dilemma between buying now and waiting for a collapse, since avoiding BTC in 2023 on high liquidity risk would have missed an 8x move.

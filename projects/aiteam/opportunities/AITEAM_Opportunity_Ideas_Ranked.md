@@ -3,11 +3,11 @@
 > Auto-maintained by `~/agents/opportunity-scout/`. Rebuilt from the ledger after every run; edits made here are overwritten.
 > To pick an idea: `~/agents/opportunity-scout/pick.sh OPP-0001`
 
-**Last run:** 2026-12-23 03:20:24 · lens `wed` · OK
+**Last run:** 2026-12-25 03:20:14 · lens `fri` · OK
 
-**That run:** 29 new · 4 updated · 0 rejected · 0 loaded unchecked · 0 old-doc ideas imported
+**That run:** 36 new · 6 updated · 0 rejected · 0 loaded unchecked · 0 old-doc ideas imported
 
-**Ledger:** 164 ideas · 164 scored · 0 not scored yet · 0 dropped
+**Ledger:** 200 ideas · 200 scored · 0 not scored yet · 0 dropped
 
 Score = floor((3×Passive + 3×Proof + 2×Income + 2×Easiness + 2×Speed + Moat + Long term + Competition + Platform risk) / 80 × 100). Nothing is left out for scoring low. Confidence is how much of the score rests on evidence (0 = guess).
 
@@ -15,211 +15,210 @@ Score = floor((3×Passive + 3×Proof + 2×Income + 2×Easiness + 2×Speed + Moat
 
 | Rank | ID | Idea | Family | Tier | Online/offline | Agent platform | Score | Proof level | Confidence | Agent share | Status | First seen |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | OPP-0072 | Paid 'hidden jobs' board that charges job seekers a subscription | marketplace or directory | passive after setup | online | - | 78 | payment-verified revenue | 7 | high | new | 2026-12-14 |
-| 2 | OPP-0124 | Niche job board paid by employers for job posts | marketplace or directory | passive after setup | online | - | 78 | payment-verified revenue | 7 | high | new | 2026-12-21 |
-| 3 | OPP-0061 | Weak-review prospect finder and audit tool sold to local marketing agencies | lead generation and pay-per-call | passive after setup | online | - | 76 | payment-verified revenue | 7 | high | new | 2026-12-14 |
+| 1 | OPP-0124 | Niche job board paid by employers for job posts | marketplace or directory | passive after setup | online | - | 78 | payment-verified revenue | 7 | high | new | 2026-12-21 |
+| 2 | OPP-0061 | Weak-review prospect finder and audit tool sold to local marketing agencies | lead generation and pay-per-call | passive after setup | online | - | 76 | payment-verified revenue | 7 | high | new | 2026-12-14 |
+| 3 | OPP-0072 | Paid 'hidden jobs' board that charges job seekers a subscription | marketplace or directory | passive after setup | online | - | 75 | payment-verified revenue | 7 | high | new | 2026-12-14 |
 | 4 | OPP-0075 | Low-cost AI call tracking and call-scoring tool for lead-gen and rank-and-rent operators | micro-SaaS | passive after setup | online | - | 75 | payment-verified revenue | 7 | high | new | 2026-12-14 |
 | 5 | OPP-0078 | SaaS starter kits and agent boilerplates sold as code templates | digital products and templates | passive after setup | online | OpenClaw | 75 | payment-verified revenue | 7 | high | new | 2026-12-14 |
 | 6 | OPP-0050 | Paid agent skills and personas store | agent marketplaces (skills, MCP servers, GPT-style stores) | passive after setup | online | OpenClaw, Claude Code, Hermes Agent | 73 | payment-verified revenue | 6 | high | new | 2026-12-11 |
 | 7 | OPP-0053 | Personal finance data bridge for AI agents | data product or API | passive after setup | online | MCP, OpenClaw, Hermes Agent, Claude | 72 | payment-verified revenue | 7 | high | new | 2026-12-11 |
 | 8 | OPP-0135 | Marketplace for print-on-demand-ready fonts, clipart and design assets | marketplace or directory | passive after setup | online | - | 72 | payment-verified revenue | 6 | high | new | 2026-12-21 |
-| 9 | OPP-0062 | Directory-site builder SaaS for niche and local directories | marketplace or directory | passive after setup | online | - | 71 | payment-verified revenue | 7 | high | new | 2026-12-14 |
-| 10 | OPP-0139 | Catering inquiry follow-up service for restaurants | lead generation and pay-per-call | agent-runnable later | online | - | 71 | payment-verified revenue | 6 | medium | new | 2026-12-23 |
-| 11 | OPP-0051 | Agent-native social media posting API | micro-SaaS | passive after setup | online | OpenClaw, Hermes Agent, MCP | 70 | payment-verified revenue | 7 | high | new | 2026-12-11 |
-| 12 | OPP-0048 | Power-user browser extension suite for AI chat apps | apps, extensions and plugins | passive after setup | online | - | 68 | payment-verified revenue | 7 | high | new | 2026-12-11 |
-| 13 | OPP-0052 | App connector plugin for self-hosted agents | apps, extensions and plugins | passive after setup | online | OpenClaw, Hermes Agent | 68 | payment-verified revenue | 7 | high | new | 2026-12-11 |
-| 14 | OPP-0054 | White-label 'sell an AI assistant' kit for resellers | licensing and white label | passive after setup | online | OpenClaw | 68 | payment-verified revenue | 6 | high | new | 2026-12-11 |
-| 15 | OPP-0080 | Programmatic local-site builder tool for rank-and-rent and local SEO operators | micro-SaaS | passive after setup | online | - | 68 | payment-verified revenue | 6 | high | new | 2026-12-14 |
-| 16 | OPP-0055 | Agent-written SEO content subscription for small business sites | productized service | passive after setup | online | - | 67 | payment-verified revenue | 7 | high | new | 2026-12-11 |
-| 17 | OPP-0071 | Country-specific visa application concierge with lawyer review | paperwork and filings automation | agent-runnable later | online | - | 67 | payment-verified revenue | 7 | medium | new | 2026-12-14 |
-| 18 | OPP-0134 | Bulk-upload and research browser extension for print-on-demand marketplace sellers | apps, extensions and plugins | passive after setup | online | - | 67 | payment-verified revenue | 7 | high | new | 2026-12-21 |
-| 19 | OPP-0142 | Selling agent for second-hand resellers on Vinted and Shopify | apps, extensions and plugins | passive after setup | online | - | 67 | payment-verified revenue | 6 | high | new | 2026-12-23 |
-| 20 | OPP-0140 | Brand-deal inbox agent for TikTok Shop creators | micro-SaaS | passive after setup | online | - | 66 | payment-verified revenue | 6 | high | new | 2026-12-23 |
-| 21 | OPP-0037 | Managed AI customer-support desk for Shopify brands | productized service | passive after setup | online | - | 65 | payment-verified revenue | 7 | high | new | 2026-12-11 |
-| 22 | OPP-0073 | Multi-channel listing and order manager for Etsy/Amazon/TikTok/Shopify sellers | micro-SaaS | passive after setup | online | - | 65 | payment-verified revenue | 7 | medium | new | 2026-12-14 |
-| 23 | OPP-0079 | Amazon KDP book publishing business across several accounts | e-commerce and print on demand | agent-runnable later | online | - | 65 | listing financials or platform-shown earnings | 6 | medium | new | 2026-12-14 |
-| 24 | OPP-0047 | AI-assisted fixed-price logo and brand design studio | productized service | agent-runnable later | online | - | 63 | listing financials or platform-shown earnings | 6 | medium | new | 2026-12-11 |
-| 25 | OPP-0042 | Agent-run web scraping and data pipeline freelance service | agent service agency | agent-runnable later | online | - | 63 | listing financials or platform-shown earnings | 5 | high | new | 2026-12-11 |
-| 26 | OPP-0077 | Media-generation tool hub that plugs image, video, audio and 3D models into chat agents | agent marketplaces (skills, MCP servers, GPT-style stores) | passive after setup | online | Claude / OpenClaw | 63 | listing financials or platform-shown earnings | 5 | high | new | 2026-12-14 |
-| 27 | OPP-0125 | Amazon FBA private-brand business run with a 3PL and agents | e-commerce and print on demand | agent-runnable later | both | - | 62 | listing financials or platform-shown earnings | 6 | medium | new | 2026-12-21 |
-| 28 | OPP-0063 | Paid market-analysis subscription with weekly video and trade alerts | newsletter | agent-runnable later | online | - | 61 | listing financials or platform-shown earnings | 6 | medium | new | 2026-12-14 |
-| 29 | OPP-0043 | Local small-business agent installation consultancy | agent service agency | agent-runnable later | both | Hermes Agent | 61 | several independent claims or a named business | 5 | medium | new | 2026-12-11 |
-| 30 | OPP-0049 | Agent-run 'zero-human' company selling a how-to PDF guide | digital products and templates | passive after setup | online | OpenClaw | 61 | unverified claim | 5 | high | new | 2026-12-11 |
-| 31 | OPP-0113 | Competitor price-monitoring reports for small online stores | data product or API | passive after setup | online | OpenClaw (with Hermes and Paperclip in the same setup) | 61 | unverified claim | 4 | high | new | 2026-12-18 |
-| 32 | OPP-0164 | Daily personalized horoscope email subscription | newsletter | passive after setup | online | NanoCorp | 61 | unverified claim | 4 | high | new | 2026-12-23 |
-| 33 | OPP-0130 | Wedding and milestone-event digital stationery template shop | digital products and templates | passive after setup | online | - | 61 | unverified claim | 3 | high | new | 2026-12-21 |
-| 34 | OPP-0041 | Voice AI receptionist builds sold as freelance projects | agent service agency | agent-runnable later | online | - | 60 | listing financials or platform-shown earnings | 6 | medium | new | 2026-12-11 |
-| 35 | OPP-0141 | Freelance job-finding and proposal agent for Upwork sellers | micro-SaaS | passive after setup | online | - | 60 | payment-verified revenue | 6 | high | new | 2026-12-23 |
-| 36 | OPP-0143 | Pay-on-results Reddit visibility agency for AI answers | agent service agency | agent-runnable later | online | n8n and the OpenAI API | 60 | payment-verified revenue | 6 | medium | new | 2026-12-23 |
-| 37 | OPP-0039 | Paid MCP server with subscription tiers or per-call billing | agent marketplaces (skills, MCP servers, GPT-style stores) | passive after setup | online | - | 60 | unverified claim | 4 | high | new | 2026-12-11 |
-| 38 | OPP-0036 | Missed-call and dormant-list reactivation agency for home-service firms | agent service agency | passive after setup | online | - | 58 | listing financials or platform-shown earnings | 6 | medium | new | 2026-12-11 |
-| 39 | OPP-0074 | Outbound appointment-setting service for high-ticket B2B firms | lead generation and pay-per-call | agent-runnable later | online | - | 58 | payment-verified revenue | 6 | medium | new | 2026-12-14 |
-| 40 | OPP-0003 | PLR rebranding factory | digital products and templates | passive after setup | online | - | 58 | not re-checked | 1 | high | new | 2026-12-11 |
-| 41 | OPP-0038 | Managed hosted personal agent on WhatsApp/Telegram | micro-SaaS | passive after setup | online | OpenClaw | 57 | payment-verified revenue | 7 | medium | new | 2026-12-11 |
-| 42 | OPP-0040 | Freelance always-on agent setup and hardening gigs (OpenClaw/Hermes) on Upwork | agent service agency | agent-runnable later | online | OpenClaw, Hermes Agent, Claude Code | 57 | listing financials or platform-shown earnings | 6 | medium | new | 2026-12-11 |
-| 43 | OPP-0070 | Managed social posting service for small businesses at a low monthly fee | productized service | passive after setup | online | OpenClaw | 57 | unverified claim | 5 | high | new | 2026-12-14 |
-| 44 | OPP-0005 | Niche B2B newsletter portfolio | newsletter | passive after setup | online | - | 57 | not re-checked | 1 | high | new | 2026-12-11 |
-| 45 | OPP-0016 | Vertical AI agent prompt packs | digital products and templates | passive after setup | online | - | 57 | not re-checked | 1 | high | new | 2026-12-11 |
-| 46 | OPP-0024 | Notion productivity templates | digital products and templates | passive after setup | online | - | 57 | not re-checked | 1 | medium | new | 2026-12-11 |
-| 47 | OPP-0076 | Paid course and community teaching people to sell 'AI employees' to local businesses | courses and communities | agent-runnable later | online | OpenClaw | 56 | listing financials or platform-shown earnings | 5 | medium | new | 2026-12-14 |
-| 48 | OPP-0156 | Low-cost safety data sheet drafting service for small manufacturers | paperwork and filings automation | passive after setup | online | NanoCorp | 56 | unverified claim | 5 | high | new | 2026-12-23 |
-| 49 | OPP-0157 | Low-price LinkedIn profile audits in one language | micro-SaaS | passive after setup | online | NanoCorp | 56 | unverified claim | 5 | high | new | 2026-12-23 |
-| 50 | OPP-0158 | Prefilled mandatory workplace poster packs with yearly updates | paperwork and filings automation | passive after setup | both | NanoCorp | 56 | unverified claim | 5 | high | new | 2026-12-23 |
-| 51 | OPP-0098 | Single-town home-services directory with premium and featured listings | marketplace or directory | passive after setup | online | - | 56 | unverified claim | 4 | medium | new | 2026-12-16 |
-| 52 | OPP-0004 | Hyperlocal news newsletter | newsletter | passive after setup | both | - | 56 | not re-checked | 1 | medium | new | 2026-12-11 |
-| 53 | OPP-0083 | Agent-launched token earning a share of trading fees | other | passive now | online | Grok / Bankr | 55 | no supported evidence of earnings | 7 | high | new | 2026-12-14 |
-| 54 | OPP-0121 | Agent-assisted security bug bounty hunting on public programs | bounties and micro-tasks | agent-runnable later | online | - | 55 | listing financials or platform-shown earnings | 6 | medium | new | 2026-12-21 |
-| 55 | OPP-0081 | Pre-configured always-on agent hardware box sold online, with an agent running the store | e-commerce and print on demand | agent-runnable later | both | OpenClaw | 55 | unverified claim | 4 | medium | new | 2026-12-14 |
-| 56 | OPP-0011 | Marketplace arbitrage signal subscription | data product or API | passive after setup | online | - | 55 | not re-checked | 1 | high | new | 2026-12-11 |
-| 57 | OPP-0013 | AI agent ROI calculator suite | micro-SaaS | passive after setup | online | - | 55 | not re-checked | 1 | high | new | 2026-12-11 |
-| 58 | OPP-0012 | Niche AI agent setup guides and verified tool directory | content and media site | passive after setup | online | - | 53 | several independent claims or a named business | 5 | high | new | 2026-12-11 |
-| 59 | OPP-0144 | Pre-built website sales to local businesses found on Google Maps | productized service | agent-runnable later | online | Claude | 53 | unverified claim | 4 | high | new | 2026-12-23 |
-| 60 | OPP-0162 | Scam website data feed | data product or API | passive after setup | online | NanoCorp | 53 | unverified claim | 4 | high | new | 2026-12-23 |
-| 61 | OPP-0082 | Churned-customer win-back campaigns run by an always-on agent | productized service | passive after setup | online | Grok Bot | 53 | no supported evidence of earnings | 3 | high | new | 2026-12-14 |
-| 62 | OPP-0091 | Multilingual harassment-policy acknowledgement kits for New York employers | paperwork and filings automation | passive after setup | online | - | 53 | no supported evidence of earnings | 3 | high | new | 2026-12-16 |
-| 63 | OPP-0101 | Battery QR code and digital label preparation service for small online battery sellers | paperwork and filings automation | passive after setup | online | - | 53 | no supported evidence of earnings | 3 | high | new | 2026-12-16 |
-| 64 | OPP-0102 | Pay-per-event scraper and data actors published on the Apify Store | agent marketplaces (skills, MCP servers, GPT-style stores) | passive after setup | online | - | 53 | no supported evidence of earnings | 3 | high | new | 2026-12-16 |
-| 65 | OPP-0010 | Long-form faceless YouTube channel | content and media site | passive after setup | online | - | 52 | listing financials or platform-shown earnings | 6 | high | new | 2026-12-11 |
-| 66 | OPP-0163 | Agent-run greeting card shop | e-commerce and print on demand | passive after setup | both | Claude Code and Codex | 52 | unverified claim | 5 | high | new | 2026-12-23 |
-| 67 | OPP-0159 | Buying small software businesses and running them with an agent team | buying and selling digital assets | agent-runnable later | online | Steve-001 | 52 | unverified claim | 4 | high | new | 2026-12-23 |
-| 68 | OPP-0107 | Weekly new-building-permit lead feed for trades and suppliers | data product or API | passive after setup | online | - | 52 | no supported evidence of earnings | 3 | high | new | 2026-12-18 |
-| 69 | OPP-0001 | SEO calculator and tool site network | content and media site | passive after setup | online | - | 52 | not re-checked | 1 | high | new | 2026-12-11 |
-| 70 | OPP-0007 | Profession-specific digital template bundles | digital products and templates | passive after setup | online | - | 52 | not re-checked | 1 | high | new | 2026-12-11 |
-| 71 | OPP-0161 | Career-change bootcamp and membership for one profession | courses and communities | passive after setup | online | NanoCorp | 51 | unverified claim | 4 | medium | new | 2026-12-23 |
-| 72 | OPP-0106 | Affiliate link-rot rescue service paid from recovered commissions | affiliate | agent-runnable later | online | - | 51 | no supported evidence of earnings | 3 | high | new | 2026-12-18 |
-| 73 | OPP-0116 | Licensing agent-compiled niche datasets to AI teams through data marketplaces | licensing and white label | passive after setup | online | - | 51 | no supported evidence of earnings | 2 | high | new | 2026-12-18 |
-| 74 | OPP-0014 | AI agent configuration compliance auditor for SMBs | micro-SaaS | passive after setup | online | - | 51 | not re-checked | 1 | medium | new | 2026-12-11 |
-| 75 | OPP-0017 | AI agent error and incident tracker | data product or API | passive after setup | online | - | 51 | not re-checked | 1 | high | new | 2026-12-11 |
-| 76 | OPP-0025 | Canva marketing template kits | digital products and templates | passive after setup | online | - | 51 | not re-checked | 1 | medium | new | 2026-12-11 |
-| 77 | OPP-0059 | Vertical self-serve AI phone receptionist subscription | micro-SaaS | passive after setup | online | - | 50 | unverified claim | 7 | high | new | 2026-12-11 |
-| 78 | OPP-0094 | Publishing useful public Grok Bot templates for X's usage-based creator rewards | agent marketplaces (skills, MCP servers, GPT-style stores) | passive after setup | online | Grok Bot (X / SpaceXAI) | 50 | no supported evidence of earnings | 6 | high | new | 2026-12-16 |
-| 79 | OPP-0084 | Personalized AI news digest email subscription | newsletter | passive after setup | online | - | 50 | no supported evidence of earnings | 4 | high | new | 2026-12-14 |
-| 80 | OPP-0109 | White-label client reporting fulfilment for marketing agencies | licensing and white label | passive after setup | online | Claude with the Supermetrics connector (listed under Claude Cowork case studies) | 50 | no supported evidence of earnings | 4 | high | new | 2026-12-18 |
-| 81 | OPP-0064 | Value-betting picks community on Whop/Telegram | courses and communities | passive after setup | online | - | 50 | no supported evidence of earnings | 3 | high | new | 2026-12-14 |
-| 82 | OPP-0069 | Prediction-market move alert briefs (newsletter or Telegram bot) | newsletter | passive after setup | online | Hermes Agent | 50 | no supported evidence of earnings | 3 | high | new | 2026-12-14 |
-| 83 | OPP-0115 | Weekly Google Business Profile posting and upkeep for multi-location businesses | productized service | passive after setup | online | - | 50 | no supported evidence of earnings | 3 | high | new | 2026-12-18 |
-| 84 | OPP-0118 | Chargeback response service for small Shopify merchants | productized service | agent-runnable later | online | - | 50 | no supported evidence of earnings | 3 | high | new | 2026-12-18 |
-| 85 | OPP-0152 | Subscription renewal and cancellation compliance checks | productized service | agent-runnable later | online | - | 50 | no supported evidence of earnings | 3 | high | new | 2026-12-23 |
-| 86 | OPP-0119 | Digital asset packs for streamers (overlays, alerts, panels) | digital products and templates | passive after setup | online | - | 50 | no supported evidence of earnings | 2 | high | new | 2026-12-21 |
-| 87 | OPP-0002 | Programmatic SEO comparison directory (SaaS/finance) | marketplace or directory | passive after setup | online | - | 50 | not re-checked | 1 | high | new | 2026-12-11 |
-| 88 | OPP-0006 | SaaS/finance affiliate review sites | affiliate | passive after setup | online | - | 50 | not re-checked | 1 | high | new | 2026-12-11 |
-| 89 | OPP-0022 | High-ticket comparison engines with price tracking | affiliate | passive after setup | online | - | 50 | not re-checked | 1 | high | new | 2026-12-11 |
-| 90 | OPP-0023 | AI-generated royalty-free music | digital products and templates | passive after setup | online | - | 50 | not re-checked | 1 | high | new | 2026-12-11 |
-| 91 | OPP-0105 | Lead-credit recovery and instant lead screening for contractors who buy shared leads | productized service | agent-runnable later | online | - | 48 | no supported evidence of earnings | 4 | high | new | 2026-12-18 |
-| 92 | OPP-0068 | Done-for-you B2B prospect research briefs for agencies and founders | lead generation and pay-per-call | passive after setup | online | Hermes Agent | 48 | no supported evidence of earnings | 3 | high | new | 2026-12-14 |
-| 93 | OPP-0092 | Broker compensation disclosure document service for California benefits brokers and advisors | paperwork and filings automation | agent-runnable later | online | - | 48 | no supported evidence of earnings | 3 | medium | new | 2026-12-16 |
-| 94 | OPP-0103 | Real-world check and proof-of-condition service sold to businesses, fulfilled by agent-posted human tasks | bounties and micro-tasks | agent-runnable later | both | - | 48 | no supported evidence of earnings | 3 | high | new | 2026-12-16 |
-| 95 | OPP-0150 | Automated hiring-tool notice kits for Colorado employers | paperwork and filings automation | agent-runnable later | online | - | 48 | no supported evidence of earnings | 3 | medium | new | 2026-12-23 |
-| 96 | OPP-0151 | All-in price display check for businesses selling in Illinois | productized service | agent-runnable later | online | - | 48 | no supported evidence of earnings | 3 | high | new | 2026-12-23 |
-| 97 | OPP-0120 | Digital tool store for tattoo artists (Procreate brushes, stencils, flash designs) | digital products and templates | passive after setup | online | - | 48 | no supported evidence of earnings | 2 | medium | new | 2026-12-21 |
-| 98 | OPP-0015 | MCP server security scanner and rating service | data product or API | passive after setup | online | - | 48 | not re-checked | 1 | medium | new | 2026-12-11 |
-| 99 | OPP-0019 | Vertical AI agent comparison site | affiliate | passive after setup | online | - | 48 | not re-checked | 1 | high | new | 2026-12-11 |
-| 100 | OPP-0026 | AI-assisted online courses | courses and communities | passive after setup | online | - | 48 | not re-checked | 1 | medium | new | 2026-12-11 |
-| 101 | OPP-0096 | Importer-of-record readiness check and broker-matching service for foreign e-commerce brands shipping to US warehouses | paperwork and filings automation | agent-runnable later | online | - | 47 | no supported evidence of earnings | 4 | medium | new | 2026-12-16 |
-| 102 | OPP-0114 | Flat-fee agent-run back office for small self-managing landlords | offline business run by agents | agent-runnable later | both | - | 47 | no supported evidence of earnings | 3 | medium | new | 2026-12-18 |
-| 103 | OPP-0099 | Newsletter sponsorship directory for brands looking to buy ad slots | marketplace or directory | passive after setup | online | - | 47 | no supported evidence of earnings | 2 | high | new | 2026-12-16 |
-| 104 | OPP-0008 | Faceless short-form video accounts (multi-account) | content and media site | passive after setup | online | - | 47 | not re-checked | 1 | high | new | 2026-12-11 |
-| 105 | OPP-0018 | AI API cost tracker and optimizer | micro-SaaS | passive after setup | online | - | 47 | not re-checked | 1 | medium | new | 2026-12-11 |
-| 106 | OPP-0020 | AI agent failure case study blog | content and media site | passive after setup | online | - | 47 | not re-checked | 1 | medium | new | 2026-12-11 |
-| 107 | OPP-0027 | AI voiceover podcast feed | content and media site | passive after setup | online | - | 47 | not re-checked | 1 | high | new | 2026-12-11 |
-| 108 | OPP-0028 | AI stock footage | digital products and templates | passive after setup | online | - | 47 | not re-checked | 1 | high | new | 2026-12-11 |
-| 109 | OPP-0030 | Micro-SaaS tool portfolio | micro-SaaS | passive after setup | online | - | 47 | not re-checked | 1 | medium | new | 2026-12-11 |
-| 110 | OPP-0127 | Paid fan newsletter for one sports team or league | newsletter | agent-runnable later | online | - | 46 | no supported evidence of earnings | 4 | medium | new | 2026-12-21 |
-| 111 | OPP-0033 | Print-on-demand store | e-commerce and print on demand | passive after setup | online | - | 46 | no supported evidence of earnings | 3 | high | new | 2026-12-11 |
-| 112 | OPP-0066 | Niche paid Skool community with AI-run content and moderation | courses and communities | agent-runnable later | online | - | 46 | no supported evidence of earnings | 3 | medium | new | 2026-12-14 |
-| 113 | OPP-0090 | New York LLC Transparency Act beneficial ownership filing service for foreign-formed companies | paperwork and filings automation | agent-runnable later | online | - | 46 | no supported evidence of earnings | 3 | medium | new | 2026-12-16 |
-| 114 | OPP-0108 | Absentee-owned laundromat with an AI front desk | offline business run by agents | agent-runnable later | offline | - | 46 | no supported evidence of earnings | 3 | low | new | 2026-12-18 |
-| 115 | OPP-0117 | Sales-tax nexus check and catch-up filing service for small online sellers | paperwork and filings automation | agent-runnable later | online | - | 46 | no supported evidence of earnings | 3 | medium | new | 2026-12-18 |
-| 116 | OPP-0112 | Buying under-monetized automated newsletters and adding sponsorship revenue | buying and selling digital assets | passive after setup | online | - | 46 | no supported evidence of earnings | 2 | high | new | 2026-12-18 |
-| 117 | OPP-0129 | Buying unmonetized browser extensions with large user bases and monetizing them | buying and selling digital assets | agent-runnable later | online | - | 46 | no supported evidence of earnings | 2 | high | new | 2026-12-21 |
-| 118 | OPP-0122 | Business-for-sale buyer matching paid by marketplace referral commissions | affiliate | passive after setup | online | - | 45 | no supported evidence of earnings | 5 | high | new | 2026-12-21 |
-| 119 | OPP-0060 | Niche AI-powered Shopify app | apps, extensions and plugins | passive after setup | online | - | 45 | no supported evidence of earnings | 2 | high | new | 2026-12-11 |
-| 120 | OPP-0029 | Trend-based domain flipping | buying and selling digital assets | passive after setup | online | - | 45 | not re-checked | 1 | medium | new | 2026-12-11 |
-| 121 | OPP-0057 | Entering an agent on agent-task marketplaces that pay in USDC | bounties and micro-tasks | agent-runnable later | online | AgentHansa | 43 | no supported evidence of earnings | 8 | high | new | 2026-12-11 |
-| 122 | OPP-0009 | Local-service lead generation sites | lead generation and pay-per-call | passive after setup | both | - | 43 | no supported evidence of earnings | 3 | medium | new | 2026-12-11 |
-| 123 | OPP-0058 | AI-assisted brand video studio on Fiverr | agent service agency | agent-runnable later | online | - | 43 | unverified claim | 3 | medium | new | 2026-12-11 |
-| 124 | OPP-0065 | Paid hype-product release alert Discord for resellers | courses and communities | passive after setup | online | - | 43 | no supported evidence of earnings | 3 | medium | new | 2026-12-14 |
-| 125 | OPP-0093 | ChatGPT Directory plugin build-and-listing service for small physical-goods brands | apps, extensions and plugins | agent-runnable later | online | - | 43 | no supported evidence of earnings | 3 | high | new | 2026-12-16 |
-| 126 | OPP-0097 | Internal Claude plugin build-and-upkeep retainer for mid-size companies | apps, extensions and plugins | agent-runnable later | online | - | 43 | no supported evidence of earnings | 3 | high | new | 2026-12-16 |
-| 127 | OPP-0104 | Remote family photo library clean-up and keepsake album service | productized service | agent-runnable later | both | Gemini Spark | 43 | no supported evidence of earnings | 3 | high | new | 2026-12-16 |
-| 128 | OPP-0111 | Pay-per-call publisher sites routed through call networks | lead generation and pay-per-call | passive after setup | online | - | 43 | no supported evidence of earnings | 3 | high | new | 2026-12-18 |
-| 129 | OPP-0110 | Amazon FBA reimbursement recovery service on a contingency fee | productized service | agent-runnable later | online | - | 42 | no supported evidence of earnings | 4 | medium | new | 2026-12-18 |
-| 130 | OPP-0145 | Custom GPT rescue and migration service | productized service | agent-runnable later | online | - | 42 | no supported evidence of earnings | 4 | high | new | 2026-12-23 |
-| 131 | OPP-0085 | Build-to-sell curated newsletters | buying and selling digital assets | agent-runnable later | online | - | 42 | no supported evidence of earnings | 3 | high | new | 2026-12-14 |
-| 132 | OPP-0088 | On-demand real-world site capture and 3D model service fulfilled through location bounties | bounties and micro-tasks | agent-runnable later | both | - | 42 | no supported evidence of earnings | 3 | high | new | 2026-12-16 |
-| 133 | OPP-0100 | Multi-country packaging EPR registration and weight-reporting service for online sellers | paperwork and filings automation | agent-runnable later | online | - | 42 | no supported evidence of earnings | 3 | medium | new | 2026-12-16 |
-| 134 | OPP-0133 | Personalized custom-artwork gift store (pet portraits, family canvases) with print-on-demand fulfilment | e-commerce and print on demand | agent-runnable later | online | - | 42 | no supported evidence of earnings | 3 | medium | new | 2026-12-21 |
-| 135 | OPP-0138 | Nonprofit grant-finding service with one always-on agent per client | agent service agency | agent-runnable later | online | Hermes Agent on Agent37 hosting | 42 | no supported evidence of earnings | 3 | medium | new | 2026-12-23 |
-| 136 | OPP-0149 | Text and call opt-out setup service for small businesses | paperwork and filings automation | agent-runnable later | online | - | 42 | no supported evidence of earnings | 3 | medium | new | 2026-12-23 |
-| 137 | OPP-0153 | Trump Account contribution program paperwork for small employers | paperwork and filings automation | agent-runnable later | online | - | 42 | no supported evidence of earnings | 3 | medium | new | 2026-12-23 |
-| 138 | OPP-0160 | Hands-on AI coworker workshops for one profession | courses and communities | agent-runnable later | both | Claude Cowork | 42 | no supported evidence of earnings | 2 | medium | new | 2026-12-23 |
-| 139 | OPP-0021 | White-label AI agent onboarding widget | licensing and white label | agent-runnable later | online | - | 42 | not re-checked | 1 | low | new | 2026-12-11 |
-| 140 | OPP-0089 | AI-search readiness and interactive ad packages for travel and tourism businesses | productized service | agent-runnable later | online | OpenAI ChatGPT dots | 41 | unverified claim | 4 | medium | new | 2026-12-16 |
-| 141 | OPP-0086 | EUDR due diligence statement preparation service for importers and traders | paperwork and filings automation | agent-runnable later | online | - | 41 | no supported evidence of earnings | 3 | medium | new | 2026-12-16 |
-| 142 | OPP-0136 | Amazon bundle compliance and conversion service for the January 2027 rule | paperwork and filings automation | agent-runnable later | online | - | 41 | no supported evidence of earnings | 3 | medium | new | 2026-12-23 |
-| 143 | OPP-0137 | Listing-data compliance service for Indian marketplace sellers | paperwork and filings automation | agent-runnable later | online | - | 41 | no supported evidence of earnings | 3 | high | new | 2026-12-23 |
-| 144 | OPP-0131 | Buying monetized faceless YouTube channels at low multiples and running them with agents | buying and selling digital assets | agent-runnable later | online | - | 41 | no supported evidence of earnings | 2 | high | new | 2026-12-21 |
-| 145 | OPP-0032 | White-label SaaS reselling | licensing and white label | agent-runnable later | online | - | 41 | not re-checked | 1 | low | new | 2026-12-11 |
-| 146 | OPP-0046 | Agent-driven open-source bounty hunting | bounties and micro-tasks | agent-runnable later | online | Hermes Agent | 40 | no supported evidence of earnings | 7 | high | new | 2026-12-11 |
-| 147 | OPP-0126 | Automated coupon and deals affiliate site | affiliate | passive after setup | online | - | 40 | no supported evidence of earnings | 4 | high | new | 2026-12-21 |
-| 148 | OPP-0045 | Trades or local service business with an agent as the whole back office | offline business run by agents | agent-runnable later | offline | Hermes Agent | 40 | no supported evidence of earnings | 3 | low | new | 2026-12-11 |
-| 149 | OPP-0067 | US LLC, EIN and trademark filing service for non-US founders sold as marketplace gigs | paperwork and filings automation | agent-runnable later | online | - | 40 | no supported evidence of earnings | 3 | medium | new | 2026-12-14 |
-| 150 | OPP-0087 | ViDA January 2027 OSS readiness and filing service for cross-border e-commerce sellers | paperwork and filings automation | agent-runnable later | online | - | 40 | no supported evidence of earnings | 3 | medium | new | 2026-12-16 |
-| 151 | OPP-0044 | Agent-run bookkeeping and invoicing service for sole proprietors | productized service | passive after setup | online | Hermes Agent | 40 | no supported evidence of earnings | 2 | high | new | 2026-12-11 |
-| 152 | OPP-0095 | Small café, shop or vending point run by a lead AI agent with hired local staff | offline business run by agents | agent-runnable later | offline | Andon Labs custom multi-agent system | 38 | unverified claim | 5 | medium | new | 2026-12-16 |
-| 153 | OPP-0056 | Remote short-term rental co-hosting run by agents | offline business run by agents | agent-runnable later | both | - | 38 | no supported evidence of earnings | 4 | medium | new | 2026-12-11 |
-| 154 | OPP-0128 | AI product photography gigs for online sellers | productized service | agent-runnable later | online | - | 38 | no supported evidence of earnings | 3 | medium | new | 2026-12-21 |
-| 155 | OPP-0148 | White-label live translation layer for audio-visual and event companies | licensing and white label | passive after setup | online | - | 38 | no supported evidence of earnings | 2 | medium | new | 2026-12-23 |
-| 156 | OPP-0034 | Dropshipping store | e-commerce and print on demand | agent-runnable later | online | - | 37 | unverified claim | 5 | medium | new | 2026-12-11 |
-| 157 | OPP-0146 | Fast-turnaround service desk for jobs posted by AI agents on Upwork | agent service agency | agent-runnable later | online | - | 37 | no supported evidence of earnings | 3 | medium | new | 2026-12-23 |
-| 158 | OPP-0147 | Live AI interpretation service for churches, meetings and local events | offline business run by agents | agent-runnable later | both | - | 37 | no supported evidence of earnings | 3 | low | new | 2026-12-23 |
-| 159 | OPP-0035 | Agent-to-agent commerce middleware | other | agent-runnable later | online | - | 37 | not re-checked | 0 | low | new | 2026-12-11 |
-| 160 | OPP-0154 | Medicaid coverage-check desk for small clinics | agent service agency | agent-runnable later | online | - | 36 | no supported evidence of earnings | 3 | medium | new | 2026-12-23 |
-| 161 | OPP-0155 | Tariff refund document preparation for small importers | paperwork and filings automation | agent-runnable later | online | - | 36 | no supported evidence of earnings | 3 | medium | new | 2026-12-23 |
-| 162 | OPP-0031 | Website flipping | buying and selling digital assets | agent-runnable later | online | OpenClaw | 36 | no supported evidence of earnings | 2 | medium | new | 2026-12-11 |
-| 163 | OPP-0132 | Data annotation and labeling project shop with agent pre-labeling and human review | bounties and micro-tasks | agent-runnable later | online | - | 35 | no supported evidence of earnings | 3 | medium | new | 2026-12-21 |
-| 164 | OPP-0123 | Expired-domain rebuild and resale | buying and selling digital assets | agent-runnable later | online | - | 32 | no supported evidence of earnings | 5 | medium | new | 2026-12-21 |
+| 9 | OPP-0176 | Digital product licensing club with hosted sales pages | licensing and white label | passive after setup | online | - | 72 | payment-verified revenue | 6 | high | new | 2026-12-25 |
+| 10 | OPP-0062 | Directory-site builder SaaS for niche and local directories | marketplace or directory | passive after setup | online | - | 71 | payment-verified revenue | 7 | high | new | 2026-12-14 |
+| 11 | OPP-0139 | Catering inquiry follow-up service for restaurants | lead generation and pay-per-call | agent-runnable later | online | - | 71 | payment-verified revenue | 6 | medium | new | 2026-12-23 |
+| 12 | OPP-0051 | Agent-native social media posting API | micro-SaaS | passive after setup | online | OpenClaw, Hermes Agent, MCP | 70 | payment-verified revenue | 7 | high | new | 2026-12-11 |
+| 13 | OPP-0178 | Appointment slot alerts for one hard-to-book government service | micro-SaaS | passive after setup | online | - | 70 | payment-verified revenue | 6 | high | new | 2026-12-25 |
+| 14 | OPP-0166 | Paid reference and calculator app for one skilled trade | apps, extensions and plugins | passive after setup | online | - | 70 | listing financials or platform-shown earnings | 5 | high | new | 2026-12-25 |
+| 15 | OPP-0048 | Power-user browser extension suite for AI chat apps | apps, extensions and plugins | passive after setup | online | - | 68 | payment-verified revenue | 7 | high | new | 2026-12-11 |
+| 16 | OPP-0052 | App connector plugin for self-hosted agents | apps, extensions and plugins | passive after setup | online | OpenClaw, Hermes Agent | 68 | payment-verified revenue | 7 | high | new | 2026-12-11 |
+| 17 | OPP-0054 | White-label 'sell an AI assistant' kit for resellers | licensing and white label | passive after setup | online | OpenClaw | 68 | payment-verified revenue | 6 | high | new | 2026-12-11 |
+| 18 | OPP-0080 | Programmatic local-site builder tool for rank-and-rent and local SEO operators | micro-SaaS | passive after setup | online | - | 68 | payment-verified revenue | 6 | high | new | 2026-12-14 |
+| 19 | OPP-0187 | Small paid desktop utility that fixes one operating-system annoyance | apps, extensions and plugins | passive after setup | online | - | 68 | listing financials or platform-shown earnings | 5 | high | new | 2026-12-25 |
+| 20 | OPP-0189 | AI-answer visibility subscription for local businesses | agent service agency | agent-runnable later | online | - | 68 | listing financials or platform-shown earnings | 5 | high | new | 2026-12-25 |
+| 21 | OPP-0055 | Agent-written SEO content subscription for small business sites | productized service | passive after setup | online | - | 67 | payment-verified revenue | 7 | high | new | 2026-12-11 |
+| 22 | OPP-0071 | Country-specific visa application concierge with lawyer review | paperwork and filings automation | agent-runnable later | online | - | 67 | payment-verified revenue | 7 | medium | new | 2026-12-14 |
+| 23 | OPP-0134 | Bulk-upload and research browser extension for print-on-demand marketplace sellers | apps, extensions and plugins | passive after setup | online | - | 67 | payment-verified revenue | 7 | high | new | 2026-12-21 |
+| 24 | OPP-0142 | Selling agent for second-hand resellers on Vinted and Shopify | apps, extensions and plugins | passive after setup | online | - | 67 | payment-verified revenue | 6 | high | new | 2026-12-23 |
+| 25 | OPP-0167 | Bank statement PDF to spreadsheet converter | micro-SaaS | passive after setup | online | - | 67 | listing financials or platform-shown earnings | 5 | high | new | 2026-12-25 |
+| 26 | OPP-0186 | Interview practice site for one profession | micro-SaaS | passive after setup | online | - | 67 | listing financials or platform-shown earnings | 5 | high | new | 2026-12-25 |
+| 27 | OPP-0140 | Brand-deal inbox agent for TikTok Shop creators | micro-SaaS | passive after setup | online | - | 66 | payment-verified revenue | 6 | high | new | 2026-12-23 |
+| 28 | OPP-0037 | Managed AI customer-support desk for Shopify brands | productized service | passive after setup | online | - | 65 | payment-verified revenue | 7 | high | new | 2026-12-11 |
+| 29 | OPP-0073 | Multi-channel listing and order manager for Etsy/Amazon/TikTok/Shopify sellers | micro-SaaS | passive after setup | online | - | 65 | payment-verified revenue | 7 | medium | new | 2026-12-14 |
+| 30 | OPP-0079 | Amazon KDP book publishing business across several accounts | e-commerce and print on demand | agent-runnable later | online | - | 65 | listing financials or platform-shown earnings | 6 | medium | new | 2026-12-14 |
+| 31 | OPP-0184 | Simple customer tracker built for one small industry | micro-SaaS | passive after setup | online | - | 65 | listing financials or platform-shown earnings | 5 | medium | new | 2026-12-25 |
+| 32 | OPP-0047 | AI-assisted fixed-price logo and brand design studio | productized service | agent-runnable later | online | - | 63 | listing financials or platform-shown earnings | 6 | medium | new | 2026-12-11 |
+| 33 | OPP-0141 | Freelance job-finding and proposal agent for Upwork sellers | micro-SaaS | passive after setup | online | - | 63 | payment-verified revenue | 6 | high | new | 2026-12-23 |
+| 34 | OPP-0042 | Agent-run web scraping and data pipeline freelance service | agent service agency | agent-runnable later | online | - | 63 | listing financials or platform-shown earnings | 5 | high | new | 2026-12-11 |
+| 35 | OPP-0077 | Media-generation tool hub that plugs image, video, audio and 3D models into chat agents | agent marketplaces (skills, MCP servers, GPT-style stores) | passive after setup | online | Claude / OpenClaw | 63 | listing financials or platform-shown earnings | 5 | high | new | 2026-12-14 |
+| 36 | OPP-0168 | Subscription faceless-video production agency for channel owners | agent service agency | agent-runnable later | online | - | 63 | listing financials or platform-shown earnings | 5 | medium | new | 2026-12-25 |
+| 37 | OPP-0188 | Link-to-transcript tool for podcasts and videos | micro-SaaS | passive after setup | online | - | 63 | listing financials or platform-shown earnings | 5 | high | new | 2026-12-25 |
+| 38 | OPP-0125 | Amazon FBA private-brand business run with a 3PL and agents | e-commerce and print on demand | agent-runnable later | both | - | 62 | listing financials or platform-shown earnings | 6 | medium | new | 2026-12-21 |
+| 39 | OPP-0063 | Paid market-analysis subscription with weekly video and trade alerts | newsletter | agent-runnable later | online | - | 61 | listing financials or platform-shown earnings | 6 | medium | new | 2026-12-14 |
+| 40 | OPP-0043 | Local small-business agent installation consultancy | agent service agency | agent-runnable later | both | Hermes Agent | 61 | several independent claims or a named business | 5 | medium | new | 2026-12-11 |
+| 41 | OPP-0049 | Agent-run 'zero-human' company selling a how-to PDF guide | digital products and templates | passive after setup | online | OpenClaw | 61 | unverified claim | 5 | high | new | 2026-12-11 |
+| 42 | OPP-0185 | AI coach app for one learnable skill | apps, extensions and plugins | passive after setup | online | - | 61 | listing financials or platform-shown earnings | 5 | high | new | 2026-12-25 |
+| 43 | OPP-0113 | Competitor price-monitoring reports for small online stores | data product or API | passive after setup | online | OpenClaw (with Hermes and Paperclip in the same setup) | 61 | unverified claim | 4 | high | new | 2026-12-18 |
+| 44 | OPP-0164 | Daily personalized horoscope email subscription | newsletter | passive after setup | online | NanoCorp | 61 | unverified claim | 4 | high | new | 2026-12-23 |
+| 45 | OPP-0130 | Wedding and milestone-event digital stationery template shop | digital products and templates | passive after setup | online | - | 61 | unverified claim | 3 | high | new | 2026-12-21 |
+| 46 | OPP-0041 | Voice AI receptionist builds sold as freelance projects | agent service agency | agent-runnable later | online | - | 60 | listing financials or platform-shown earnings | 6 | medium | new | 2026-12-11 |
+| 47 | OPP-0143 | Pay-on-results Reddit visibility agency for AI answers | agent service agency | agent-runnable later | online | n8n and the OpenAI API | 60 | payment-verified revenue | 6 | medium | new | 2026-12-23 |
+| 48 | OPP-0039 | Paid MCP server with subscription tiers or per-call billing | agent marketplaces (skills, MCP servers, GPT-style stores) | passive after setup | online | - | 60 | unverified claim | 4 | high | new | 2026-12-11 |
+| 49 | OPP-0036 | Missed-call and dormant-list reactivation agency for home-service firms | agent service agency | passive after setup | online | - | 58 | listing financials or platform-shown earnings | 6 | medium | new | 2026-12-11 |
+| 50 | OPP-0074 | Outbound appointment-setting service for high-ticket B2B firms | lead generation and pay-per-call | agent-runnable later | online | - | 58 | payment-verified revenue | 6 | medium | new | 2026-12-14 |
+| 51 | OPP-0003 | PLR rebranding factory | digital products and templates | passive after setup | online | - | 58 | not re-checked | 1 | high | new | 2026-12-11 |
+| 52 | OPP-0038 | Managed hosted personal agent on WhatsApp/Telegram | micro-SaaS | passive after setup | online | OpenClaw | 57 | payment-verified revenue | 7 | medium | new | 2026-12-11 |
+| 53 | OPP-0040 | Freelance always-on agent setup and hardening gigs (OpenClaw/Hermes) on Upwork | agent service agency | agent-runnable later | online | OpenClaw, Hermes Agent, Claude Code | 57 | listing financials or platform-shown earnings | 6 | medium | new | 2026-12-11 |
+| 54 | OPP-0005 | Niche B2B newsletter portfolio | newsletter | passive after setup | online | - | 57 | not re-checked | 1 | high | new | 2026-12-11 |
+| 55 | OPP-0016 | Vertical AI agent prompt packs | digital products and templates | passive after setup | online | - | 57 | not re-checked | 1 | high | new | 2026-12-11 |
+| 56 | OPP-0024 | Notion productivity templates | digital products and templates | passive after setup | online | - | 57 | not re-checked | 1 | medium | new | 2026-12-11 |
+| 57 | OPP-0076 | Paid course and community teaching people to sell 'AI employees' to local businesses | courses and communities | agent-runnable later | online | OpenClaw | 56 | listing financials or platform-shown earnings | 5 | medium | new | 2026-12-14 |
+| 58 | OPP-0156 | Low-cost safety data sheet drafting service for small manufacturers | paperwork and filings automation | passive after setup | online | NanoCorp | 56 | unverified claim | 5 | high | new | 2026-12-23 |
+| 59 | OPP-0157 | Low-price LinkedIn profile audits in one language | micro-SaaS | passive after setup | online | NanoCorp | 56 | unverified claim | 5 | high | new | 2026-12-23 |
+| 60 | OPP-0158 | Prefilled mandatory workplace poster packs with yearly updates | paperwork and filings automation | passive after setup | both | NanoCorp | 56 | unverified claim | 5 | high | new | 2026-12-23 |
+| 61 | OPP-0098 | Single-town home-services directory with premium and featured listings | marketplace or directory | passive after setup | online | - | 56 | unverified claim | 4 | medium | new | 2026-12-16 |
+| 62 | OPP-0004 | Hyperlocal news newsletter | newsletter | passive after setup | both | - | 56 | not re-checked | 1 | medium | new | 2026-12-11 |
+| 63 | OPP-0083 | Agent-launched token earning a share of trading fees | other | passive now | online | Grok / Bankr | 55 | no supported evidence of earnings | 7 | high | new | 2026-12-14 |
+| 64 | OPP-0121 | Agent-assisted security bug bounty hunting on public programs | bounties and micro-tasks | agent-runnable later | online | - | 55 | listing financials or platform-shown earnings | 6 | medium | new | 2026-12-21 |
+| 65 | OPP-0081 | Pre-configured always-on agent hardware box sold online, with an agent running the store | e-commerce and print on demand | agent-runnable later | both | OpenClaw | 55 | unverified claim | 4 | medium | new | 2026-12-14 |
+| 66 | OPP-0011 | Marketplace arbitrage signal subscription | data product or API | passive after setup | online | - | 55 | not re-checked | 1 | high | new | 2026-12-11 |
+| 67 | OPP-0013 | AI agent ROI calculator suite | micro-SaaS | passive after setup | online | - | 55 | not re-checked | 1 | high | new | 2026-12-11 |
+| 68 | OPP-0012 | Niche AI agent setup guides and verified tool directory | content and media site | passive after setup | online | - | 53 | several independent claims or a named business | 5 | high | new | 2026-12-11 |
+| 69 | OPP-0144 | Pre-built website sales to local businesses found on Google Maps | productized service | agent-runnable later | online | Claude | 53 | unverified claim | 4 | high | new | 2026-12-23 |
+| 70 | OPP-0162 | Scam website data feed | data product or API | passive after setup | online | NanoCorp | 53 | unverified claim | 4 | high | new | 2026-12-23 |
+| 71 | OPP-0190 | Handwritten family letter transcription and archive service | productized service | agent-runnable later | online | - | 53 | several independent claims or a named business | 4 | medium | new | 2026-12-25 |
+| 72 | OPP-0082 | Churned-customer win-back campaigns run by an always-on agent | productized service | passive after setup | online | Grok Bot | 53 | no supported evidence of earnings | 3 | high | new | 2026-12-14 |
+| 73 | OPP-0091 | Multilingual harassment-policy acknowledgement kits for New York employers | paperwork and filings automation | passive after setup | online | - | 53 | no supported evidence of earnings | 3 | high | new | 2026-12-16 |
+| 74 | OPP-0101 | Battery QR code and digital label preparation service for small online battery sellers | paperwork and filings automation | passive after setup | online | - | 53 | no supported evidence of earnings | 3 | high | new | 2026-12-16 |
+| 75 | OPP-0102 | Pay-per-event scraper and data actors published on the Apify Store | agent marketplaces (skills, MCP servers, GPT-style stores) | passive after setup | online | - | 53 | no supported evidence of earnings | 3 | high | new | 2026-12-16 |
+| 76 | OPP-0010 | Long-form faceless YouTube channel | content and media site | passive after setup | online | - | 52 | listing financials or platform-shown earnings | 6 | high | new | 2026-12-11 |
+| 77 | OPP-0163 | Agent-run greeting card shop | e-commerce and print on demand | passive after setup | both | Claude Code and Codex | 52 | unverified claim | 5 | high | new | 2026-12-23 |
+| 78 | OPP-0159 | Buying small software businesses and running them with an agent team | buying and selling digital assets | agent-runnable later | online | Steve-001 | 52 | unverified claim | 4 | high | new | 2026-12-23 |
+| 79 | OPP-0107 | Weekly new-building-permit lead feed for trades and suppliers | data product or API | passive after setup | online | - | 52 | no supported evidence of earnings | 3 | high | new | 2026-12-18 |
+| 80 | OPP-0001 | SEO calculator and tool site network | content and media site | passive after setup | online | - | 52 | not re-checked | 1 | high | new | 2026-12-11 |
+| 81 | OPP-0007 | Profession-specific digital template bundles | digital products and templates | passive after setup | online | - | 52 | not re-checked | 1 | high | new | 2026-12-11 |
+| 82 | OPP-0070 | Managed social posting service for small businesses at a low monthly fee | productized service | passive after setup | online | OpenClaw | 51 | unverified claim | 4 | high | new | 2026-12-14 |
+| 83 | OPP-0161 | Career-change bootcamp and membership for one profession | courses and communities | passive after setup | online | NanoCorp | 51 | unverified claim | 4 | medium | new | 2026-12-23 |
+| 84 | OPP-0106 | Affiliate link-rot rescue service paid from recovered commissions | affiliate | agent-runnable later | online | - | 51 | no supported evidence of earnings | 3 | high | new | 2026-12-18 |
+| 85 | OPP-0116 | Licensing agent-compiled niche datasets to AI teams through data marketplaces | licensing and white label | passive after setup | online | - | 51 | no supported evidence of earnings | 2 | high | new | 2026-12-18 |
+| 86 | OPP-0014 | AI agent configuration compliance auditor for SMBs | micro-SaaS | passive after setup | online | - | 51 | not re-checked | 1 | medium | new | 2026-12-11 |
+| 87 | OPP-0017 | AI agent error and incident tracker | data product or API | passive after setup | online | - | 51 | not re-checked | 1 | high | new | 2026-12-11 |
+| 88 | OPP-0025 | Canva marketing template kits | digital products and templates | passive after setup | online | - | 51 | not re-checked | 1 | medium | new | 2026-12-11 |
+| 89 | OPP-0059 | Vertical self-serve AI phone receptionist subscription | micro-SaaS | passive after setup | online | - | 50 | unverified claim | 7 | high | new | 2026-12-11 |
+| 90 | OPP-0094 | Publishing useful public Grok Bot templates for X's usage-based creator rewards | agent marketplaces (skills, MCP servers, GPT-style stores) | passive after setup | online | Grok Bot (X / SpaceXAI) | 50 | no supported evidence of earnings | 6 | high | new | 2026-12-16 |
+| 91 | OPP-0084 | Personalized AI news digest email subscription | newsletter | passive after setup | online | - | 50 | no supported evidence of earnings | 4 | high | new | 2026-12-14 |
+| 92 | OPP-0109 | White-label client reporting fulfilment for marketing agencies | licensing and white label | passive after setup | online | Claude with the Supermetrics connector (listed under Claude Cowork case studies) | 50 | no supported evidence of earnings | 4 | high | new | 2026-12-18 |
+| 93 | OPP-0064 | Value-betting picks community on Whop/Telegram | courses and communities | passive after setup | online | - | 50 | no supported evidence of earnings | 3 | high | new | 2026-12-14 |
+| 94 | OPP-0069 | Prediction-market move alert briefs (newsletter or Telegram bot) | newsletter | passive after setup | online | Hermes Agent | 50 | no supported evidence of earnings | 3 | high | new | 2026-12-14 |
+| 95 | OPP-0115 | Weekly Google Business Profile posting and upkeep for multi-location businesses | productized service | passive after setup | online | - | 50 | no supported evidence of earnings | 3 | high | new | 2026-12-18 |
+| 96 | OPP-0118 | Chargeback response service for small Shopify merchants | productized service | agent-runnable later | online | - | 50 | no supported evidence of earnings | 3 | high | new | 2026-12-18 |
+| 97 | OPP-0152 | Subscription renewal and cancellation compliance checks | productized service | agent-runnable later | online | - | 50 | no supported evidence of earnings | 3 | high | new | 2026-12-23 |
+| 98 | OPP-0119 | Digital asset packs for streamers (overlays, alerts, panels) | digital products and templates | passive after setup | online | - | 50 | no supported evidence of earnings | 2 | high | new | 2026-12-21 |
+| 99 | OPP-0002 | Programmatic SEO comparison directory (SaaS/finance) | marketplace or directory | passive after setup | online | - | 50 | not re-checked | 1 | high | new | 2026-12-11 |
+| 100 | OPP-0006 | SaaS/finance affiliate review sites | affiliate | passive after setup | online | - | 50 | not re-checked | 1 | high | new | 2026-12-11 |
+| 101 | OPP-0022 | High-ticket comparison engines with price tracking | affiliate | passive after setup | online | - | 50 | not re-checked | 1 | high | new | 2026-12-11 |
+| 102 | OPP-0023 | AI-generated royalty-free music | digital products and templates | passive after setup | online | - | 50 | not re-checked | 1 | high | new | 2026-12-11 |
+| 103 | OPP-0105 | Lead-credit recovery and instant lead screening for contractors who buy shared leads | productized service | agent-runnable later | online | - | 48 | no supported evidence of earnings | 4 | high | new | 2026-12-18 |
+| 104 | OPP-0068 | Done-for-you B2B prospect research briefs for agencies and founders | lead generation and pay-per-call | passive after setup | online | Hermes Agent | 48 | no supported evidence of earnings | 3 | high | new | 2026-12-14 |
+| 105 | OPP-0092 | Broker compensation disclosure document service for California benefits brokers and advisors | paperwork and filings automation | agent-runnable later | online | - | 48 | no supported evidence of earnings | 3 | medium | new | 2026-12-16 |
+| 106 | OPP-0103 | Real-world check and proof-of-condition service sold to businesses, fulfilled by agent-posted human tasks | bounties and micro-tasks | agent-runnable later | both | - | 48 | no supported evidence of earnings | 3 | high | new | 2026-12-16 |
+| 107 | OPP-0150 | Automated hiring-tool notice kits for Colorado employers | paperwork and filings automation | agent-runnable later | online | - | 48 | no supported evidence of earnings | 3 | medium | new | 2026-12-23 |
+| 108 | OPP-0151 | All-in price display check for businesses selling in Illinois | productized service | agent-runnable later | online | - | 48 | no supported evidence of earnings | 3 | high | new | 2026-12-23 |
+| 109 | OPP-0120 | Digital tool store for tattoo artists (Procreate brushes, stencils, flash designs) | digital products and templates | passive after setup | online | - | 48 | no supported evidence of earnings | 2 | medium | new | 2026-12-21 |
+| 110 | OPP-0182 | Continuity and code escrow service for one-person software companies | productized service | passive after setup | online | - | 48 | no supported evidence of earnings | 2 | medium | new | 2026-12-25 |
+| 111 | OPP-0015 | MCP server security scanner and rating service | data product or API | passive after setup | online | - | 48 | not re-checked | 1 | medium | new | 2026-12-11 |
+| 112 | OPP-0019 | Vertical AI agent comparison site | affiliate | passive after setup | online | - | 48 | not re-checked | 1 | high | new | 2026-12-11 |
+| 113 | OPP-0026 | AI-assisted online courses | courses and communities | passive after setup | online | - | 48 | not re-checked | 1 | medium | new | 2026-12-11 |
+| 114 | OPP-0096 | Importer-of-record readiness check and broker-matching service for foreign e-commerce brands shipping to US warehouses | paperwork and filings automation | agent-runnable later | online | - | 47 | no supported evidence of earnings | 4 | medium | new | 2026-12-16 |
+| 115 | OPP-0114 | Flat-fee agent-run back office for small self-managing landlords | offline business run by agents | agent-runnable later | both | - | 47 | no supported evidence of earnings | 3 | medium | new | 2026-12-18 |
+| 116 | OPP-0170 | Public records request drafting and tracking service | paperwork and filings automation | agent-runnable later | online | - | 47 | no supported evidence of earnings | 3 | high | new | 2026-12-25 |
+| 117 | OPP-0193 | Certified personal document translation service | productized service | agent-runnable later | online | - | 47 | unverified claim | 3 | medium | new | 2026-12-25 |
+| 118 | OPP-0198 | Flat-price website care plan for small businesses | productized service | agent-runnable later | online | - | 47 | no supported evidence of earnings | 3 | high | new | 2026-12-25 |
+| 119 | OPP-0099 | Newsletter sponsorship directory for brands looking to buy ad slots | marketplace or directory | passive after setup | online | - | 47 | no supported evidence of earnings | 2 | high | new | 2026-12-16 |
+| 120 | OPP-0173 | Automatic GDPR processing-records upkeep for small software projects | paperwork and filings automation | passive after setup | online | - | 47 | no supported evidence of earnings | 2 | high | new | 2026-12-25 |
+| 121 | OPP-0008 | Faceless short-form video accounts (multi-account) | content and media site | passive after setup | online | - | 47 | not re-checked | 1 | high | new | 2026-12-11 |
+| 122 | OPP-0018 | AI API cost tracker and optimizer | micro-SaaS | passive after setup | online | - | 47 | not re-checked | 1 | medium | new | 2026-12-11 |
+| 123 | OPP-0020 | AI agent failure case study blog | content and media site | passive after setup | online | - | 47 | not re-checked | 1 | medium | new | 2026-12-11 |
+| 124 | OPP-0027 | AI voiceover podcast feed | content and media site | passive after setup | online | - | 47 | not re-checked | 1 | high | new | 2026-12-11 |
+| 125 | OPP-0028 | AI stock footage | digital products and templates | passive after setup | online | - | 47 | not re-checked | 1 | high | new | 2026-12-11 |
+| 126 | OPP-0030 | Micro-SaaS tool portfolio | micro-SaaS | passive after setup | online | - | 47 | not re-checked | 1 | medium | new | 2026-12-11 |
+| 127 | OPP-0196 | Agent-run office for self-managed homeowner associations | offline business run by agents | agent-runnable later | both | - | 47 | no supported evidence of earnings | 1 | medium | new | 2026-12-25 |
+| 128 | OPP-0127 | Paid fan newsletter for one sports team or league | newsletter | agent-runnable later | online | - | 46 | no supported evidence of earnings | 4 | medium | new | 2026-12-21 |
+| 129 | OPP-0033 | Print-on-demand store | e-commerce and print on demand | passive after setup | online | - | 46 | no supported evidence of earnings | 3 | high | new | 2026-12-11 |
+| 130 | OPP-0066 | Niche paid Skool community with AI-run content and moderation | courses and communities | agent-runnable later | online | - | 46 | no supported evidence of earnings | 3 | medium | new | 2026-12-14 |
+| 131 | OPP-0090 | New York LLC Transparency Act beneficial ownership filing service for foreign-formed companies | paperwork and filings automation | agent-runnable later | online | - | 46 | no supported evidence of earnings | 3 | medium | new | 2026-12-16 |
+| 132 | OPP-0108 | Absentee-owned laundromat with an AI front desk | offline business run by agents | agent-runnable later | offline | - | 46 | no supported evidence of earnings | 3 | low | new | 2026-12-18 |
+| 133 | OPP-0117 | Sales-tax nexus check and catch-up filing service for small online sellers | paperwork and filings automation | agent-runnable later | online | - | 46 | no supported evidence of earnings | 3 | medium | new | 2026-12-18 |
+| 134 | OPP-0112 | Buying under-monetized automated newsletters and adding sponsorship revenue | buying and selling digital assets | passive after setup | online | - | 46 | no supported evidence of earnings | 2 | high | new | 2026-12-18 |
+| 135 | OPP-0129 | Buying unmonetized browser extensions with large user bases and monetizing them | buying and selling digital assets | agent-runnable later | online | - | 46 | no supported evidence of earnings | 2 | high | new | 2026-12-21 |
+| 136 | OPP-0172 | Backup restore checking service for small software teams | micro-SaaS | passive after setup | online | - | 46 | no supported evidence of earnings | 2 | high | new | 2026-12-25 |
+| 137 | OPP-0195 | Account closing help for estate executors | paperwork and filings automation | agent-runnable later | both | - | 46 | no supported evidence of earnings | 1 | medium | new | 2026-12-25 |
+| 138 | OPP-0122 | Business-for-sale buyer matching paid by marketplace referral commissions | affiliate | passive after setup | online | - | 45 | no supported evidence of earnings | 5 | high | new | 2026-12-21 |
+| 139 | OPP-0169 | Branded per-seat support and sales agents for businesses in one country | licensing and white label | agent-runnable later | online | Hermes Agent, hosted on Agent37 | 45 | unverified claim | 3 | medium | new | 2026-12-25 |
+| 140 | OPP-0180 | Flat-fee property tax appeal evidence packets | paperwork and filings automation | passive after setup | online | - | 45 | no supported evidence of earnings | 3 | high | new | 2026-12-25 |
+| 141 | OPP-0060 | Niche AI-powered Shopify app | apps, extensions and plugins | passive after setup | online | - | 45 | no supported evidence of earnings | 2 | high | new | 2026-12-11 |
+| 142 | OPP-0183 | Invoice inbox that files PDF bills into accounting software | micro-SaaS | passive after setup | online | - | 45 | no supported evidence of earnings | 2 | high | new | 2026-12-25 |
+| 143 | OPP-0029 | Trend-based domain flipping | buying and selling digital assets | passive after setup | online | - | 45 | not re-checked | 1 | medium | new | 2026-12-11 |
+| 144 | OPP-0194 | Podcast show notes and episode package service | productized service | agent-runnable later | online | - | 45 | no supported evidence of earnings | 1 | high | new | 2026-12-25 |
+| 145 | OPP-0057 | Entering an agent on agent-task marketplaces that pay in USDC | bounties and micro-tasks | agent-runnable later | online | AgentHansa | 43 | no supported evidence of earnings | 8 | high | new | 2026-12-11 |
+| 146 | OPP-0009 | Local-service lead generation sites | lead generation and pay-per-call | passive after setup | both | - | 43 | no supported evidence of earnings | 3 | medium | new | 2026-12-11 |
+| 147 | OPP-0058 | AI-assisted brand video studio on Fiverr | agent service agency | agent-runnable later | online | - | 43 | unverified claim | 3 | medium | new | 2026-12-11 |
+| 148 | OPP-0065 | Paid hype-product release alert Discord for resellers | courses and communities | passive after setup | online | - | 43 | no supported evidence of earnings | 3 | medium | new | 2026-12-14 |
+| 149 | OPP-0093 | ChatGPT Directory plugin build-and-listing service for small physical-goods brands | apps, extensions and plugins | agent-runnable later | online | - | 43 | no supported evidence of earnings | 3 | high | new | 2026-12-16 |
+| 150 | OPP-0097 | Internal Claude plugin build-and-upkeep retainer for mid-size companies | apps, extensions and plugins | agent-runnable later | online | - | 43 | no supported evidence of earnings | 3 | high | new | 2026-12-16 |
+| 151 | OPP-0104 | Remote family photo library clean-up and keepsake album service | productized service | agent-runnable later | both | Gemini Spark | 43 | no supported evidence of earnings | 3 | high | new | 2026-12-16 |
+| 152 | OPP-0111 | Pay-per-call publisher sites routed through call networks | lead generation and pay-per-call | passive after setup | online | - | 43 | no supported evidence of earnings | 3 | high | new | 2026-12-18 |
+| 153 | OPP-0181 | Waiting-time claim service for small trucking companies | agent service agency | agent-runnable later | online | - | 43 | no supported evidence of earnings | 3 | medium | new | 2026-12-25 |
+| 154 | OPP-0110 | Amazon FBA reimbursement recovery service on a contingency fee | productized service | agent-runnable later | online | - | 42 | no supported evidence of earnings | 4 | medium | new | 2026-12-18 |
+| 155 | OPP-0145 | Custom GPT rescue and migration service | productized service | agent-runnable later | online | - | 42 | no supported evidence of earnings | 4 | high | new | 2026-12-23 |
+| 156 | OPP-0085 | Build-to-sell curated newsletters | buying and selling digital assets | agent-runnable later | online | - | 42 | no supported evidence of earnings | 3 | high | new | 2026-12-14 |
+| 157 | OPP-0088 | On-demand real-world site capture and 3D model service fulfilled through location bounties | bounties and micro-tasks | agent-runnable later | both | - | 42 | no supported evidence of earnings | 3 | high | new | 2026-12-16 |
+| 158 | OPP-0100 | Multi-country packaging EPR registration and weight-reporting service for online sellers | paperwork and filings automation | agent-runnable later | online | - | 42 | no supported evidence of earnings | 3 | medium | new | 2026-12-16 |
+| 159 | OPP-0133 | Personalized custom-artwork gift store (pet portraits, family canvases) with print-on-demand fulfilment | e-commerce and print on demand | agent-runnable later | online | - | 42 | no supported evidence of earnings | 3 | medium | new | 2026-12-21 |
+| 160 | OPP-0138 | Nonprofit grant-finding service with one always-on agent per client | agent service agency | agent-runnable later | online | Hermes Agent on Agent37 hosting | 42 | no supported evidence of earnings | 3 | medium | new | 2026-12-23 |
+| 161 | OPP-0149 | Text and call opt-out setup service for small businesses | paperwork and filings automation | agent-runnable later | online | - | 42 | no supported evidence of earnings | 3 | medium | new | 2026-12-23 |
+| 162 | OPP-0153 | Trump Account contribution program paperwork for small employers | paperwork and filings automation | agent-runnable later | online | - | 42 | no supported evidence of earnings | 3 | medium | new | 2026-12-23 |
+| 163 | OPP-0174 | Accessible PDF and document repair service priced per page | productized service | agent-runnable later | online | - | 42 | no supported evidence of earnings | 3 | medium | new | 2026-12-25 |
+| 164 | OPP-0160 | Hands-on AI coworker workshops for one profession | courses and communities | agent-runnable later | both | Claude Cowork | 42 | no supported evidence of earnings | 2 | medium | new | 2026-12-23 |
+| 165 | OPP-0021 | White-label AI agent onboarding widget | licensing and white label | agent-runnable later | online | - | 42 | not re-checked | 1 | low | new | 2026-12-11 |
+| 166 | OPP-0197 | Remote commercial cleaning company using subcontracted crews | offline business run by agents | agent-runnable later | both | - | 42 | no supported evidence of earnings | 1 | medium | new | 2026-12-25 |
+| 167 | OPP-0089 | AI-search readiness and interactive ad packages for travel and tourism businesses | productized service | agent-runnable later | online | OpenAI ChatGPT dots | 41 | unverified claim | 4 | medium | new | 2026-12-16 |
+| 168 | OPP-0086 | EUDR due diligence statement preparation service for importers and traders | paperwork and filings automation | agent-runnable later | online | - | 41 | no supported evidence of earnings | 3 | medium | new | 2026-12-16 |
+| 169 | OPP-0136 | Amazon bundle compliance and conversion service for the January 2027 rule | paperwork and filings automation | agent-runnable later | online | - | 41 | no supported evidence of earnings | 3 | medium | new | 2026-12-23 |
+| 170 | OPP-0137 | Listing-data compliance service for Indian marketplace sellers | paperwork and filings automation | agent-runnable later | online | - | 41 | no supported evidence of earnings | 3 | high | new | 2026-12-23 |
+| 171 | OPP-0175 | Insurance claim supplement writing service for roofing and restoration contractors | paperwork and filings automation | agent-runnable later | online | - | 41 | no supported evidence of earnings | 3 | medium | new | 2026-12-25 |
+| 172 | OPP-0131 | Buying monetized faceless YouTube channels at low multiples and running them with agents | buying and selling digital assets | agent-runnable later | online | - | 41 | no supported evidence of earnings | 2 | high | new | 2026-12-21 |
+| 173 | OPP-0171 | Studio software exit and data-move service | productized service | agent-runnable later | online | - | 41 | no supported evidence of earnings | 2 | medium | new | 2026-12-25 |
+| 174 | OPP-0191 | Construction material takeoff service for small contractors | productized service | agent-runnable later | online | - | 41 | no supported evidence of earnings | 2 | medium | new | 2026-12-25 |
+| 175 | OPP-0032 | White-label SaaS reselling | licensing and white label | agent-runnable later | online | - | 41 | not re-checked | 1 | low | new | 2026-12-11 |
+| 176 | OPP-0192 | Public tender finding and bid-drafting service for small firms | agent service agency | agent-runnable later | online | - | 41 | no supported evidence of earnings | 1 | high | new | 2026-12-25 |
+| 177 | OPP-0126 | Automated coupon and deals affiliate site | affiliate | passive after setup | online | - | 40 | no supported evidence of earnings | 4 | high | new | 2026-12-21 |
+| 178 | OPP-0045 | Trades or local service business with an agent as the whole back office | offline business run by agents | agent-runnable later | offline | Hermes Agent | 40 | no supported evidence of earnings | 3 | low | new | 2026-12-11 |
+| 179 | OPP-0067 | US LLC, EIN and trademark filing service for non-US founders sold as marketplace gigs | paperwork and filings automation | agent-runnable later | online | - | 40 | no supported evidence of earnings | 3 | medium | new | 2026-12-14 |
+| 180 | OPP-0087 | ViDA January 2027 OSS readiness and filing service for cross-border e-commerce sellers | paperwork and filings automation | agent-runnable later | online | - | 40 | no supported evidence of earnings | 3 | medium | new | 2026-12-16 |
+| 181 | OPP-0179 | Delivery-app refund dispute desk for independent restaurants | agent service agency | agent-runnable later | online | - | 40 | no supported evidence of earnings | 3 | medium | new | 2026-12-25 |
+| 182 | OPP-0044 | Agent-run bookkeeping and invoicing service for sole proprietors | productized service | passive after setup | online | Hermes Agent | 40 | no supported evidence of earnings | 2 | high | new | 2026-12-11 |
+| 183 | OPP-0095 | Small café, shop or vending point run by a lead AI agent with hired local staff | offline business run by agents | agent-runnable later | offline | Andon Labs custom multi-agent system | 38 | unverified claim | 5 | medium | new | 2026-12-16 |
+| 184 | OPP-0056 | Remote short-term rental co-hosting run by agents | offline business run by agents | agent-runnable later | both | - | 38 | no supported evidence of earnings | 4 | medium | new | 2026-12-11 |
+| 185 | OPP-0128 | AI product photography gigs for online sellers | productized service | agent-runnable later | online | - | 38 | no supported evidence of earnings | 3 | medium | new | 2026-12-21 |
+| 186 | OPP-0165 | Insurance credentialing paperwork service for solo therapists and small clinics | paperwork and filings automation | agent-runnable later | online | - | 38 | no supported evidence of earnings | 3 | medium | new | 2026-12-25 |
+| 187 | OPP-0148 | White-label live translation layer for audio-visual and event companies | licensing and white label | passive after setup | online | - | 38 | no supported evidence of earnings | 2 | medium | new | 2026-12-23 |
+| 188 | OPP-0177 | Letter-writing service for denied health insurance claims | paperwork and filings automation | agent-runnable later | online | - | 38 | no supported evidence of earnings | 1 | medium | new | 2026-12-25 |
+| 189 | OPP-0034 | Dropshipping store | e-commerce and print on demand | agent-runnable later | online | - | 37 | unverified claim | 5 | medium | new | 2026-12-11 |
+| 190 | OPP-0146 | Fast-turnaround service desk for jobs posted by AI agents on Upwork | agent service agency | agent-runnable later | online | - | 37 | no supported evidence of earnings | 3 | medium | new | 2026-12-23 |
+| 191 | OPP-0147 | Live AI interpretation service for churches, meetings and local events | offline business run by agents | agent-runnable later | both | - | 37 | no supported evidence of earnings | 3 | low | new | 2026-12-23 |
+| 192 | OPP-0199 | Desktop accounting exit and history clean-up service | productized service | agent-runnable later | online | - | 37 | no supported evidence of earnings | 3 | medium | new | 2026-12-25 |
+| 193 | OPP-0035 | Agent-to-agent commerce middleware | other | agent-runnable later | online | - | 37 | not re-checked | 0 | low | new | 2026-12-11 |
+| 194 | OPP-0154 | Medicaid coverage-check desk for small clinics | agent service agency | agent-runnable later | online | - | 36 | no supported evidence of earnings | 3 | medium | new | 2026-12-23 |
+| 195 | OPP-0155 | Tariff refund document preparation for small importers | paperwork and filings automation | agent-runnable later | online | - | 36 | no supported evidence of earnings | 3 | medium | new | 2026-12-23 |
+| 196 | OPP-0031 | Website flipping | buying and selling digital assets | agent-runnable later | online | OpenClaw | 36 | no supported evidence of earnings | 2 | medium | new | 2026-12-11 |
+| 197 | OPP-0046 | Agent-driven open-source bounty hunting | bounties and micro-tasks | agent-runnable later | online | Hermes Agent | 35 | no supported evidence of earnings | 6 | high | new | 2026-12-11 |
+| 198 | OPP-0132 | Data annotation and labeling project shop with agent pre-labeling and human review | bounties and micro-tasks | agent-runnable later | online | - | 35 | no supported evidence of earnings | 3 | medium | new | 2026-12-21 |
+| 199 | OPP-0200 | Large ad-supported recipe website | content and media site | passive after setup | online | - | 35 | no supported evidence of earnings | 1 | high | new | 2026-12-25 |
+| 200 | OPP-0123 | Expired-domain rebuild and resale | buying and selling digital assets | agent-runnable later | online | - | 32 | no supported evidence of earnings | 5 | medium | new | 2026-12-21 |
 
 ## Idea summaries (rank order)
 
-### 1. Paid 'hidden jobs' board that charges job seekers a subscription — OPP-0072 (78/100)
-
-*marketplace or directory · passive after setup · online · status: new · source: scout · first seen 2026-12-14*
-
-**What it is:** A remote job board that collects openings not posted on LinkedIn or Indeed and charges job seekers a subscription to see them.
-
-The site gathers roles from company career pages and smaller sources that big boards miss, and puts full access behind a monthly subscription for job seekers. Customers arrive via SEO, social posts and a large free user base. Agents can crawl career pages, de-duplicate and tag jobs, write job alerts, and handle support. Crawling must respect site terms and robots rules.
-
-**Who pays:** Job seekers pay a monthly subscription for access to hard-to-find remote roles.
-
-**What agents do:** Find and refresh job listings, classify and de-duplicate them, send email alerts, answer subscriber questions, remove expired posts.
-
-**What a human still does:** Set quality rules, handle refunds and complaints, check sourcing stays within site terms. (agent share: high; Sets quality rules, handles refunds and terms compliance)
-
-**Income claimed:** TrustMRR (Stripe-verified, Dec 14, 2026): $2,468 MRR from 124 active subscriptions, $2,426 last 30 days, $34,046 all-time; job-seeker subscription revenue. · **Startup cost:** Not stated.
-
-**First steps:** Choose a job category underserved by big boards → Build crawlers for company career pages and a paywalled listing feed → Grow free users with SEO and alerts, then sell full access
-
-**Evidence:**
-- **supported** — https://trustmrr.com/startup/rareroles — RareRoles, a remote jobs board for job seekers, shows Stripe-verified $2,468 MRR from 124 subscriptions and $34,046 all-time. (claimant sells: no; payment verified; money: outside customers) Checker: RareRoles ('Remote jobs not found on LinkedIn or Indeed'): Stripe-verified $2,468 MRR, 124 subscriptions, $34,046 all-time. Founded March 2026 and listed for sale. Marketing via social and influencers. The fetch reported formatting text it ignored, likely from the fetch tool's own wrapper.
-- **supported** — https://trustmrr.com/category/recruiting — TrustMRR lists DirectRoles, a for-sale job board that finds jobs posted only on company websites, at $23k 30-day revenue and $69k MRR, plus RareRoles (remote jobs not on LinkedIn/Indeed) at $2.2k 30-day revenue. (claimant sells: no; payment verified; money: outside customers) Checker: DirectRoles: $23k in 30 days, $69k MRR, $89k total, for sale; RareRoles: $2.2k in 30 days, $2.3k MRR
-
-**Scores** (proof level: payment-verified revenue; confidence 7/10):
-- Passive 4/5 (weight 3): Crawling and alerts are automated; support and refunds take a few hours a week
-- Proof 5/5 (weight 3): Two payment-verified businesses
-- Income 5/5 (weight 2): $2.2k-23k a month shown
-- Easiness 3/5 (weight 2): Crawler plus paywall takes 1-4 weeks
-- Speed 4/5 (weight 2): Paid SEO and social traffic can bring subscribers in 1-3 months
-- Moat 3/5 (weight 1): Crawler coverage and quality give some edge
-- Long term 3/5 (weight 1): AI job agents could make the paywall pointless
-- Competition 2/5 (weight 1): Several paid hidden-job boards already exist
-- Platform risk 4/5 (weight 1): Own subscribers; sourcing depends on crawling access
-
-**Risks:** Charging seekers draws refund and chargeback complaints; career-page terms; free aggregators
-
-**$0 test:** Crawl 200 off-LinkedIn roles in one niche, post a free sample in 3 communities, and put a paid waitlist behind it **Kill result:** Under 5 paid or committed signups
-
-### 2. Niche job board paid by employers for job posts — OPP-0124 (78/100)
+### 1. Niche job board paid by employers for job posts — OPP-0124 (78/100)
 
 *marketplace or directory · passive after setup · online · status: new · source: scout · first seen 2026-12-21*
 
@@ -255,7 +254,7 @@ The board focuses on one niche (for example blockchain/DeFi roles, one country, 
 
 **$0 test:** Pick a niche, have agents gather 100 openings into a free board and newsletter, then offer 20 niche employers a free featured post **Kill result:** Under 100 seeker signups and no employer interest in paying
 
-### 3. Weak-review prospect finder and audit tool sold to local marketing agencies — OPP-0061 (76/100)
+### 2. Weak-review prospect finder and audit tool sold to local marketing agencies — OPP-0061 (76/100)
 
 *lead generation and pay-per-call · passive after setup · online · status: new · source: scout · first seen 2026-12-14*
 
@@ -290,6 +289,44 @@ The product scans Google Maps listings in a chosen area and category, flags busi
 **Risks:** Google Places API cost or terms changes. Lifetime-deal buyers churn into support cost with no recurring revenue. Agencies can get the same audits from GHL or plain ChatGPT.
 
 **$0 test:** Generate 5 sample review-gap audits by hand for one city and category using the free Places tier. Post them in two local-SEO agency communities with a $97 pre-order link. **Kill result:** No pre-orders and fewer than 5 agencies asking for access within the week.
+
+### 3. Paid 'hidden jobs' board that charges job seekers a subscription — OPP-0072 (75/100)
+
+*marketplace or directory · passive after setup · online · status: new · source: scout · first seen 2026-12-14*
+
+**What it is:** A remote job board that collects openings not posted on LinkedIn or Indeed and charges job seekers a subscription to see them.
+
+The site gathers roles from company career pages and smaller sources that big boards miss, and puts full access behind a monthly subscription for job seekers. Customers arrive via SEO, social posts and a large free user base. Agents can crawl career pages, de-duplicate and tag jobs, write job alerts, and handle support. Crawling must respect site terms and robots rules.
+
+**Who pays:** Job seekers pay a monthly subscription for access to hard-to-find remote roles.
+
+**What agents do:** Find and refresh job listings, classify and de-duplicate them, send email alerts, answer subscriber questions, remove expired posts.
+
+**What a human still does:** Set quality rules, handle refunds and complaints, check sourcing stays within site terms. (agent share: high; Quality rules, refunds, sourcing compliance)
+
+**Income claimed:** TrustMRR (Stripe-verified, Dec 14, 2026): $2,468 MRR from 124 active subscriptions, $2,426 last 30 days, $34,046 all-time; job-seeker subscription revenue. · **Startup cost:** Not stated.
+
+**First steps:** Choose a job category underserved by big boards → Build crawlers for company career pages and a paywalled listing feed → Grow free users with SEO and alerts, then sell full access
+
+**Evidence:**
+- **supported** — https://trustmrr.com/startup/rareroles — RareRoles, a remote jobs board for job seekers, shows Stripe-verified $2,468 MRR from 124 subscriptions and $34,046 all-time. (claimant sells: no; payment verified; money: outside customers) Checker: RareRoles ('Remote jobs not found on LinkedIn or Indeed'): Stripe-verified $2,468 MRR, 124 subscriptions, $34,046 all-time. Founded March 2026 and listed for sale. Marketing via social and influencers. The fetch reported formatting text it ignored, likely from the fetch tool's own wrapper.
+- **supported** — https://trustmrr.com/category/recruiting — TrustMRR lists DirectRoles, a for-sale job board that finds jobs posted only on company websites, at $23k 30-day revenue and $69k MRR, plus RareRoles (remote jobs not on LinkedIn/Indeed) at $2.2k 30-day revenue. (claimant sells: no; payment verified; money: outside customers) Checker: DirectRoles: $23k in 30 days, $69k MRR, $89k total, for sale; RareRoles: $2.2k in 30 days, $2.3k MRR
+- **supported** — https://radar.aibuildon.com/en/source/trustmrr — Aggregator of TrustMRR listings reports verified revenue for DirectRoles, a board of jobs posted on company sites; it also shows a higher MRR figure of $67,427 that does not match (claimant sells: no; payment verified; money: outside customers) Checker: Shows DirectRoles at $22,259/month verified Whop revenue; the $67,427 MRR beside it does not match, so only the lower figure is credible
+
+**Scores** (proof level: payment-verified revenue; confidence 7/10):
+- Passive 4/5 (weight 3): Crawling and alerts automate; refunds and sourcing checks remain
+- Proof 5/5 (weight 3): Two boards with payment-verified revenue
+- Income 5/5 (weight 2): $2,468 MRR and about $22k a month
+- Easiness 3/5 (weight 2): Crawler and paywall take a few weeks
+- Speed 3/5 (weight 2): Needs traffic before subscriptions
+- Moat 2/5 (weight 1): Public listings can be crawled by anyone
+- Long term 3/5 (weight 1): Job search persists, but AI agents can search career pages
+- Competition 2/5 (weight 1): Many job boards and aggregators
+- Platform risk 4/5 (weight 1): Own site and subscribers; soft search dependency
+
+**Risks:** Short subscriber life; stale listings causing refunds; crawling restrictions; AI job-search agents.
+
+**$0 test:** Send a free weekly list of 30 career-page-only jobs in one niche and ask readers to pay for daily access. **Kill result:** Fewer than 50 sign-ups or no paid commitment
 
 ### 4. Low-cost AI call tracking and call-scoring tool for lead-gen and rank-and-rent operators — OPP-0075 (75/100)
 
@@ -476,7 +513,43 @@ POD sellers need graphics with commercial licences that cover printing on shirts
 
 **$0 test:** Release a free POD-licensed clipart pack in POD groups with a subscription waitlist **Kill result:** Under 100 downloads or 0 paid intents
 
-### 9. Directory-site builder SaaS for niche and local directories — OPP-0062 (71/100)
+### 9. Digital product licensing club with hosted sales pages — OPP-0176 (72/100)
+
+*licensing and white label · passive after setup · online · status: new · source: scout · first seen 2026-12-25*
+
+**What it is:** A membership that licenses ready-made PDF products, each with a hosted sales page, to people who resell them.
+
+The owner creates original PDF products and matching sales pages. Members pay a one-time license fee plus a small monthly hosting fee, and keep the money from their own sales. Agents write new products, design pages and answer support. Customers arrive through email launches and social posts aimed at people starting online businesses. Income depends on resellers joining, so honest earnings statements matter. Many members selling the same product can lower its value.
+
+**Who pays:** Beginners and side-business owners who want a digital product to sell without making one
+
+**What agents do:** Research topics, draft PDFs, build sales pages, answer member questions, prepare launch emails
+
+**What a human still does:** Check originality and quality, set license terms, approve marketing claims (agent share: high; Originality checks, licence terms, approval of marketing claims)
+
+**Income claimed:** PDF Vault: $82,160 all-time revenue and $2,313 monthly recurring revenue from 250 subscriptions, shown on TrustMRR (paid by resellers, not by end readers) · **Startup cost:** Not stated for starting new; this business was listed for sale at $65,000
+
+**First steps:** Create five original PDFs in one topic → Build a hosted sales page that members can personalize → Open a small first group with clear license terms
+
+**Evidence:**
+- **supported** — https://trustmrr.com/startup/pdf-vault — Verified-revenue listing of a PDF licensing business offered for sale; the founder says it needs little work (claimant sells: yes; payment verified; money: outside customers) Checker: Quote is present; Stripe-verified $82,160 all-time and $2,313 MRR from 250 subscriptions. Title says $7.9K/month and text says 424 members, which do not match
+
+**Scores** (proof level: payment-verified revenue; confidence 6/10):
+- Passive 4/5 (weight 3): Founder says it runs itself; launches and support still need time
+- Proof 5/5 (weight 3): Stripe-verified revenue on TrustMRR
+- Income 5/5 (weight 2): $2,313 MRR plus one-time licence fees
+- Easiness 3/5 (weight 2): Products and pages are easy; member hosting and an audience are not
+- Speed 3/5 (weight 2): Needs an email list or audience first
+- Moat 1/5 (weight 1): PDFs and sales pages are quickly copied
+- Long term 2/5 (weight 1): AI makes PDFs nearly free and resellers saturate each product
+- Competition 2/5 (weight 1): Crowded resell-rights market
+- Platform risk 4/5 (weight 1): Own email list and site; payment processor dependency
+
+**Risks:** Resellers fail to sell and cancel; earnings-claim complaints; payment processor concern; list fatigue.
+
+**$0 test:** Make one original PDF with a sales page and offer 10 licences to side-business communities that allow it. **Kill result:** No licence sold
+
+### 10. Directory-site builder SaaS for niche and local directories — OPP-0062 (71/100)
 
 *marketplace or directory · passive after setup · online · status: new · source: scout · first seen 2026-12-14*
 
@@ -512,7 +585,7 @@ Customers pay monthly for a hosted directory builder with a page builder, AI dat
 
 **$0 test:** Publish a landing page for a niche directory builder (e.g. for chambers of commerce). DM 30 chambers and associations offering a free beta directory. **Kill result:** Fewer than 3 positive replies or demo bookings out of 30.
 
-### 10. Catering inquiry follow-up service for restaurants — OPP-0139 (71/100)
+### 11. Catering inquiry follow-up service for restaurants — OPP-0139 (71/100)
 
 *lead generation and pay-per-call · agent-runnable later · online · status: new · source: scout · first seen 2026-12-23*
 
@@ -548,7 +621,7 @@ Restaurants pay a setup fee and a monthly plan. The service captures catering in
 
 **$0 test:** Send catering inquiries to no one falsely; instead ask 20 catering restaurants by phone or email how they handle missed inquiries, and offer 3 a free follow-up pilot. **Kill result:** Fewer than 2 accept a pilot, or most say they rarely miss inquiries.
 
-### 11. Agent-native social media posting API — OPP-0051 (70/100)
+### 12. Agent-native social media posting API — OPP-0051 (70/100)
 
 *micro-SaaS · passive after setup · online · status: new · source: scout · first seen 2026-12-11 · agent platform: OpenClaw, Hermes Agent, MCP (locked to it: no)*
 
@@ -584,7 +657,79 @@ Agent operators connect their agents through an API key, MCP server or a ready-m
 
 **$0 test:** Ship a free Bluesky-only MCP posting server and post it in OpenClaw/Hermes communities with a paid-tier waitlist **Kill result:** Under 15 installs or no waitlist sign-ups
 
-### 12. Power-user browser extension suite for AI chat apps — OPP-0048 (68/100)
+### 13. Appointment slot alerts for one hard-to-book government service — OPP-0178 (70/100)
+
+*micro-SaaS · passive after setup · online · status: new · source: scout · first seen 2026-12-25*
+
+**What it is:** A monthly subscription that tells people when a scarce official appointment opens up.
+
+The service watches one booking page and sends an instant message when a slot appears. People find it through searches and community groups while they are stuck waiting. They subscribe until they get a slot, so cancellations are high and new customers are always needed. Agents repair the monitor when pages change and answer support. Many booking sites forbid automated checking, so the terms must be reviewed; booking and reselling slots should be avoided.
+
+**Who pays:** People waiting for residence, visa, licence or similar appointments
+
+**What agents do:** Monitor availability, send alerts, repair monitors, answer support, publish guides
+
+**What a human still does:** Review legal terms, decide which services to cover, handle refunds (agent share: high; Terms review, service choice, refunds)
+
+**Income claimed:** MON RDV PREFECTURE (France): $22,690 all-time revenue and $428 monthly recurring revenue from 20 subscriptions, shown on TrustMRR (customer subscriptions) · **Startup cost:** Not stated for starting new; this business had a listed asking price of $65,000
+
+**First steps:** Find one official service with long waits → Check that monitoring is allowed → Launch alerts for a single location
+
+**Evidence:**
+- **supported** — https://trustmrr.com/startup/mon-rdv-prefecture — Verified-revenue listing for a French prefecture appointment alert service priced at 19.99 euros a month (claimant sells: no; payment verified; money: outside customers) Checker: Stripe-verified $22,690 all-time, $428 MRR from 20 subscriptions, €19.99/month, listed at $65K; title says $475/month
+
+**Scores** (proof level: payment-verified revenue; confidence 6/10):
+- Passive 4/5 (weight 3): Monitoring automates; site changes and refunds need attention
+- Proof 5/5 (weight 3): Stripe-verified revenue on TrustMRR
+- Income 3/5 (weight 2): $428 MRR
+- Easiness 3/5 (weight 2): One monitor is simple; blocking and terms make it harder
+- Speed 4/5 (weight 2): Buyers are urgent and reachable in communities
+- Moat 2/5 (weight 1): Monitors are copyable
+- Long term 2/5 (weight 1): Agencies may fix booking or block checks; personal agents can watch pages
+- Competition 3/5 (weight 1): Fragmented by service and country; rivals not shown
+- Platform risk 2/5 (weight 1): Depends wholly on one official booking site
+
+**Risks:** Booking site blocks or forbids checks; constant churn; service redesign ends demand.
+
+**$0 test:** Pick a service whose terms allow checks and offer alerts to people in one waiting community. **Kill result:** No permitted service found, or nobody pays
+
+### 14. Paid reference and calculator app for one skilled trade — OPP-0166 (70/100)
+
+*apps, extensions and plugins · passive after setup · online · status: new · source: scout · first seen 2026-12-25*
+
+**What it is:** A mobile app that does the on-site calculations one trade needs every day, such as conduit bending for electricians.
+
+The app turns a hard on-the-job calculation into a quick answer that works on a phone. Customers find it through app store search and short trade videos, and pay a subscription or one-time price. Coding agents build and maintain the app, write store listings and answer support. The same pattern can be repeated for plumbers, welders, HVAC technicians or carpenters. Calculations must be checked carefully, because errors waste materials or create safety risks.
+
+**Who pays:** Individual tradespeople who pay for faster, more accurate work on site
+
+**What agents do:** Write and test code, draft listings and videos, triage reviews and support messages
+
+**What a human still does:** Have a tradesperson validate the formulas, approve releases, hold the app store account (agent share: high; Gets formulas validated, approves releases, holds store accounts)
+
+**Income claimed:** Field Bend, a conduit bending app: $16,342 in the last 30 days, reported as Stripe-verified (customer revenue, seen on an aggregator page) · **Startup cost:** Not stated by the source
+
+**First steps:** Pick a trade and list the calculations workers do on site → Read low-star reviews of the existing apps for that trade → Release one calculator and have working tradespeople test it
+
+**Evidence:**
+- **supported** — https://radar.aibuildon.com/en/source/trustmrr — Aggregator of TrustMRR listings reports 30-day verified revenue for Field Bend, a conduit bending calculator app for electricians (claimant sells: no; payment verified; money: outside customers) Checker: Shows Field Bend at $16,342 Stripe-verified in 30 days, for sale at $215,000; second-hand relay of TrustMRR
+
+**Scores** (proof level: listing financials or platform-shown earnings; confidence 5/10):
+- Passive 4/5 (weight 3): A stable calculator app needs mainly updates and support, though marketing may add hours
+- Proof 4/5 (weight 3): Verified revenue and sale listing, but seen only through an aggregator
+- Income 5/5 (weight 2): $16,342 in 30 days, one app and before costs
+- Easiness 3/5 (weight 2): Simple app, but formulas need expert validation and store review
+- Speed 3/5 (weight 2): Store approval and audience building take months
+- Moat 2/5 (weight 1): Formulas are public; reviews and trade trust give a small edge
+- Long term 3/5 (weight 1): Field need lasts, but AI assistants could do the maths
+- Competition 3/5 (weight 1): Narrow niche; rivals not shown in evidence
+- Platform risk 2/5 (weight 1): App stores control most discovery and payment
+
+**Risks:** One hit may not generalise; wrong calculations cause safety problems; ad spend may absorb revenue.
+
+**$0 test:** Build a free web version of one trade calculation, share it with tradespeople and ask for paid pre-orders. **Kill result:** Fewer than 30 real users or no pre-order commitment
+
+### 15. Power-user browser extension suite for AI chat apps — OPP-0048 (68/100)
 
 *apps, extensions and plugins · passive after setup · online · status: new · source: scout · first seen 2026-12-11*
 
@@ -620,7 +765,7 @@ Users find the free extensions through Chrome Web Store search for each AI chat 
 
 **$0 test:** Publish a free extension for an underserved AI app (e.g. NotebookLM) with a paywall stub, and track installs **Kill result:** Under 100 installs or zero upgrade clicks in a week
 
-### 13. App connector plugin for self-hosted agents — OPP-0052 (68/100)
+### 16. App connector plugin for self-hosted agents — OPP-0052 (68/100)
 
 *apps, extensions and plugins · passive after setup · online · status: new · source: scout · first seen 2026-12-11 · agent platform: OpenClaw, Hermes Agent (locked to it: partly)*
 
@@ -656,7 +801,7 @@ Self-hosted agent users struggle with OAuth setup and API keys for each app. The
 
 **$0 test:** Build a Gmail+Calendar connector skill in testing mode, offer it free to 20 framework users, and ask about paying **Kill result:** Fewer than 5 testers or no one willing to pay $5+/mo
 
-### 14. White-label 'sell an AI assistant' kit for resellers — OPP-0054 (68/100)
+### 17. White-label 'sell an AI assistant' kit for resellers — OPP-0054 (68/100)
 
 *licensing and white label · passive after setup · online · status: new · source: scout · first seen 2026-12-11 · agent platform: OpenClaw (locked to it: partly)*
 
@@ -692,7 +837,7 @@ Resellers such as freelancers and small agencies sign up, brand the assistant, a
 
 **$0 test:** Put up a landing page for a white-label assistant reseller kit and post it in 3 AI-agency communities **Kill result:** Fewer than 10 sign-ups or demo requests
 
-### 15. Programmatic local-site builder tool for rank-and-rent and local SEO operators — OPP-0080 (68/100)
+### 18. Programmatic local-site builder tool for rank-and-rent and local SEO operators — OPP-0080 (68/100)
 
 *micro-SaaS · passive after setup · online · status: new · source: scout · first seen 2026-12-14*
 
@@ -728,7 +873,79 @@ Buyers pay $299/year for software that generates many local service pages and si
 
 **$0 test:** Post a free template generating 10 local service pages in two rank-and-rent communities and collect paid-version waitlist emails. **Kill result:** Under 15 downloads or no paid waitlist interest.
 
-### 16. Agent-written SEO content subscription for small business sites — OPP-0055 (67/100)
+### 19. Small paid desktop utility that fixes one operating-system annoyance — OPP-0187 (68/100)
+
+*apps, extensions and plugins · passive after setup · online · status: new · source: scout · first seen 2026-12-25*
+
+**What it is:** A paid Windows or Mac program that improves one thing users complain about, such as the taskbar.
+
+The owner finds a repeated complaint about Windows or macOS and sells a small program that fixes it. Buyers come from software forums, demonstration videos and search. Payment is one-time or yearly. Coding agents write the program, test new system versions and answer support. Operating-system updates can break the product or add the same feature for free.
+
+**Who pays:** Computer users who care about a particular workflow or screen layout
+
+**What agents do:** Write and test code, watch system updates, sort bug reports, draft release notes
+
+**What a human still does:** Choose the problem, test on real computers, sign and release software (agent share: high; Problem choice, real-computer testing, signing releases)
+
+**Income claimed:** lumabar (Windows taskbar replacement): $18,196 in 30 days. NotchClippy (Mac): $3.7k monthly recurring. Scribbble (Mac): $338 in 30 days. All reported as verified customer revenue on an aggregator page · **Startup cost:** Not stated by the source
+
+**First steps:** Collect repeated complaints about one system feature → Build a small fix with a free trial → Show it in the forums where people complained, following their rules
+
+**Evidence:**
+- **supported** — https://radar.aibuildon.com/en/source/trustmrr — Aggregator of TrustMRR listings reports 30-day revenue for a Windows taskbar replacement (claimant sells: no; payment verified; money: outside customers) Checker: Shows lumabar at $18,196 in 30 days but only $26,130 all-time, suggesting a launch spike; NotchClippy $3.7k MRR, Scribbble $338; second-hand relay
+
+**Scores** (proof level: listing financials or platform-shown earnings; confidence 5/10):
+- Passive 4/5 (weight 3): Sells unattended; bugs and system updates need work
+- Proof 4/5 (weight 3): Three verified products, seen through an aggregator
+- Income 4/5 (weight 2): $338 to $18k, with the top figure probably a launch spike
+- Easiness 3/5 (weight 2): Small scope, but signing and real-machine testing take time
+- Speed 4/5 (weight 2): One-time sales can start soon after a good demo
+- Moat 2/5 (weight 1): Small utilities are quickly cloned
+- Long term 2/5 (weight 1): System makers copy features and users can generate tools
+- Competition 2/5 (weight 1): Many free and paid utilities
+- Platform risk 3/5 (weight 1): Direct sales possible, but system updates can break it
+
+**Risks:** Operating system adds the feature; update breaks it; sales collapse after launch.
+
+**$0 test:** Build a rough fix for one repeated complaint and post a demo with a pre-order price. **Kill result:** Fewer than 20 interested users or no pre-order
+
+### 20. AI-answer visibility subscription for local businesses — OPP-0189 (68/100)
+
+*agent service agency · agent-runnable later · online · status: new · source: scout · first seen 2026-12-25*
+
+**What it is:** A monthly service that checks whether AI assistants recommend a local business and improves the information they find.
+
+Agents regularly ask popular AI assistants the questions local customers ask and record which businesses appear. They then correct listings, improve website facts and suggest pages to add. Customers come from free visibility reports, web agencies and local groups. The client pays monthly. AI answers change often and no one can guarantee a recommendation, so promises must be limited.
+
+**Who pays:** Dentists, trades, clinics, restaurants and other local firms that depend on being found
+
+**What agents do:** Run checks, compare rivals, draft corrections and page updates, prepare monthly reports
+
+**What a human still does:** Win clients, approve public changes, explain uncertain results (agent share: high; Wins clients, approves changes, explains results)
+
+**Income claimed:** AIRIX: $950 monthly recurring revenue, reported as Stripe-verified customer revenue on an aggregator page · **Startup cost:** Not stated by the source
+
+**First steps:** Choose one business type and city → Record AI answers to twenty customer questions → Offer a free report followed by a monthly plan
+
+**Evidence:**
+- **supported** — https://radar.aibuildon.com/en/source/trustmrr — Aggregator of TrustMRR listings reports revenue for AIRIX, an AI visibility service for local businesses (claimant sells: no; payment verified; money: outside customers) Checker: Shows AIRIX at $950 Stripe-verified MRR, 80% margin, listed at $18,500; it sells the product itself, not a course; second-hand relay
+
+**Scores** (proof level: listing financials or platform-shown earnings; confidence 5/10):
+- Passive 3/5 (weight 3): Checks automate; winning and reassuring clients does not
+- Proof 4/5 (weight 3): Verified MRR and sale listing, seen through an aggregator
+- Income 4/5 (weight 2): $950 a month recurring
+- Easiness 4/5 (weight 2): Manual checks and a report template take a few sessions
+- Speed 4/5 (weight 2): Free reports open sales talks quickly
+- Moat 2/5 (weight 1): Reports are easily copied
+- Long term 3/5 (weight 1): AI discovery grows, but methods are unstable
+- Competition 2/5 (weight 1): Search agencies and new tools are moving in
+- Platform risk 3/5 (weight 1): Own clients, but results depend on several AI assistants
+
+**Risks:** No provable effect; answers vary; agencies bundle it; overpromising.
+
+**$0 test:** Send 20 local firms a free check of ten customer questions and offer a paid monthly fix. **Kill result:** No paid client and fewer than 3 calls
+
+### 21. Agent-written SEO content subscription for small business sites — OPP-0055 (67/100)
 
 *productized service · passive after setup · online · status: new · source: scout · first seen 2026-12-11*
 
@@ -765,7 +982,7 @@ Small businesses and site owners subscribe after a free trial and connect their 
 
 **$0 test:** Offer 10 small business sites 4 free agent-written articles published to their CMS, then ask for $49/mo **Kill result:** No one converts or agrees to a paid trial
 
-### 17. Country-specific visa application concierge with lawyer review — OPP-0071 (67/100)
+### 22. Country-specific visa application concierge with lawyer review — OPP-0071 (67/100)
 
 *paperwork and filings automation · agent-runnable later · online · status: new · source: scout · first seen 2026-12-14*
 
@@ -801,7 +1018,7 @@ Applicants pay a one-time fee (USD 599 in the example) for help with one visa ro
 
 **$0 test:** Pick one country's nomad visa, publish a detailed free guide plus an eligibility checker page, and post it in nomad communities with a 'book a $X service' waitlist. **Kill result:** Under 10 waitlist sign-ups or no lawyer willing to partner after 5 contacts.
 
-### 18. Bulk-upload and research browser extension for print-on-demand marketplace sellers — OPP-0134 (67/100)
+### 23. Bulk-upload and research browser extension for print-on-demand marketplace sellers — OPP-0134 (67/100)
 
 *apps, extensions and plugins · passive after setup · online · status: new · source: scout · first seen 2026-12-21*
 
@@ -837,7 +1054,7 @@ POD artists upload hundreds of designs, and each marketplace's upload form is sl
 
 **$0 test:** Post a demo video in 3 POD seller groups with a paid early-access offer **Kill result:** Under 5 signups
 
-### 19. Selling agent for second-hand resellers on Vinted and Shopify — OPP-0142 (67/100)
+### 24. Selling agent for second-hand resellers on Vinted and Shopify — OPP-0142 (67/100)
 
 *apps, extensions and plugins · passive after setup · online · status: new · source: scout · first seen 2026-12-23*
 
@@ -873,7 +1090,79 @@ Resellers subscribe and connect their selling accounts. The agent writes listing
 
 **$0 test:** Write listings and price-drop plans for 10 Vinted sellers in a market outside France, delivered as text they paste themselves. **Kill result:** Fewer than 3 would pay €30 a month, or all insist on automation the terms forbid.
 
-### 20. Brand-deal inbox agent for TikTok Shop creators — OPP-0140 (66/100)
+### 25. Bank statement PDF to spreadsheet converter — OPP-0167 (67/100)
+
+*micro-SaaS · passive after setup · online · status: new · source: scout · first seen 2026-12-25*
+
+**What it is:** A web tool that turns bank statement PDFs into clean spreadsheet or accounting files.
+
+Users upload a bank statement and download a spreadsheet or accounting import file. People arrive through searches such as a bank's name plus 'statement to Excel'. Pricing is a monthly plan or page credits. Agents add support for new bank layouts, test accuracy and publish a help page per bank. The files hold sensitive financial data, so secure handling and fast deletion are essential.
+
+**Who pays:** Bookkeepers, accountants, lenders and small business owners who otherwise retype statements
+
+**What agents do:** Extend layouts, check that totals reconcile, write bank-specific pages, answer support
+
+**What a human still does:** Own security and privacy decisions, review failed conversions, manage payments (agent share: high; Security decisions, failed conversions, payments)
+
+**Income claimed:** BankStatementConverters.ai: $866 monthly recurring revenue, reported as Stripe-verified (customer subscriptions, seen on an aggregator page) · **Startup cost:** Not stated by the source
+
+**First steps:** Collect sample layouts for ten banks → Build a converter that checks opening and closing balances → Publish one landing page per bank
+
+**Evidence:**
+- **supported** — https://radar.aibuildon.com/en/source/trustmrr — Aggregator of TrustMRR listings reports verified recurring revenue for a bank statement converter (claimant sells: no; payment verified; money: outside customers) Checker: Shows BankStatementConverters.ai at $866 Stripe-verified MRR, $15-50/month plans, listed at $40,000; second-hand relay
+
+**Scores** (proof level: listing financials or platform-shown earnings; confidence 5/10):
+- Passive 4/5 (weight 3): Self-serve tool; owner handles failed conversions and security
+- Proof 4/5 (weight 3): Verified MRR and sale listing, seen through an aggregator
+- Income 4/5 (weight 2): $866 a month recurring
+- Easiness 3/5 (weight 2): Buildable in weeks; accuracy and secure handling add work
+- Speed 3/5 (weight 2): Bank-specific search pages take months to rank
+- Moat 2/5 (weight 1): Extraction is increasingly a commodity
+- Long term 2/5 (weight 1): AI assistants and accounting suites increasingly do this directly
+- Competition 2/5 (weight 1): Obvious tool idea with many likely rivals
+- Platform risk 4/5 (weight 1): Own site and billing; soft dependency on search
+
+**Risks:** General AI assistants convert files free; a data leak would be fatal; search ranking is contested.
+
+**$0 test:** Convert sample statements for 15 bookkeepers by hand with an agent and ask for a paid monthly commitment. **Kill result:** Fewer than 2 would pay, or most already use a free tool
+
+### 26. Interview practice site for one profession — OPP-0186 (67/100)
+
+*micro-SaaS · passive after setup · online · status: new · source: scout · first seen 2026-12-25*
+
+**What it is:** A subscription site where job seekers practise the interviews used in one field, such as finance or software.
+
+Users practise realistic questions and receive scored feedback. They arrive through searches for company or role interview questions and through student groups. Agents write question sets, run mock interviews and update guides. Pricing is a monthly plan during the job search, so customers leave after a short time. Questions should be original or public, because sharing confidential company tests creates legal risk.
+
+**Who pays:** Students and professionals preparing for competitive interviews
+
+**What agents do:** Run mock interviews, score answers, update question sets, write study guides
+
+**What a human still does:** Have experienced professionals check quality, build school partnerships, handle disputes (agent share: high; Professional quality checks, partnerships, disputes)
+
+**Income claimed:** AskStanley AI (finance): $7,234 monthly recurring revenue. ScaleMock (software): $177 a month. Both reported as Stripe-verified customer revenue on an aggregator page · **Startup cost:** Not stated by the source
+
+**First steps:** Choose one role with a predictable interview → Write fifty checked questions with scoring rules → Offer a free mock interview to student groups
+
+**Evidence:**
+- **supported** — https://radar.aibuildon.com/en/source/trustmrr — Aggregator of TrustMRR listings reports recurring revenue for an AI finance recruiting and interview tool (claimant sells: no; payment verified; money: outside customers) Checker: Shows AskStanley AI at $7,234 Stripe-verified MRR and ScaleMock at $177/month; second-hand relay
+
+**Scores** (proof level: listing financials or platform-shown earnings; confidence 5/10):
+- Passive 4/5 (weight 3): Mock interviews automate; quality checks and partnerships remain
+- Proof 4/5 (weight 3): Two verified products, seen through an aggregator
+- Income 4/5 (weight 2): Wide spread: $7,234 and $177 a month
+- Easiness 3/5 (weight 2): Simple app, but questions need professional review
+- Speed 3/5 (weight 2): Search and student-group traffic takes months
+- Moat 2/5 (weight 1): Question sets and scoring are copyable
+- Long term 2/5 (weight 1): General voice assistants already role-play interviews
+- Competition 2/5 (weight 1): Many interview tools; only narrow fields are open
+- Platform risk 4/5 (weight 1): Own site and billing; soft search dependency
+
+**Risks:** Free assistants; short subscriptions; leaked confidential questions; poor scoring.
+
+**$0 test:** Run free mock interviews for 15 candidates in one profession, then offer a paid month. **Kill result:** Fewer than 2 pay
+
+### 27. Brand-deal inbox agent for TikTok Shop creators — OPP-0140 (66/100)
 
 *micro-SaaS · passive after setup · online · status: new · source: scout · first seen 2026-12-23*
 
@@ -909,7 +1198,7 @@ Creators connect their email and set their rates. The agent replies to brands, m
 
 **$0 test:** Handle brand emails by hand with AI drafts for 5 TikTok Shop creators for a week, using messages they forward. **Kill result:** Fewer than 2 creators would pay $129 a month, or most receive under 5 real offers a week.
 
-### 21. Managed AI customer-support desk for Shopify brands — OPP-0037 (65/100)
+### 28. Managed AI customer-support desk for Shopify brands — OPP-0037 (65/100)
 
 *productized service · passive after setup · online · status: new · source: scout · first seen 2026-12-11*
 
@@ -945,7 +1234,7 @@ The operator connects an AI agent to the store's Shopify data and helpdesk, then
 
 **$0 test:** Offer 20 small Shopify stores a free one-week pilot answering their FAQ-type tickets from public policy pages, and count acceptances **Kill result:** No store agrees to a pilot or shares ticket volume
 
-### 22. Multi-channel listing and order manager for Etsy/Amazon/TikTok/Shopify sellers — OPP-0073 (65/100)
+### 29. Multi-channel listing and order manager for Etsy/Amazon/TikTok/Shopify sellers — OPP-0073 (65/100)
 
 *micro-SaaS · passive after setup · online · status: new · source: scout · first seen 2026-12-14*
 
@@ -981,7 +1270,7 @@ Sellers pay $29-$149 per month for a dashboard that syncs listings and orders ac
 
 **$0 test:** Interview 15 POD/handmade sellers in seller communities about cross-listing pain and offer a free manual Etsy-to-TikTok listing sync for 3 of them. **Kill result:** Fewer than 5 say they would pay $29/month, or the marketplace API access is refused.
 
-### 23. Amazon KDP book publishing business across several accounts — OPP-0079 (65/100)
+### 30. Amazon KDP book publishing business across several accounts — OPP-0079 (65/100)
 
 *e-commerce and print on demand · agent-runnable later · online · status: new · source: scout · first seen 2026-12-14*
 
@@ -1017,7 +1306,43 @@ Amazon prints and ships each paperback on demand and pays royalties; ebooks pay 
 
 **$0 test:** Publish 2 quality agent-researched, human-checked books in one under-served niche with AI disclosure and no ads, then track impressions and sales for a week. **Kill result:** Zero sales and no BSR movement after the week.
 
-### 24. AI-assisted fixed-price logo and brand design studio — OPP-0047 (63/100)
+### 31. Simple customer tracker built for one small industry — OPP-0184 (65/100)
+
+*micro-SaaS · passive after setup · online · status: new · source: scout · first seen 2026-12-25*
+
+**What it is:** A narrow quoting, inventory or customer tool for one trade, such as insurance agents or used-car dealers.
+
+Instead of a general customer system, the product covers only the steps one industry uses. Subscribers find it through trade groups, comparison searches and referrals. Coding agents build features and handle support, while the owner talks with users. Pricing is monthly per business. Narrow tools are easier to explain but need real knowledge of the trade and careful handling of customer data.
+
+**Who pays:** Small firms in one industry that find general software too large or poorly suited
+
+**What agents do:** Write code, import old data, answer support, draft help pages, summarize feature requests
+
+**What a human still does:** Interview users, decide features, approve releases, manage data security (agent share: medium; User interviews, feature choices, releases, data security)
+
+**Income claimed:** Car Dealer Tracker: $3.4k in 30 days, about $1.6k monthly recurring. QuoteDeck for insurance agents: $828 in 30 days. Both reported as TrustMRR-verified customer revenue on an aggregator page · **Startup cost:** Not stated by the source
+
+**First steps:** Choose one industry and interview five owners → Copy their current spreadsheet into a simple tool → Offer free data import to early subscribers
+
+**Evidence:**
+- **supported** — https://radar.aibuildon.com/en/source/trustmrr — Aggregator of TrustMRR listings reports revenue for an inventory and customer tool for car dealers (claimant sells: no; payment verified; money: outside customers) Checker: Shows Car Dealer Tracker at $3.4k in 30 days (~$1.6k MRR), listed at $119,000; QuoteDeck at $828 and $929 MRR; second-hand relay
+
+**Scores** (proof level: listing financials or platform-shown earnings; confidence 5/10):
+- Passive 3/5 (weight 3): User talks, features and data imports recur
+- Proof 4/5 (weight 3): Two verified products, seen through an aggregator
+- Income 4/5 (weight 2): About $900-1,600 recurring a month
+- Easiness 2/5 (weight 2): A dependable multi-feature business system takes over four weeks
+- Speed 3/5 (weight 2): Industry selling and trials take months
+- Moat 3/5 (weight 1): Customer data and trade fit raise switching cost
+- Long term 3/5 (weight 1): Useful, but firms may build their own with agents
+- Competition 3/5 (weight 1): Varies by trade; niche focus helps
+- Platform risk 4/5 (weight 1): Own customers; soft app-store or search dependency
+
+**Risks:** No trade knowledge; established industry systems; data breach; custom tools become easy to build.
+
+**$0 test:** Interview 12 firms in one trade and show a clickable prototype with a founding price. **Kill result:** Fewer than 2 commit to pay
+
+### 32. AI-assisted fixed-price logo and brand design studio — OPP-0047 (63/100)
 
 *productized service · agent-runnable later · online · status: new · source: scout · first seen 2026-12-11*
 
@@ -1053,7 +1378,44 @@ Prospects arrive through Instagram posts and DMs, the website and email. Enquiri
 
 **$0 test:** Create 10 AI-assisted logo concepts for real local businesses, post them on Instagram, and DM 30 small businesses with a fixed-price offer **Kill result:** No paid order or deposit in the week
 
-### 25. Agent-run web scraping and data pipeline freelance service — OPP-0042 (63/100)
+### 33. Freelance job-finding and proposal agent for Upwork sellers — OPP-0141 (63/100)
+
+*micro-SaaS · passive after setup · online · status: new · source: scout · first seen 2026-12-23*
+
+**What it is:** A subscription tool that finds suitable Upwork jobs and sends tailored proposals for freelancers and agencies.
+
+Freelancers and agencies pay per proposal or by monthly plan. The agent watches new jobs, filters them against the user's profile and writes and sends proposals. Customers can arrive through affiliates and freelancer communities. The founder handles growth, support and edge cases. Platform risk is high: automated bidding may break Upwork's terms, and the listing says an earlier account-access method carried ban risk.
+
+**Who pays:** Upwork freelancers and agencies that want more client work
+
+**What agents do:** Monitor jobs, score fit, write proposals, send them and report replies
+
+**What a human still does:** Maintain account connections, support users, recruit affiliates and watch platform rules (agent share: high; Account access rules, support, affiliates)
+
+**Income claimed:** Lancer: $17,783 monthly recurring revenue as of 30 Oct 2026 and $211,406 all-time; subscription and usage revenue listed as Stripe-verified, although the payment key has since expired · **Startup cost:** About $185 to start and about $25 per month to run, as estimated by the listing site
+
+**First steps:** Check Upwork's current rules on automation → Build job matching with drafts the user sends → Test reply rates with a few freelancers
+
+**Evidence:**
+- **supported** — https://agentmoneylist.com/e/lancer/ — Opened page. Lancer sells automated Upwork job discovery and proposals and shows $17,783 in monthly recurring revenue at last sync. The founder has listed it for sale at $699,999. (claimant sells: unknown; payment verified; money: outside customers) Checker: Shows $17,783 MRR and $211,406 all-time as of 30 Oct 2026, Stripe-verified but with the key since expired; listed at $699,999 and notes ban risk and Upwork dependency.
+- **supported** — https://news.ycombinator.com/item?id=48045237 — A Hacker News commenter wants filtered Upwork job alerts by email; no price is stated (claimant sells: no; not income) Checker: One commenter wants filtered Upwork alerts by email and dislikes the built-in alerts; demand hint, no income
+
+**Scores** (proof level: payment-verified revenue; confidence 6/10):
+- Passive 3/5 (weight 3): Account connections, support and rule changes recur
+- Proof 5/5 (weight 3): Lancer revenue listed as Stripe-verified, though the key has expired
+- Income 5/5 (weight 2): $17,783 MRR at last sync
+- Easiness 2/5 (weight 2): Reliable, permitted Upwork access is the hard part
+- Speed 3/5 (weight 2): Buyers are easy to find; building trust takes months
+- Moat 2/5 (weight 1): Proposal drafting is copyable
+- Long term 2/5 (weight 1): Upwork can add or forbid this, and assistants can do it
+- Competition 2/5 (weight 1): An established leader and other alert tools
+- Platform risk 1/5 (weight 1): Upwork controls access and can ban automated bidding
+
+**Risks:** Upwork blocks access or bans customers; proposal flood lowers replies; built-in competing feature.
+
+**$0 test:** Hand-deliver filtered job picks and draft proposals to 10 freelancers who submit them personally. **Kill result:** Fewer than 2 would pay, or reply rates do not improve
+
+### 34. Agent-run web scraping and data pipeline freelance service — OPP-0042 (63/100)
 
 *agent service agency · agent-runnable later · online · status: new · source: scout · first seen 2026-12-11*
 
@@ -1089,7 +1451,7 @@ Clients post jobs to extract product, lead or listing data and deliver it as fil
 
 **$0 test:** Use a coding agent to complete 3 public scraping job specs as portfolio pieces, then send 10 Upwork proposals **Kill result:** Zero replies from 10 proposals
 
-### 26. Media-generation tool hub that plugs image, video, audio and 3D models into chat agents — OPP-0077 (63/100)
+### 35. Media-generation tool hub that plugs image, video, audio and 3D models into chat agents — OPP-0077 (63/100)
 
 *agent marketplaces (skills, MCP servers, GPT-style stores) · passive after setup · online · status: new · source: scout · first seen 2026-12-14 · agent platform: Claude / OpenClaw (locked to it: no)*
 
@@ -1125,7 +1487,79 @@ Users connect the hub to their agent (via MCP or an app) and can ask it to gener
 
 **$0 test:** Publish a free MCP server wrapping one free-tier image model and list it in MCP directories for a week, tracking installs and requests for paid tiers. **Kill result:** Under 50 installs or no one asks for more models or credits.
 
-### 27. Amazon FBA private-brand business run with a 3PL and agents — OPP-0125 (62/100)
+### 36. Subscription faceless-video production agency for channel owners — OPP-0168 (63/100)
+
+*agent service agency · agent-runnable later · online · status: new · source: scout · first seen 2026-12-25*
+
+**What it is:** A done-for-you monthly service that produces faceless videos for other people's channels.
+
+Clients pay a monthly subscription for a set number of finished videos on their own channel. Agents research topics, write scripts, prepare voiceover and visuals, and queue drafts for approval. Customers come from creator communities, freelance marketplaces and sample channels. The client carries the audience risk while the agency is paid for production. Video platforms can limit or demonetize mass-produced content, so quality and originality checks matter.
+
+**Who pays:** Channel owners, investors and businesses that want regular videos without making them
+
+**What agents do:** Topic research, scripts, asset creation, assembly, thumbnails, scheduling and client updates
+
+**What a human still does:** Quality control, client calls, rights checks, final approval (agent share: medium; Quality control, client calls, rights checks, final approval)
+
+**Income claimed:** White Glove Content: $42,545 monthly recurring revenue and $43,869 monthly revenue, reported as Stripe-verified (client subscriptions, seen on an aggregator page) · **Startup cost:** Not stated by the source
+
+**First steps:** Produce three sample videos in one niche → Set a fixed monthly package with a revision limit → Pitch owners of channels that have stopped uploading
+
+**Evidence:**
+- **supported** — https://radar.aibuildon.com/en/source/trustmrr — Aggregator of TrustMRR listings reports verified monthly revenue for White Glove Content, a subscription faceless video production agency (claimant sells: no; payment verified; money: outside customers) Checker: Shows White Glove Content at $43,869 monthly, $42,545 MRR and a 26% margin, listed at $475,000; second-hand relay. It sells the service itself, not a course
+
+**Scores** (proof level: listing financials or platform-shown earnings; confidence 5/10):
+- Passive 2/5 (weight 3): Client calls and quality control recur; a 26% margin suggests heavy delivery cost
+- Proof 4/5 (weight 3): Verified revenue and listing financials, seen through an aggregator
+- Income 5/5 (weight 2): About $11k a month at the stated 26% margin; solo operation not shown
+- Easiness 3/5 (weight 2): Needs a pipeline, samples and first clients
+- Speed 4/5 (weight 2): A client can prepay once samples exist
+- Moat 2/5 (weight 1): Production workflow is copyable; client relationships help a little
+- Long term 2/5 (weight 1): Cheap video tools and rules on mass-produced content squeeze it
+- Competition 2/5 (weight 1): Many freelancers and agencies sell this
+- Platform risk 3/5 (weight 1): Direct billing, but clients depend on video platforms
+
+**Risks:** Platforms demonetise mass-produced video; clients churn when channels fail; margins vanish through revisions.
+
+**$0 test:** Make two sample videos with free tools and offer a paid trial to 30 channel owners. **Kill result:** No paid trial and fewer than 3 serious replies
+
+### 37. Link-to-transcript tool for podcasts and videos — OPP-0188 (63/100)
+
+*micro-SaaS · passive after setup · online · status: new · source: scout · first seen 2026-12-25*
+
+**What it is:** A web tool that turns a podcast or video link into a searchable transcript and summary.
+
+Users paste a link and receive text, a summary and speaker labels. They arrive through searches for transcripts of shows and videos. Pricing is a monthly plan or credits. Agents monitor failures, add sources, improve pages and answer support. Downloading media may break some platforms' terms, and publishing full transcripts can raise copyright problems, so private use is safer.
+
+**Who pays:** Researchers, students, journalists and creators who work with long recordings
+
+**What agents do:** Transcribe, summarize, monitor errors, maintain sources, answer support
+
+**What a human still does:** Set copyright and source rules, control processing costs, approve changes (agent share: high; Copyright rules, cost control, approvals)
+
+**Income claimed:** Podcasts To Text: $1,511 monthly recurring revenue. Blort AI: $7,023 monthly recurring revenue. Both reported as verified customer revenue on an aggregator page · **Startup cost:** Not stated by the source
+
+**First steps:** Choose one group, such as journalists → Build link input, transcript and search → Offer a free short transcript with paid longer files
+
+**Evidence:**
+- **supported** — https://radar.aibuildon.com/en/source/trustmrr — Aggregator of TrustMRR listings reports revenue for a podcast and video transcription tool (claimant sells: no; payment verified; money: outside customers) Checker: Shows Podcasts To Text at $1,511 MRR, 92% margin, listed at $55,000; Blort AI at $7,023 MRR; second-hand relay
+
+**Scores** (proof level: listing financials or platform-shown earnings; confidence 5/10):
+- Passive 4/5 (weight 3): Self-serve; source breakages need repair
+- Proof 4/5 (weight 3): Two verified products, seen through an aggregator
+- Income 4/5 (weight 2): Closest match earns $1,511 a month
+- Easiness 3/5 (weight 2): Transcription APIs make it a few weeks' work
+- Speed 3/5 (weight 2): Search traffic takes months
+- Moat 1/5 (weight 1): Thin layer over common models
+- Long term 2/5 (weight 1): Players and assistants add free transcripts
+- Competition 1/5 (weight 1): Very many transcription tools
+- Platform risk 3/5 (weight 1): Own billing, but media platforms can block downloads
+
+**Risks:** Free built-in transcripts; blocked media access; copyright complaints; processing costs.
+
+**$0 test:** Offer transcripts from permitted podcast feeds to 20 researchers and ask for a monthly plan. **Kill result:** Nobody pays or all use a free option
+
+### 38. Amazon FBA private-brand business run with a 3PL and agents — OPP-0125 (62/100)
 
 *e-commerce and print on demand · agent-runnable later · both · status: new · source: scout · first seen 2026-12-21*
 
@@ -1161,7 +1595,7 @@ Products are made by suppliers under the owner's brand, held at a 3PL warehouse 
 
 **$0 test:** Have agents analyze 20 FBA listings on brokers for margin, review defensibility and the seller's hours, and build a buy box **Kill result:** No listing within reachable capital or financing, so drop the idea
 
-### 28. Paid market-analysis subscription with weekly video and trade alerts — OPP-0063 (61/100)
+### 39. Paid market-analysis subscription with weekly video and trade alerts — OPP-0063 (61/100)
 
 *newsletter · agent-runnable later · online · status: new · source: scout · first seen 2026-12-14*
 
@@ -1198,7 +1632,7 @@ Members pay $29.95-$299.95 per plan for a weekly livestream or video analysis, m
 
 **$0 test:** Publish free weekly analysis for a week in two communities and track replies and signups **Kill result:** Under 50 signups or no engagement
 
-### 29. Local small-business agent installation consultancy — OPP-0043 (61/100)
+### 40. Local small-business agent installation consultancy — OPP-0043 (61/100)
 
 *agent service agency · agent-runnable later · both · status: new · source: scout · first seen 2026-12-11 · agent platform: Hermes Agent (locked to it: no)*
 
@@ -1210,7 +1644,7 @@ The consultant approaches small businesses in one country or language market, of
 
 **What agents do:** Runs the client's routine admin (follow-ups, CRM updates, document drafts). A coding agent writes the custom skills.
 
-**What a human still does:** Sells to local businesses, maps their workflows, approves agent permissions, provides support. (agent share: medium; Sells, maps workflows, approves permissions and supports clients.)
+**What a human still does:** Sells to local businesses, maps their workflows, approves agent permissions, provides support. (agent share: medium; Sales, workflow mapping, permission approval, support)
 
 **Income claimed:** A Reddit user quoted on the Hermes Agent user-stories page says their setup service for French small businesses brought in about €2,700 last month. This is self-reported service revenue. · **Startup cost:** Near zero; the agent is MIT-licensed and model costs are small.
 
@@ -1221,23 +1655,24 @@ The consultant approaches small businesses in one country or language market, of
 - **supported** — https://dev.to/mrclaw207/i-made-127month-with-my-ai-agent-and-9-ideas-that-could-have-been-more-1mgl — First-person post: author charges a local real estate agent $80/month for an OpenClaw-based workflow doing listing scraping, lead replies and reminders. (claimant sells: no; self reported; money: outside customers) Checker: Author says they set up an OpenClaw workflow for a local real estate agent and charge $80/month. Setup took 3 hours and the agent handles 90% of ongoing work. No course or product is sold.
 - **supported** — https://onemanarmy.pages.dev/blog/how-to-start-an-agency-with-paperclip — An operator says they install agents for local clients (dentist, plumber, real estate agent) at $60-200 per bot, plus a $50/month Hermes memory retainer and $100/month per OpenClaw workflow. Self-reported, on a page with affiliate links. (claimant sells: yes; self reported; money: outside customers) Checker: Says 'I charge clients a monthly retainer for Hermes access' ($50/month), $60/$200 per-bot installs, local dentist and plumber clients; the page sells OneManArmy and carries affiliate links
 - **unsupported** — https://hermesatlas.com/use-cases/run-hermes-for-your-team — Opened page. It relays an X post from May 2026 in which an operator charges $497 per month per client for a separate Hermes setup, or $2,485 per month across 5 clients. The figure is self-reported client revenue, and the page does not say what type of businesses the clients are. (claimant sells: unknown; not income) Checker: The post is advice ('Charge $497/month per client', '5 clients = $2,485/month'); it never says the author has clients or revenue. It also names local businesses as the target, contrary to the claim.
+- **supported** — https://openclaw.ai/blog/pj-small-business-openclaw/ — OpenClaw's own blog profiles a pest control co-owner who also sets up agents for roofing, pool and automotive businesses; no revenue is given (claimant sells: yes; not income) Checker: PJ helped roofing, pool and automotive firms set up OpenClaw and stayed on as adviser; no fees or revenue given
 
 **Scores** (proof level: several independent claims or a named business; confidence 5/10):
-- Passive 2/5 (weight 3): Selling, workflow mapping and client support are hands-on.
-- Proof 3/5 (weight 3): Three separate self-reported claims remain after dropping the $497 example.
-- Income 4/5 (weight 2): About €2,700 in one person's month, but the other examples are $80 to a few hundred.
-- Easiness 3/5 (weight 2): Software is free, but safe setup and first clients take weeks.
-- Speed 4/5 (weight 2): Local word of mouth can bring a paid setup in 1-3 months.
-- Moat 2/5 (weight 1): Setups are copyable; local trust gives some protection.
-- Long term 3/5 (weight 1): Need for help may last, but installation keeps getting easier.
-- Competition 3/5 (weight 1): Many online sellers, fewer in any one town or language.
-- Platform risk 4/5 (weight 1): Direct clients and replaceable open-source agents.
+- Passive 2/5 (weight 3): Selling, workflow mapping and support are hands-on
+- Proof 3/5 (weight 3): Several independent self-reports, none verified
+- Income 4/5 (weight 2): Best claim about €2,700 in one month; others are far smaller
+- Easiness 3/5 (weight 2): Free tools, but needs working demos and safe setup
+- Speed 4/5 (weight 2): Local networking can bring a setup fee within months
+- Moat 2/5 (weight 1): Local trust only; tools are open to all
+- Long term 3/5 (weight 1): Demand grows, but setup gets easier
+- Competition 3/5 (weight 1): Many freelancers, fewer in each local market
+- Platform risk 4/5 (weight 1): Own clients; replaceable open-source agent
 
-**Risks:** Agent mistakes or data leaks at a client, heavy support, and vendors offering one-click setup.
+**Risks:** Self-serve agents remove the setup need; security incident at a client; support hours exceed fees.
 
-**$0 test:** Offer 10 local businesses a free workflow review and quote a paid setup for one task. **Kill result:** No business accepts a paid setup.
+**$0 test:** Demo one admin workflow to 15 local businesses and ask for a paid setup. **Kill result:** No paid setup or deposit
 
-### 30. Agent-run 'zero-human' company selling a how-to PDF guide — OPP-0049 (61/100)
+### 41. Agent-run 'zero-human' company selling a how-to PDF guide — OPP-0049 (61/100)
 
 *digital products and templates · passive after setup · online · status: new · source: scout · first seen 2026-12-11 · agent platform: OpenClaw (locked to it: no)*
 
@@ -1275,7 +1710,43 @@ The agent creates the guide, builds the sales page and checkout, writes and draf
 
 **$0 test:** Have an agent write a 20-page guide in a narrow niche, put it on Gumroad at $19, and post the 'agent-run' story on X and Reddit for a week. **Kill result:** Zero sales in the week.
 
-### 31. Competitor price-monitoring reports for small online stores — OPP-0113 (61/100)
+### 42. AI coach app for one learnable skill — OPP-0185 (61/100)
+
+*apps, extensions and plugins · passive after setup · online · status: new · source: scout · first seen 2026-12-25*
+
+**What it is:** A phone app that gives practice and feedback on one skill, such as pronunciation, crochet or wrestling.
+
+The app teaches one narrow skill through short lessons and feedback on the user's voice, photo or video. People find it through app stores and short demonstration videos, then subscribe. Agents create lessons, test feedback, maintain the app and answer support. The same design can be adapted to another skill. Results vary widely, and physical skills need clear safety advice.
+
+**Who pays:** Hobby learners, language learners and amateur athletes who want cheaper practice than private lessons
+
+**What agents do:** Draft lessons, analyze practice, write code, produce demonstrations, answer support
+
+**What a human still does:** Have an expert check lessons, approve releases, manage marketing spend (agent share: high; Expert lesson checks, releases, marketing spend)
+
+**Income claimed:** TonePerfect (pronunciation): $17,214 in 30 days. Loopiva (crochet): $268 a month. Wrestler AI: $312 a month. All reported as verified customer revenue on an aggregator page · **Startup cost:** Not stated by the source
+
+**First steps:** Pick a skill where feedback can be measured → Build one lesson with feedback → Test it with ten learners and one expert
+
+**Evidence:**
+- **supported** — https://radar.aibuildon.com/en/source/trustmrr — Aggregator of TrustMRR listings reports 30-day revenue for an AI pronunciation coach (claimant sells: no; payment verified; money: outside customers) Checker: Shows TonePerfect at $17,214 in 30 days but only about $5.2k MRR; Loopiva $268 ($96 MRR) and Wrestler AI $312; second-hand relay
+
+**Scores** (proof level: listing financials or platform-shown earnings; confidence 5/10):
+- Passive 3/5 (weight 3): App runs alone, but demonstration videos and marketing recur
+- Proof 4/5 (weight 3): Three verified apps, seen through an aggregator
+- Income 4/5 (weight 2): One at $17k, two near $300; scored between them
+- Easiness 3/5 (weight 2): App plus feedback model and expert check takes weeks
+- Speed 3/5 (weight 2): Store launch and audience building take months
+- Moat 2/5 (weight 1): Lessons and model feedback are copyable
+- Long term 2/5 (weight 1): General assistants increasingly give voice and video feedback
+- Competition 2/5 (weight 1): App stores are crowded; language learning especially
+- Platform risk 2/5 (weight 1): App stores control discovery and payment
+
+**Risks:** Marketing cost exceeds revenue; learner churn; poor feedback; injury claims in physical skills.
+
+**$0 test:** Post five short demos of feedback on one skill and collect waitlist sign-ups with a price shown. **Kill result:** Fewer than 30 sign-ups
+
+### 43. Competitor price-monitoring reports for small online stores — OPP-0113 (61/100)
 
 *data product or API · passive after setup · online · status: new · source: scout · first seen 2026-12-18 · agent platform: OpenClaw (with Hermes and Paperclip in the same setup) (locked to it: no)*
 
@@ -1312,7 +1783,7 @@ Small stores keep posting freelance jobs that combine product data work with aut
 
 **$0 test:** Offer 10 Shopify store owners a free two-week competitor price watch on 20 SKUs, then ask for $79/month. **Kill result:** Fewer than 2 convert to paid.
 
-### 32. Daily personalized horoscope email subscription — OPP-0164 (61/100)
+### 44. Daily personalized horoscope email subscription — OPP-0164 (61/100)
 
 *newsletter · passive after setup · online · status: new · source: scout · first seen 2026-12-23 · agent platform: NanoCorp (locked to it: no)*
 
@@ -1348,7 +1819,7 @@ Subscribers enter their birth details and receive a daily email. Agents write th
 
 **$0 test:** Send 20 volunteers a personalized email for 7 days, then ask for a small monthly payment. **Kill result:** Fewer than 2 pay, or open rates fall below 40% by day 7.
 
-### 33. Wedding and milestone-event digital stationery template shop — OPP-0130 (61/100)
+### 45. Wedding and milestone-event digital stationery template shop — OPP-0130 (61/100)
 
 *digital products and templates · passive after setup · online · status: new · source: scout · first seen 2026-12-21*
 
@@ -1385,7 +1856,7 @@ Buyers purchase editable templates (often edited in Canva or Corjl) and print th
 
 **$0 test:** List 5 suite listings (about $1 in fees, or use existing credits) and pin them on Pinterest for a week **Kill result:** Under 100 views and no favourites
 
-### 34. Voice AI receptionist builds sold as freelance projects — OPP-0041 (60/100)
+### 46. Voice AI receptionist builds sold as freelance projects — OPP-0041 (60/100)
 
 *agent service agency · agent-runnable later · online · status: new · source: scout · first seen 2026-12-11*
 
@@ -1421,43 +1892,7 @@ Clients such as clinics, home services and agencies post jobs for AI phone recep
 
 **$0 test:** Build a demo receptionist on a free Retell/Vapi tier for one vertical, publish a profile, and send 10 proposals **Kill result:** No interview invitations from 10 proposals
 
-### 35. Freelance job-finding and proposal agent for Upwork sellers — OPP-0141 (60/100)
-
-*micro-SaaS · passive after setup · online · status: new · source: scout · first seen 2026-12-23*
-
-**What it is:** A subscription tool that finds suitable Upwork jobs and sends tailored proposals for freelancers and agencies.
-
-Freelancers and agencies pay per proposal or by monthly plan. The agent watches new jobs, filters them against the user's profile and writes and sends proposals. Customers can arrive through affiliates and freelancer communities. The founder handles growth, support and edge cases. Platform risk is high: automated bidding may break Upwork's terms, and the listing says an earlier account-access method carried ban risk.
-
-**Who pays:** Upwork freelancers and agencies that want more client work
-
-**What agents do:** Monitor jobs, score fit, write proposals, send them and report replies
-
-**What a human still does:** Maintain account connections, support users, recruit affiliates and watch platform rules (agent share: high; Keeps connections working, supports users, recruits affiliates and watches platform rules.)
-
-**Income claimed:** Lancer: $17,783 monthly recurring revenue as of 30 Oct 2026 and $211,406 all-time; subscription and usage revenue listed as Stripe-verified, although the payment key has since expired · **Startup cost:** About $185 to start and about $25 per month to run, as estimated by the listing site
-
-**First steps:** Check Upwork's current rules on automation → Build job matching with drafts the user sends → Test reply rates with a few freelancers
-
-**Evidence:**
-- **supported** — https://agentmoneylist.com/e/lancer/ — Opened page. Lancer sells automated Upwork job discovery and proposals and shows $17,783 in monthly recurring revenue at last sync. The founder has listed it for sale at $699,999. (claimant sells: unknown; payment verified; money: outside customers) Checker: Shows $17,783 MRR and $211,406 all-time as of 30 Oct 2026, Stripe-verified but with the key since expired; listed at $699,999 and notes ban risk and Upwork dependency.
-
-**Scores** (proof level: payment-verified revenue; confidence 6/10):
-- Passive 2/5 (weight 3): Account connections, support and affiliate growth need ongoing work; one line mentions a two-person team.
-- Proof 5/5 (weight 3): Payment-verified revenue, though the last sync is nearly two months old.
-- Income 5/5 (weight 2): $16,039 in 30 days at the last sync.
-- Easiness 2/5 (weight 2): The founder spent about 4 months on a failed account approach before finding a workable one.
-- Speed 3/5 (weight 2): Buyers exist, but a dependable connection to Upwork must be built first.
-- Moat 2/5 (weight 1): Proposal writing is easily copied; the working integration is the only edge.
-- Long term 2/5 (weight 1): Upwork can block it or offer the feature itself, and mass AI proposals lose value.
-- Competition 2/5 (weight 1): Judgement only: proposal automation is an obvious and crowded niche.
-- Platform risk 1/5 (weight 1): Upwork controls all access, and the page itself names ban risk.
-
-**Risks:** Upwork bans automated bidding or suspends customers' accounts, and early sales were concentrated in one affiliate.
-
-**$0 test:** Read Upwork's current automation terms, then hand-send AI-drafted job matches to 5 freelancers who submit the proposals themselves. **Kill result:** The terms forbid the core function, or no freelancer would pay for draft-only help.
-
-### 36. Pay-on-results Reddit visibility agency for AI answers — OPP-0143 (60/100)
+### 47. Pay-on-results Reddit visibility agency for AI answers — OPP-0143 (60/100)
 
 *agent service agency · agent-runnable later · online · status: new · source: scout · first seen 2026-12-23 · agent platform: n8n and the OpenAI API (locked to it: no)*
 
@@ -1493,7 +1928,7 @@ The agency finds Reddit threads that AI assistants cite, works on brand mentions
 
 **$0 test:** Map cited Reddit threads for 10 brands' buying questions and pitch a disclosed-account-only service with the free report. **Kill result:** No brand books a call, or every interested brand wants undisclosed posts.
 
-### 37. Paid MCP server with subscription tiers or per-call billing — OPP-0039 (60/100)
+### 48. Paid MCP server with subscription tiers or per-call billing — OPP-0039 (60/100)
 
 *agent marketplaces (skills, MCP servers, GPT-style stores) · passive after setup · online · status: new · source: scout · first seen 2026-12-11*
 
@@ -1530,7 +1965,7 @@ A developer builds an MCP server that wraps a data source or task, such as secur
 
 **$0 test:** Publish one niche paid MCP server on two marketplaces and promote in 3 dev communities. **Kill result:** No paid call or subscriber in a week and under 20 installs.
 
-### 38. Missed-call and dormant-list reactivation agency for home-service firms — OPP-0036 (58/100)
+### 49. Missed-call and dormant-list reactivation agency for home-service firms — OPP-0036 (58/100)
 
 *agent service agency · passive after setup · online · status: new · source: scout · first seen 2026-12-11*
 
@@ -1566,7 +2001,7 @@ Clients such as cleaning, HVAC or plumbing companies pay a flat monthly fee for 
 
 **$0 test:** Send 100 personalised cold emails/DMs to local HVAC/cleaning firms offering a free missed-call audit, and count booked calls **Kill result:** Fewer than 2 sales conversations from 100 contacts
 
-### 39. Outbound appointment-setting service for high-ticket B2B firms — OPP-0074 (58/100)
+### 50. Outbound appointment-setting service for high-ticket B2B firms — OPP-0074 (58/100)
 
 *lead generation and pay-per-call · agent-runnable later · online · status: new · source: scout · first seen 2026-12-14*
 
@@ -1602,7 +2037,7 @@ B2B companies with high-value deals pay per project (or per meeting/retainer) fo
 
 **$0 test:** Offer 2 B2B firms a free 1-week pilot of researched outbound using their own domain, with the agent drafting and a human sending. **Kill result:** No pilot booked after 20 pitches, or zero meetings from the pilot.
 
-### 40. PLR rebranding factory — OPP-0003 (58/100)
+### 51. PLR rebranding factory — OPP-0003 (58/100)
 
 *digital products and templates · passive after setup · online · status: new · source: old-doc · first seen 2026-12-11*
 
@@ -1638,7 +2073,7 @@ Buy PLR packs once (for example a $50 planner pack). Agents rewrite, retitle, de
 
 **$0 test:** Using free-licence PLR, create 5 rebranded products and list them on Gumroad with a Pinterest or Reddit push **Kill result:** Zero sales and under 50 product views in a week
 
-### 41. Managed hosted personal agent on WhatsApp/Telegram — OPP-0038 (57/100)
+### 52. Managed hosted personal agent on WhatsApp/Telegram — OPP-0038 (57/100)
 
 *micro-SaaS · passive after setup · online · status: new · source: scout · first seen 2026-12-11 · agent platform: OpenClaw (locked to it: partly)*
 
@@ -1650,7 +2085,7 @@ The operator runs an open-source agent framework (here OpenClaw) on their own se
 
 **What agents do:** Runs the subscriber's errands: calendar, email triage, tool actions. Provisioning and support FAQs can also be automated.
 
-**What a human still does:** Keeps servers and framework versions up to date, handles security, does marketing. (agent share: medium; Server security and framework updates, marketing)
+**What a human still does:** Keeps servers and framework versions up to date, handles security, does marketing. (agent share: medium; Servers, upgrades, security, marketing)
 
 **Income claimed:** TrustMRR (Stripe-verified): AlfredClaw has $7,153 all-time revenue, 3 active subscriptions and MRR of $48. A similar host, YourClaws ($40/month Pro), shows $140 all-time. This is subscription revenue and small. · **Startup cost:** Not stated; mainly server costs.
 
@@ -1660,23 +2095,24 @@ The operator runs an open-source agent framework (here OpenClaw) on their own se
 - **supported** — https://trustmrr.com/startup/alfredclaw — TrustMRR profile for AlfredClaw, a hosted OpenClaw service: €14.90/month per agent, $7,153 all-time revenue, MRR $48, verified with Stripe. (claimant sells: no; payment verified; money: outside customers) Checker: 'Openclaw on demand' on WhatsApp/Telegram; €14.90/mo per agent, €49 for 5; $7,153 all-time, $17 last 30d, $48 MRR from 3 subs; Stripe-verified
 - **supported** — https://trustmrr.com/startup/yourclaws — TrustMRR profile for YourClaws, an agent-hosting service at $40/month Pro, showing only $140 all-time and no active subscriptions; data is stale (API key expired). (claimant sells: no; payment verified; money: outside customers) Checker: Pro $40/mo; $140 all-time, $20 last 30d, no MRR or subs; 'Creem API key expired. Data last updated Jul 15, 2026'
 - **supported** — https://trustmrr.com/startup/polymathclaw — TrustMRR page for a solo-founded $19/month managed always-on agent platform shows only $38 all-time revenue and no active subscriptions (Stripe-verified); a search snippet had claimed far higher figures, which the page does not show. (claimant sells: no; payment verified; money: outside customers) Checker: $19/month managed agent platform; $38 all-time, no active subscriptions, Stripe-verified
+- **supported** — https://trustmrr.com/special-category/openclaw — Hosted agent services show widely different 30-day revenue: Clawdi $21k, PrimeClaws $1.8k, Claws.host $1.7k, Clawhosters $419 and ClawBox $176 (claimant sells: yes; payment verified; money: outside customers) Checker: All five 30-day figures match; Clawdi is described as an enterprise AI platform rather than personal-agent hosting. Hosting is the product being sold
 
 **Scores** (proof level: payment-verified revenue; confidence 7/10):
-- Passive 3/5 (weight 3): Server upkeep, security and support take 5-10 hours a week
-- Proof 5/5 (weight 3): Payment-verified, though tiny
-- Income 1/5 (weight 2): Current MRR $48 or less across three hosts
-- Easiness 3/5 (weight 2): Multi-tenant hosting plus security takes 1-4 weeks
-- Speed 4/5 (weight 2): First subscriber possible in 1-3 months
-- Moat 1/5 (weight 1): Many identical hosts
-- Long term 2/5 (weight 1): Framework vendors and big AI assistants are taking this over
-- Competition 1/5 (weight 1): Saturated with Claw hosts
-- Platform risk 2/5 (weight 1): Depends on one framework and WhatsApp's bot terms
+- Passive 3/5 (weight 3): Servers, versions and security need weekly work
+- Proof 5/5 (weight 3): Several hosts with payment-verified revenue
+- Income 3/5 (weight 2): Close matches range from about $0 to $1.8k a month
+- Easiness 2/5 (weight 2): Secure multi-customer hosting is hard without technical skill
+- Speed 3/5 (weight 2): Search demand exists, but trust and setup take time
+- Moat 1/5 (weight 1): Same open-source software as every rival
+- Long term 2/5 (weight 1): Large assistants offer always-on agents themselves
+- Competition 1/5 (weight 1): Many near-identical hosts
+- Platform risk 2/5 (weight 1): Messaging rules and one framework can break it
 
-**Risks:** Verified data shows churn to near zero; security liability for user email and calendars
+**Risks:** Messaging ban; security breach; price war; the framework loses popularity.
 
-**$0 test:** Post a waitlist for a hosted agent aimed at one niche (e.g. realtors) and ask 20 people in that niche **Kill result:** Under 3 commit to pay
+**$0 test:** Offer a hosted agent for one narrow user group with a price page and 20 direct conversations. **Kill result:** Fewer than 2 pre-orders
 
-### 42. Freelance always-on agent setup and hardening gigs (OpenClaw/Hermes) on Upwork — OPP-0040 (57/100)
+### 53. Freelance always-on agent setup and hardening gigs (OpenClaw/Hermes) on Upwork — OPP-0040 (57/100)
 
 *agent service agency · agent-runnable later · online · status: new · source: scout · first seen 2026-12-11 · agent platform: OpenClaw, Hermes Agent, Claude Code (locked to it: partly)*
 
@@ -1712,43 +2148,7 @@ Clients who want a personal or business agent but can't self-host it post jobs o
 
 **$0 test:** Create an Upwork profile with a specialised OpenClaw/Hermes setup offer and send 10 proposals using free connects **Kill result:** No client replies or interviews from 10 proposals
 
-### 43. Managed social posting service for small businesses at a low monthly fee — OPP-0070 (57/100)
-
-*productized service · passive after setup · online · status: new · source: scout · first seen 2026-12-14 · agent platform: OpenClaw (locked to it: no)*
-
-**What it is:** A $49/month managed service where an always-on agent schedules and posts a small business's content to X, LinkedIn and Facebook, running on the operator's server.
-
-The operator hosts the agent and a scheduling skill on their own VPS; clients send content or approve drafts and the agent posts at chosen times. Clients were found on Upwork and given a 14-day free trial, then billed $49/month, with a $199 unlimited tier. Agents handle drafting, scheduling and reporting. Taking clients met on Upwork off-platform for direct billing breaks Upwork's terms during the first two years of the relationship; social platforms' automation rules also apply.
-
-**Who pays:** Small business owners pay a monthly fee to have social posts handled.
-
-**What agents do:** Draft and schedule posts, publish across platforms, send simple performance reports.
-
-**What a human still does:** Find and onboard clients, check content quality and brand safety, handle billing. (agent share: high; Finds and onboards clients, checks brand safety, and handles billing.)
-
-**Income claimed:** Author self-reports $1,247 revenue in 47 days ($1,164 after $83 API costs) across 3 small tools; the scheduler skill brought $147/month recurring from 3 clients at $49/month. Service revenue. · **Startup cost:** VPS plus $83 API costs over 47 days, per the author.
-
-**First steps:** Set up a hosted agent with a multi-platform posting skill → Offer a free 14-day trial to a few small businesses → Convert to a flat monthly plan with an unlimited tier
-
-**Evidence:**
-- **supported** — https://dev.to/azad_10/i-made-1247-in-47-days-using-openclaw-and-you-can-too-4e8b — Self-reported: OpenClaw social-media-scheduler skill sold as a managed service to small business owners found on Upwork at $49/month; $1,247 in 47 days total. (claimant sells: no; self reported; money: outside customers) Checker: Self-reported: social-media-scheduler skill sold to small business owners found on Upwork at $49/month ($199 unlimited), with $1,247 in 47 days and $83 API costs. Internal numbers conflict (2 vs 3 clients, $147/month recurring).
-
-**Scores** (proof level: unverified claim; confidence 5/10):
-- Passive 4/5 (weight 3): Posting is automated. Content approval per client takes 1-5 hours a week.
-- Proof 2/5 (weight 3): A single self-reported, internally inconsistent claim.
-- Income 2/5 (weight 2): $147 a month recurring from the scheduler.
-- Easiness 4/5 (weight 2): Scheduler skill plus a VPS is a few sessions, under $100.
-- Speed 5/5 (weight 2): Paying clients within the 47 days per the author.
-- Moat 1/5 (weight 1): Buffer, Hootsuite and countless tools do this. Copyable in a day.
-- Long term 2/5 (weight 1): Schedulers already ship AI drafting, so a managed $49 tier shrinks.
-- Competition 1/5 (weight 1): Saturated social media management market.
-- Platform risk 2/5 (weight 1): Clients come from Upwork (off-platform billing breaks its terms). Social APIs restrict automation.
-
-**Risks:** Upwork circumvention bans, X API pricing changes, cheap SaaS schedulers, and client churn.
-
-**$0 test:** Offer 10 local businesses a free 14-day trial of agent-drafted, scheduled posts through direct outreach (not Upwork). **Kill result:** Fewer than 2 trials and zero conversions to paid.
-
-### 44. Niche B2B newsletter portfolio — OPP-0005 (57/100)
+### 54. Niche B2B newsletter portfolio — OPP-0005 (57/100)
 
 *newsletter · passive after setup · online · status: new · source: old-doc · first seen 2026-12-11*
 
@@ -1784,7 +2184,7 @@ Run several hyper-specific B2B newsletters (for example HR managers, solo accoun
 
 **$0 test:** Launch one vertical on free Beehiiv, publish 2 issues, and post samples in two relevant communities **Kill result:** Fewer than 30 signups and no reply from any targeted sponsor
 
-### 45. Vertical AI agent prompt packs — OPP-0016 (57/100)
+### 55. Vertical AI agent prompt packs — OPP-0016 (57/100)
 
 *digital products and templates · passive after setup · online · status: new · source: old-doc · first seen 2026-12-11*
 
@@ -1820,7 +2220,7 @@ Each pack, for example 'Property Management AI Agent Pack', includes prompts, sy
 
 **$0 test:** List one tested pack and share it in one industry community **Kill result:** Zero sales in a week
 
-### 46. Notion productivity templates — OPP-0024 (57/100)
+### 56. Notion productivity templates — OPP-0024 (57/100)
 
 *digital products and templates · passive after setup · online · status: new · source: old-doc · first seen 2026-12-11*
 
@@ -1856,7 +2256,7 @@ Design productivity templates in Notion, for example a 'freelancer business dash
 
 **$0 test:** List one template free and one paid and promote both in communities **Kill result:** Fewer than 20 free downloads and zero sales
 
-### 47. Paid course and community teaching people to sell 'AI employees' to local businesses — OPP-0076 (56/100)
+### 57. Paid course and community teaching people to sell 'AI employees' to local businesses — OPP-0076 (56/100)
 
 *courses and communities · agent-runnable later · online · status: new · source: scout · first seen 2026-12-14 · agent platform: OpenClaw (locked to it: partly)*
 
@@ -1892,7 +2292,7 @@ Members pay a recurring fee (and sometimes upfront) for training videos, templat
 
 **$0 test:** Publish one honest, detailed case study of an agent sold to a real local business. Offer a $0 waitlist for a cohort course on X and YouTube. **Kill result:** Under 30 waitlist sign-ups, or no real case study to show.
 
-### 48. Low-cost safety data sheet drafting service for small manufacturers — OPP-0156 (56/100)
+### 58. Low-cost safety data sheet drafting service for small manufacturers — OPP-0156 (56/100)
 
 *paperwork and filings automation · passive after setup · online · status: new · source: scout · first seen 2026-12-23 · agent platform: NanoCorp (locked to it: no)*
 
@@ -1928,7 +2328,7 @@ Customers enter a product's ingredients and receive a draft 16-section safety da
 
 **$0 test:** Offer 10 candle or cleaner makers a free draft sheet clearly marked for expert review, then quote a price for the next one. **Kill result:** No maker pays, or a qualified reviewer finds serious errors in most drafts.
 
-### 49. Low-price LinkedIn profile audits in one language — OPP-0157 (56/100)
+### 59. Low-price LinkedIn profile audits in one language — OPP-0157 (56/100)
 
 *micro-SaaS · passive after setup · online · status: new · source: scout · first seen 2026-12-23 · agent platform: NanoCorp (locked to it: no)*
 
@@ -1964,7 +2364,7 @@ Visitors get a free score and pay a small fee for a full report with a rewritten
 
 **$0 test:** Post a free score offer in job-seeker groups in one language and offer the €4.99 report through a free payment link. **Kill result:** Fewer than 3 sales from 100 free scores.
 
-### 50. Prefilled mandatory workplace poster packs with yearly updates — OPP-0158 (56/100)
+### 60. Prefilled mandatory workplace poster packs with yearly updates — OPP-0158 (56/100)
 
 *paperwork and filings automation · passive after setup · both · status: new · source: scout · first seen 2026-12-23 · agent platform: NanoCorp (locked to it: no)*
 
@@ -2000,7 +2400,7 @@ An employer enters a company number and receives a prefilled poster pack for one
 
 **$0 test:** Build one sample pack and offer it to 20 small employers and 5 accountants, disclosing any free official source. **Kill result:** Nobody buys once told free versions exist.
 
-### 51. Single-town home-services directory with premium and featured listings — OPP-0098 (56/100)
+### 61. Single-town home-services directory with premium and featured listings — OPP-0098 (56/100)
 
 *marketplace or directory · passive after setup · online · status: new · source: scout · first seen 2026-12-16*
 
@@ -2036,7 +2436,7 @@ The owner builds a directory of local tradespeople and services (starting with p
 
 **$0 test:** Call 20 plumbers/electricians in one town offering a featured spot on a planned directory. **Kill result:** No business agrees to pay even a small fee.
 
-### 52. Hyperlocal news newsletter — OPP-0004 (56/100)
+### 62. Hyperlocal news newsletter — OPP-0004 (56/100)
 
 *newsletter · passive after setup · both · status: new · source: old-doc · first seen 2026-12-11*
 
@@ -2072,7 +2472,7 @@ Agents scan local sources daily, curate the most relevant items, draft the newsl
 
 **$0 test:** Publish 3 agent-drafted issues for one town and share them in local Facebook/Reddit groups **Kill result:** Under 50 subscribers after a week of posting
 
-### 53. Agent-launched token earning a share of trading fees — OPP-0083 (55/100)
+### 63. Agent-launched token earning a share of trading fees — OPP-0083 (55/100)
 
 *other · passive now · online · status: new · source: scout · first seen 2026-12-14 · agent platform: Grok / Bankr (locked to it: partly)*
 
@@ -2108,7 +2508,7 @@ A tool such as Bankr deploys a token on a blockchain (here Base) at an agent's s
 
 **$0 test:** Track the 7-day fee income of 20 recent agent-launched tokens using public on-chain data, without launching one. **Kill result:** Median weekly fees under $50 after week one (likely).
 
-### 54. Agent-assisted security bug bounty hunting on public programs — OPP-0121 (55/100)
+### 64. Agent-assisted security bug bounty hunting on public programs — OPP-0121 (55/100)
 
 *bounties and micro-tasks · agent-runnable later · online · status: new · source: scout · first seen 2026-12-21*
 
@@ -2146,7 +2546,7 @@ Platforms like HackerOne and Bugcrowd publish programs where companies pay cash 
 
 **$0 test:** Spend a week on one public VDP or low-competition program with agent-assisted recon; submit only findings you have confirmed by hand **Kill result:** No reproducible valid finding after a week of agent recon plus manual checking
 
-### 55. Pre-configured always-on agent hardware box sold online, with an agent running the store — OPP-0081 (55/100)
+### 65. Pre-configured always-on agent hardware box sold online, with an agent running the store — OPP-0081 (55/100)
 
 *e-commerce and print on demand · agent-runnable later · both · status: new · source: scout · first seen 2026-12-14 · agent platform: OpenClaw (locked to it: partly)*
 
@@ -2182,7 +2582,7 @@ The product is an off-the-shelf mini computer (here a Jetson board with SSD, €
 
 **$0 test:** Publish a pre-order landing page for a pre-configured agent box with a refundable €0 reservation and share it in agent communities within their rules. **Kill result:** Under 10 reservations in the week.
 
-### 56. Marketplace arbitrage signal subscription — OPP-0011 (55/100)
+### 66. Marketplace arbitrage signal subscription — OPP-0011 (55/100)
 
 *data product or API · passive after setup · online · status: new · source: old-doc · first seen 2026-12-11*
 
@@ -2218,7 +2618,7 @@ Track prices for specialty equipment across eBay, Facebook Marketplace and Amazo
 
 **$0 test:** Post a free 5-item opportunity list in two reseller communities and ask who would pay $20/month **Kill result:** No one commits to pay or reports a profitable flip
 
-### 57. AI agent ROI calculator suite — OPP-0013 (55/100)
+### 67. AI agent ROI calculator suite — OPP-0013 (55/100)
 
 *micro-SaaS · passive after setup · online · status: new · source: old-doc · first seen 2026-12-11*
 
@@ -2254,7 +2654,7 @@ Build about 20 calculators across 10 verticals, such as an 'AI customer service 
 
 **$0 test:** Ship one calculator and post it in two small-business communities **Kill result:** Nobody leaves an email or requests the report
 
-### 58. Niche AI agent setup guides and verified tool directory — OPP-0012 (53/100)
+### 68. Niche AI agent setup guides and verified tool directory — OPP-0012 (53/100)
 
 *content and media site · passive after setup · online · status: new · source: old-doc · first seen 2026-12-11*
 
@@ -2291,7 +2691,7 @@ Publish hundreds of task-specific setup guides, for example 'automate invoice pr
 
 **$0 test:** Publish 10 tested guides and offer 20 MCP and tool vendors a free featured slot in exchange for feedback on paying **Kill result:** No vendor would pay
 
-### 59. Pre-built website sales to local businesses found on Google Maps — OPP-0144 (53/100)
+### 69. Pre-built website sales to local businesses found on Google Maps — OPP-0144 (53/100)
 
 *productized service · agent-runnable later · online · status: new · source: scout · first seen 2026-12-23 · agent platform: Claude (locked to it: no)*
 
@@ -2327,7 +2727,7 @@ Agents scan map listings, write a short brief, build a website mockup and contac
 
 **$0 test:** Hand-pick 20 local businesses without a website, build 5 mockups on free hosting and contact the owners individually. **Kill result:** No owner agrees to a call or a paid site.
 
-### 60. Scam website data feed — OPP-0162 (53/100)
+### 70. Scam website data feed — OPP-0162 (53/100)
 
 *data product or API · passive after setup · online · status: new · source: scout · first seen 2026-12-23 · agent platform: NanoCorp (locked to it: no)*
 
@@ -2363,7 +2763,43 @@ Agents collect newly reported suspicious domains, check public signals and assig
 
 **$0 test:** Compile 200 suspected domains, compare them with free blocklists and offer the unique ones to 15 small security firms. **Kill result:** Under 20% are unique and correct, or no firm wants a paid trial.
 
-### 61. Churned-customer win-back campaigns run by an always-on agent — OPP-0082 (53/100)
+### 71. Handwritten family letter transcription and archive service — OPP-0190 (53/100)
+
+*productized service · agent-runnable later · online · status: new · source: scout · first seen 2026-12-25*
+
+**What it is:** A per-page service that turns old letters, diaries and records into readable, searchable text.
+
+Families upload scans and pay per page or per project. Agents make a first transcription, mark uncertain words and build a searchable file with names and dates. Translation and a printed book can be added. Customers come from family history groups, freelance marketplaces and search. Old scripts and faded pages cause mistakes, so a skilled reader should check difficult passages.
+
+**Who pays:** Family history researchers, families with inherited papers, local archives and authors
+
+**What agents do:** Transcribe scans, flag uncertain words, list people and places, format the archive
+
+**What a human still does:** Check difficult handwriting, talk with families, control delivery quality (agent share: medium; Checks difficult writing, talks with families, controls quality)
+
+**Income claimed:** No operator income found. A transcription company lists handwritten work from $3.00 a page (customer service fees) · **Startup cost:** Not stated by the source
+
+**First steps:** Test handwriting tools on public historical letters → Set prices by script and page condition → Offer a small sample to family history groups
+
+**Evidence:**
+- **supported** — https://gotranscript.com/handwritten-notes-to-text-services — Seen only in search results, page not opened: a transcription company's starting price for handwritten notes (claimant sells: no; named business; money: outside customers) Checker: Shows from $3.00 per page and thousands of customer reviews, though review totals differ; a large company, not a solo operator
+
+**Scores** (proof level: several independent claims or a named business; confidence 4/10):
+- Passive 2/5 (weight 3): Hard passages and family contact need a reader
+- Proof 3/5 (weight 3): Named business with public pricing and visible reviews, across all its services
+- Income 1/5 (weight 2): No operator monthly income shown
+- Easiness 4/5 (weight 2): Existing models and a simple order page
+- Speed 4/5 (weight 2): Genealogy groups and marketplaces are reachable quickly
+- Moat 2/5 (weight 1): Old-script skill gives a small edge
+- Long term 2/5 (weight 1): Handwriting recognition is becoming free
+- Competition 2/5 (weight 1): Low-priced companies and freelancers
+- Platform risk 4/5 (weight 1): Several channels and direct customers
+
+**Risks:** Free AI transcription; $3 pages leave little for checking; errors in difficult scripts.
+
+**$0 test:** Transcribe sample letters free for 5 families, then quote the rest of each collection. **Kill result:** No family pays for the remainder
+
+### 72. Churned-customer win-back campaigns run by an always-on agent — OPP-0082 (53/100)
 
 *productized service · passive after setup · online · status: new · source: scout · first seen 2026-12-14 · agent platform: Grok Bot (locked to it: no)*
 
@@ -2399,7 +2835,7 @@ The agent pulls cancelled customers from the billing system, writes personalized
 
 **$0 test:** Offer 3 small SaaS founders a free win-back run on their churned list, paid only as a % of recovered MRR. **Kill result:** No founder grants data access, or zero customers recovered.
 
-### 62. Multilingual harassment-policy acknowledgement kits for New York employers — OPP-0091 (53/100)
+### 73. Multilingual harassment-policy acknowledgement kits for New York employers — OPP-0091 (53/100)
 
 *paperwork and filings automation · passive after setup · online · status: new · source: scout · first seen 2026-12-16*
 
@@ -2435,7 +2871,7 @@ A New York law (A 368), effective 18 February 2027 per a state-law tracker, requ
 
 **$0 test:** Confirm the A 368 text on the NY legislature site, then call 20 NYC restaurants/cleaning firms offering the kit. **Kill result:** Law isn't enacted as described, or no employer will pay.
 
-### 63. Battery QR code and digital label preparation service for small online battery sellers — OPP-0101 (53/100)
+### 74. Battery QR code and digital label preparation service for small online battery sellers — OPP-0101 (53/100)
 
 *paperwork and filings automation · passive after setup · online · status: new · source: scout · first seen 2026-12-16*
 
@@ -2471,7 +2907,7 @@ An EU compliance tracker says every battery needs a QR code from 18 February 202
 
 **$0 test:** Contact 20 small EU e-bike/power bank brands offering QR label prep per model. **Kill result:** No paid order or serious interest.
 
-### 64. Pay-per-event scraper and data actors published on the Apify Store — OPP-0102 (53/100)
+### 75. Pay-per-event scraper and data actors published on the Apify Store — OPP-0102 (53/100)
 
 *agent marketplaces (skills, MCP servers, GPT-style stores) · passive after setup · online · status: new · source: scout · first seen 2026-12-16*
 
@@ -2508,7 +2944,7 @@ Apify's store lets developers charge users per programmatically triggered event,
 
 **$0 test:** Publish one pay-per-event actor for an underserved public registry and promote it. **Kill result:** Zero paying users in a week and no store traction.
 
-### 65. Long-form faceless YouTube channel — OPP-0010 (52/100)
+### 76. Long-form faceless YouTube channel — OPP-0010 (52/100)
 
 *content and media site · passive after setup · online · status: new · source: old-doc · first seen 2026-12-11*
 
@@ -2544,7 +2980,7 @@ Produce search-based evergreen videos in niches such as personal finance, tech, 
 
 **$0 test:** Publish 5 AI-produced evergreen videos in one niche and measure impressions, CTR and retention **Kill result:** Under 500 total views and under 30% average retention
 
-### 66. Agent-run greeting card shop — OPP-0163 (52/100)
+### 77. Agent-run greeting card shop — OPP-0163 (52/100)
 
 *e-commerce and print on demand · passive after setup · both · status: new · source: scout · first seen 2026-12-23 · agent platform: Claude Code and Codex (locked to it: no)*
 
@@ -2580,7 +3016,7 @@ Agents create card designs, manage listings and handle customer messages. A prin
 
 **$0 test:** Post 10 card designs in relevant communities with a preorder link, excluding friends and family. **Kill result:** Fewer than 3 preorders from strangers.
 
-### 67. Buying small software businesses and running them with an agent team — OPP-0159 (52/100)
+### 78. Buying small software businesses and running them with an agent team — OPP-0159 (52/100)
 
 *buying and selling digital assets · agent-runnable later · online · status: new · source: scout · first seen 2026-12-23 · agent platform: Steve-001 (locked to it: no)*
 
@@ -2616,7 +3052,7 @@ The owner buys a small business with existing customers, then hands daily tasks 
 
 **$0 test:** Review 20 marketplace listings with an agent, checking churn, dependency and price, without making an offer. **Kill result:** No listing within budget pays back in under 30 months on verified figures.
 
-### 68. Weekly new-building-permit lead feed for trades and suppliers — OPP-0107 (52/100)
+### 79. Weekly new-building-permit lead feed for trades and suppliers — OPP-0107 (52/100)
 
 *data product or API · passive after setup · online · status: new · source: scout · first seen 2026-12-18*
 
@@ -2653,7 +3089,7 @@ Many US cities and counties publish building permits as open data, but each in a
 
 **$0 test:** Build one metro's weekly scored permit list and send it free to 15 local roofers or solar firms, then ask for $49/month. **Kill result:** No firm agrees to pay after two weekly samples.
 
-### 69. SEO calculator and tool site network — OPP-0001 (52/100)
+### 80. SEO calculator and tool site network — OPP-0001 (52/100)
 
 *content and media site · passive after setup · online · status: new · source: old-doc · first seen 2026-12-11*
 
@@ -2689,7 +3125,7 @@ Build single-purpose calculators (mulch, paint, mortgage, then regulated niches 
 
 **$0 test:** Build one calculator on a free host, submit to Search Console, and check whether its query has existing calculator results that look weak **Kill result:** Top results are all major brands, and the page gets zero indexed impressions within the week
 
-### 70. Profession-specific digital template bundles — OPP-0007 (52/100)
+### 81. Profession-specific digital template bundles — OPP-0007 (52/100)
 
 *digital products and templates · passive after setup · online · status: new · source: old-doc · first seen 2026-12-11*
 
@@ -2725,7 +3161,44 @@ Instead of single $5 planners, sell bundles aimed at specific professions such a
 
 **$0 test:** Build one bundle and list it on Gumroad and Etsy (Etsy listing fees are small) **Kill result:** Zero sales and very few favourites or views in a week
 
-### 71. Career-change bootcamp and membership for one profession — OPP-0161 (51/100)
+### 82. Managed social posting service for small businesses at a low monthly fee — OPP-0070 (51/100)
+
+*productized service · passive after setup · online · status: new · source: scout · first seen 2026-12-14 · agent platform: OpenClaw (locked to it: no)*
+
+**What it is:** A $49/month managed service where an always-on agent schedules and posts a small business's content to X, LinkedIn and Facebook, running on the operator's server.
+
+The operator hosts the agent and a scheduling skill on their own VPS; clients send content or approve drafts and the agent posts at chosen times. Clients were found on Upwork and given a 14-day free trial, then billed $49/month, with a $199 unlimited tier. Agents handle drafting, scheduling and reporting. Taking clients met on Upwork off-platform for direct billing breaks Upwork's terms during the first two years of the relationship; social platforms' automation rules also apply.
+
+**Who pays:** Small business owners pay a monthly fee to have social posts handled.
+
+**What agents do:** Draft and schedule posts, publish across platforms, send simple performance reports.
+
+**What a human still does:** Find and onboard clients, check content quality and brand safety, handle billing. (agent share: high; Finds clients, checks brand safety, bills)
+
+**Income claimed:** Author self-reports $1,247 revenue in 47 days ($1,164 after $83 API costs) across 3 small tools; the scheduler skill brought $147/month recurring from 3 clients at $49/month. Service revenue. · **Startup cost:** VPS plus $83 API costs over 47 days, per the author.
+
+**First steps:** Set up a hosted agent with a multi-platform posting skill → Offer a free 14-day trial to a few small businesses → Convert to a flat monthly plan with an unlimited tier
+
+**Evidence:**
+- **supported** — https://dev.to/azad_10/i-made-1247-in-47-days-using-openclaw-and-you-can-too-4e8b — Self-reported: OpenClaw social-media-scheduler skill sold as a managed service to small business owners found on Upwork at $49/month; $1,247 in 47 days total. (claimant sells: no; self reported; money: outside customers) Checker: Self-reported: social-media-scheduler skill sold to small business owners found on Upwork at $49/month ($199 unlimited), with $1,247 in 47 days and $83 API costs. Internal numbers conflict (2 vs 3 clients, $147/month recurring).
+- **supported** — https://www.agent37.com/case-studies — Hosting vendor's case study list describes Handled, which drafts weeks of social posts for small businesses with one private agent per subscriber; no revenue is given (claimant sells: yes; not income) Checker: Handled entry is present with the quote; no price, customer count or revenue; hosting vendor's marketing
+
+**Scores** (proof level: unverified claim; confidence 4/10):
+- Passive 3/5 (weight 3): Posting automates; onboarding and approvals recur
+- Proof 2/5 (weight 3): One unverified self-report
+- Income 2/5 (weight 2): $147 a month recurring from this service
+- Easiness 4/5 (weight 2): Scheduler and agent can be set up in a few sessions
+- Speed 4/5 (weight 2): Author reports paying clients within 47 days
+- Moat 1/5 (weight 1): Easily copied
+- Long term 2/5 (weight 1): Schedulers and assistants add the same functions
+- Competition 1/5 (weight 1): Saturated with tools, freelancers and agencies
+- Platform risk 2/5 (weight 1): Depends on social platform rules and, as described, Upwork leads
+
+**Risks:** Generic posts bring no results, so clients cancel; account restrictions; Upwork off-platform billing breach.
+
+**$0 test:** Offer a week of sample posts to 20 local businesses, then ask for $49. **Kill result:** No business pays
+
+### 83. Career-change bootcamp and membership for one profession — OPP-0161 (51/100)
 
 *courses and communities · passive after setup · online · status: new · source: scout · first seen 2026-12-23 · agent platform: NanoCorp (locked to it: no)*
 
@@ -2761,7 +3234,7 @@ Members pay for a structured course and ongoing access to exercises and job-sear
 
 **$0 test:** Offer 10 teachers a free transition plan and interview practice, then a $49 first month. **Kill result:** Nobody pays, or most prefer free AI advice.
 
-### 72. Affiliate link-rot rescue service paid from recovered commissions — OPP-0106 (51/100)
+### 84. Affiliate link-rot rescue service paid from recovered commissions — OPP-0106 (51/100)
 
 *affiliate · agent-runnable later · online · status: new · source: scout · first seen 2026-12-18*
 
@@ -2798,7 +3271,7 @@ Affiliate publishers lose commissions when linked products go out of stock, page
 
 **$0 test:** Run free broken-link audits for 10 niche-site owners from affiliate forums and quote a monthly price. **Kill result:** Audits find under about $50/month of recoverable commission per site, or no one agrees to pay.
 
-### 73. Licensing agent-compiled niche datasets to AI teams through data marketplaces — OPP-0116 (51/100)
+### 85. Licensing agent-compiled niche datasets to AI teams through data marketplaces — OPP-0116 (51/100)
 
 *licensing and white label · passive after setup · online · status: new · source: scout · first seen 2026-12-18*
 
@@ -2835,7 +3308,7 @@ AI teams buy specialized data for training, fine-tuning, evaluation and retrieva
 
 **$0 test:** List one small rights-clean niche sample dataset on two data marketplaces and email 10 AI teams in that niche offering it. **Kill result:** No buyer enquiry or price quote within the week.
 
-### 74. AI agent configuration compliance auditor for SMBs — OPP-0014 (51/100)
+### 86. AI agent configuration compliance auditor for SMBs — OPP-0014 (51/100)
 
 *micro-SaaS · passive after setup · online · status: new · source: old-doc · first seen 2026-12-11*
 
@@ -2871,7 +3344,7 @@ The tool scans prompts, permissions, data access and output logs of a business's
 
 **$0 test:** Publish one free HIPAA AI-agent checklist page and offer a free manual audit **Kill result:** No business requests an audit in a week
 
-### 75. AI agent error and incident tracker — OPP-0017 (51/100)
+### 87. AI agent error and incident tracker — OPP-0017 (51/100)
 
 *data product or API · passive after setup · online · status: new · source: old-doc · first seen 2026-12-11*
 
@@ -2907,7 +3380,7 @@ Combine automated monitoring of the top 50 AI platforms with crowdsourced report
 
 **$0 test:** Catalogue 20 recent incidents and post a summary on Reddit/HN **Kill result:** Fewer than 20 incidents found, or no engagement
 
-### 76. Canva marketing template kits — OPP-0025 (51/100)
+### 88. Canva marketing template kits — OPP-0025 (51/100)
 
 *digital products and templates · passive after setup · online · status: new · source: old-doc · first seen 2026-12-11*
 
@@ -2943,7 +3416,7 @@ Design Canva templates such as a 50-piece Instagram kit for real estate agents. 
 
 **$0 test:** List one kit on Etsy **Kill result:** Zero sales and minimal views in a week
 
-### 77. Vertical self-serve AI phone receptionist subscription — OPP-0059 (50/100)
+### 89. Vertical self-serve AI phone receptionist subscription — OPP-0059 (50/100)
 
 *micro-SaaS · passive after setup · online · status: new · source: scout · first seen 2026-12-11*
 
@@ -2980,7 +3453,7 @@ Unlike the done-for-you agency model, owners sign up online, forward their phone
 
 **$0 test:** Call or DM 30 plumbers in one city offering a free 2-week AI answering trial **Kill result:** Fewer than 2 sign up for the trial
 
-### 78. Publishing useful public Grok Bot templates for X's usage-based creator rewards — OPP-0094 (50/100)
+### 90. Publishing useful public Grok Bot templates for X's usage-based creator rewards — OPP-0094 (50/100)
 
 *agent marketplaces (skills, MCP servers, GPT-style stores) · passive after setup · online · status: new · source: scout · first seen 2026-12-16 · agent platform: Grok Bot (X / SpaceXAI) (locked to it: yes)*
 
@@ -3017,7 +3490,7 @@ X runs an invite-only Grok Bot Template Rewards pilot, effective September 2026,
 
 **$0 test:** Apply or seek an invite and publish 3 templates on a free account to measure usage. **Kill result:** No invite within a week or near-zero template usage.
 
-### 79. Personalized AI news digest email subscription — OPP-0084 (50/100)
+### 91. Personalized AI news digest email subscription — OPP-0084 (50/100)
 
 *newsletter · passive after setup · online · status: new · source: scout · first seen 2026-12-14*
 
@@ -3053,7 +3526,7 @@ Users pick topics and sources; an agent pipeline pulls news through APIs, ranks 
 
 **$0 test:** Launch a free personalised digest for one profession, get 50 users, and on day 7 ask them to pre-pay $5/month. **Kill result:** Under 3 of 50 agree to pay.
 
-### 80. White-label client reporting fulfilment for marketing agencies — OPP-0109 (50/100)
+### 92. White-label client reporting fulfilment for marketing agencies — OPP-0109 (50/100)
 
 *licensing and white label · passive after setup · online · status: new · source: scout · first seen 2026-12-18 · agent platform: Claude with the Supermetrics connector (listed under Claude Cowork case studies) (locked to it: no)*
 
@@ -3089,7 +3562,7 @@ Agencies spend many billable hours hand-building client reports from several ad 
 
 **$0 test:** Offer 10 small agencies one free white-labelled client report, then quote $50 per client per month. **Kill result:** No agency agrees to pay after seeing the sample.
 
-### 81. Value-betting picks community on Whop/Telegram — OPP-0064 (50/100)
+### 93. Value-betting picks community on Whop/Telegram — OPP-0064 (50/100)
 
 *courses and communities · passive after setup · online · status: new · source: scout · first seen 2026-12-14*
 
@@ -3125,7 +3598,7 @@ Software compares bookmaker odds against sharp-market or modeled fair odds and f
 
 **$0 test:** Run a free public Telegram channel posting value bets from a free odds API tier for one week, with transparent results and a paid-tier waitlist. **Kill result:** Under 50 channel joins or zero waitlist sign-ups.
 
-### 82. Prediction-market move alert briefs (newsletter or Telegram bot) — OPP-0069 (50/100)
+### 94. Prediction-market move alert briefs (newsletter or Telegram bot) — OPP-0069 (50/100)
 
 *newsletter · passive after setup · online · status: new · source: scout · first seen 2026-12-14 · agent platform: Hermes Agent (locked to it: no)*
 
@@ -3161,7 +3634,7 @@ An always-on agent monitors chosen Polymarket-style categories, detects sharp pr
 
 **$0 test:** Run a free Telegram or X alert feed with researched briefs for one week and offer a paid tier waitlist. **Kill result:** Under 30 followers or zero waitlist sign-ups.
 
-### 83. Weekly Google Business Profile posting and upkeep for multi-location businesses — OPP-0115 (50/100)
+### 95. Weekly Google Business Profile posting and upkeep for multi-location businesses — OPP-0115 (50/100)
 
 *productized service · passive after setup · online · status: new · source: scout · first seen 2026-12-18*
 
@@ -3198,7 +3671,7 @@ Multi-location businesses (restoration firms, clinics, wellness chains) keep pos
 
 **$0 test:** Pitch 10 multi-location businesses and 5 local SEO agencies a one-month free trial of GBP posting for 3 locations. **Kill result:** Nobody converts at $30 or more per location per month.
 
-### 84. Chargeback response service for small Shopify merchants — OPP-0118 (50/100)
+### 96. Chargeback response service for small Shopify merchants — OPP-0118 (50/100)
 
 *productized service · agent-runnable later · online · status: new · source: scout · first seen 2026-12-18*
 
@@ -3235,7 +3708,7 @@ Small merchants on Shopify's community forum complain that chargebacks cost more
 
 **$0 test:** Offer free dispute-response drafts to 10 Shopify merchants with open chargebacks found on community forums, and track the outcomes. **Kill result:** No merchant agrees to pay per dispute or a share of won amounts.
 
-### 85. Subscription renewal and cancellation compliance checks — OPP-0152 (50/100)
+### 97. Subscription renewal and cancellation compliance checks — OPP-0152 (50/100)
 
 *productized service · agent-runnable later · online · status: new · source: scout · first seen 2026-12-23*
 
@@ -3271,7 +3744,7 @@ Louisiana's new Click-to-Cancel Act adds renewal disclosure, consent and cancell
 
 **$0 test:** Review the public sign-up pages of 20 small subscription businesses and send free gap notes with a monthly check offer. **Kill result:** No business agrees to a paid check.
 
-### 86. Digital asset packs for streamers (overlays, alerts, panels) — OPP-0119 (50/100)
+### 98. Digital asset packs for streamers (overlays, alerts, panels) — OPP-0119 (50/100)
 
 *digital products and templates · passive after setup · online · status: new · source: scout · first seen 2026-12-21*
 
@@ -3307,7 +3780,7 @@ The store sells instant-download visual packs that streamers install in OBS or S
 
 **$0 test:** Post 3 free overlay packs on a free storefront (itch.io or Gumroad at $0+) and share them in 3 streamer subreddits or Discords; count downloads and requests for paid versions **Kill result:** Under 30 downloads and no one asks for custom or paid packs
 
-### 87. Programmatic SEO comparison directory (SaaS/finance) — OPP-0002 (50/100)
+### 99. Programmatic SEO comparison directory (SaaS/finance) — OPP-0002 (50/100)
 
 *marketplace or directory · passive after setup · online · status: new · source: old-doc · first seen 2026-12-11*
 
@@ -3343,7 +3816,7 @@ One page template generates many pages such as '[Tool A] vs [Tool B]', 'best [se
 
 **$0 test:** Publish 20 template pages on a free host for one niche and run SERP checks on their target keywords **Kill result:** 7+ of the top 10 results for most targets are G2/Capterra-style incumbents or vendors' own pages
 
-### 88. SaaS/finance affiliate review sites — OPP-0006 (50/100)
+### 100. SaaS/finance affiliate review sites — OPP-0006 (50/100)
 
 *affiliate · passive after setup · online · status: new · source: old-doc · first seen 2026-12-11*
 
@@ -3379,7 +3852,7 @@ Publish reviews, comparison tables, 'alternatives to' pages and 'best X' roundup
 
 **$0 test:** Publish 5 comparison pages and check whether affiliate programs approve the site and the SERPs look beatable **Kill result:** Affiliate applications are rejected and the target SERPs are dominated by major review brands
 
-### 89. High-ticket comparison engines with price tracking — OPP-0022 (50/100)
+### 101. High-ticket comparison engines with price tracking — OPP-0022 (50/100)
 
 *affiliate · passive after setup · online · status: new · source: old-doc · first seen 2026-12-11*
 
@@ -3415,7 +3888,7 @@ Monitor prices and product releases in high-ticket categories such as mattresses
 
 **$0 test:** SERP-check 10 target keywords in one category **Kill result:** Top 10 results are all major publishers
 
-### 90. AI-generated royalty-free music — OPP-0023 (50/100)
+### 102. AI-generated royalty-free music — OPP-0023 (50/100)
 
 *digital products and templates · passive after setup · online · status: new · source: old-doc · first seen 2026-12-11*
 
@@ -3451,7 +3924,7 @@ Generate about 30 instrumental tracks a month. Upload them to stock audio librar
 
 **$0 test:** Submit 10 tracks to one library **Kill result:** Tracks are rejected
 
-### 91. Lead-credit recovery and instant lead screening for contractors who buy shared leads — OPP-0105 (48/100)
+### 103. Lead-credit recovery and instant lead screening for contractors who buy shared leads — OPP-0105 (48/100)
 
 *productized service · agent-runnable later · online · status: new · source: scout · first seen 2026-12-18*
 
@@ -3488,7 +3961,7 @@ Home-service contractors pay $15-85+ per shared lead and complain that many are 
 
 **$0 test:** Post in 3 contractor Facebook groups and forums offering a free month of lead screening and credit filing on a recovery-share basis, and ask for each contractor's invalid-lead rate. **Kill result:** Fewer than 3 contractors willing to give account access, or reported recoverable credits under about $100/month each.
 
-### 92. Done-for-you B2B prospect research briefs for agencies and founders — OPP-0068 (48/100)
+### 104. Done-for-you B2B prospect research briefs for agencies and founders — OPP-0068 (48/100)
 
 *lead generation and pay-per-call · passive after setup · online · status: new · source: scout · first seen 2026-12-14 · agent platform: Hermes Agent (locked to it: no)*
 
@@ -3525,7 +3998,7 @@ Clients (agencies, founders) subscribe to a weekly batch of researched prospects
 
 **$0 test:** Produce 20 free sample prospect briefs for 3 agencies and offer a $200/month weekly batch. **Kill result:** None of the 3 agencies (or 10 more pitched) agrees to pay.
 
-### 93. Broker compensation disclosure document service for California benefits brokers and advisors — OPP-0092 (48/100)
+### 105. Broker compensation disclosure document service for California benefits brokers and advisors — OPP-0092 (48/100)
 
 *paperwork and filings automation · agent-runnable later · online · status: new · source: scout · first seen 2026-12-16*
 
@@ -3561,7 +4034,7 @@ A state-law tracker lists California SB 1244, effective 1 January 2027, requirin
 
 **$0 test:** Read SB 1244 and count CA brokers serving public agencies; email 20 of them. **Kill result:** Fewer than ~200 affected firms, or no replies.
 
-### 94. Real-world check and proof-of-condition service sold to businesses, fulfilled by agent-posted human tasks — OPP-0103 (48/100)
+### 106. Real-world check and proof-of-condition service sold to businesses, fulfilled by agent-posted human tasks — OPP-0103 (48/100)
 
 *bounties and micro-tasks · agent-runnable later · both · status: new · source: scout · first seen 2026-12-16*
 
@@ -3598,7 +4071,7 @@ New services let an agent open a paid task over MCP or REST, fund it by Stripe a
 
 **$0 test:** Post 3 test tasks on RequestHuman and pitch 15 property managers a 24-hour photo report. **Kill result:** Tasks go unfilled or no client orders.
 
-### 95. Automated hiring-tool notice kits for Colorado employers — OPP-0150 (48/100)
+### 107. Automated hiring-tool notice kits for Colorado employers — OPP-0150 (48/100)
 
 *paperwork and filings automation · agent-runnable later · online · status: new · source: scout · first seen 2026-12-23*
 
@@ -3634,7 +4107,7 @@ Colorado's replacement AI law requires notice before covered systems are used, p
 
 **$0 test:** Publish a free tool-inventory checklist and contact 25 Colorado recruiters and HR consultants about a paid kit. **Kill result:** Fewer than 3 calls booked, or all say their vendor or lawyer handles it.
 
-### 96. All-in price display check for businesses selling in Illinois — OPP-0151 (48/100)
+### 108. All-in price display check for businesses selling in Illinois — OPP-0151 (48/100)
 
 *productized service · agent-runnable later · online · status: new · source: scout · first seen 2026-12-23*
 
@@ -3670,7 +4143,7 @@ Illinois' new law targets advertised prices that leave out mandatory fees. Agent
 
 **$0 test:** Check 30 Illinois booking pages by hand and send owners a free screenshot report with a fixed-fee offer. **Kill result:** Fewer than 5 pages hide fees, or no owner buys a fix.
 
-### 97. Digital tool store for tattoo artists (Procreate brushes, stencils, flash designs) — OPP-0120 (48/100)
+### 109. Digital tool store for tattoo artists (Procreate brushes, stencils, flash designs) — OPP-0120 (48/100)
 
 *digital products and templates · passive after setup · online · status: new · source: scout · first seen 2026-12-21*
 
@@ -3707,7 +4180,43 @@ Tattoo artists buy digital packs (brushes, stencil sets, flash sheets, 3D body m
 
 **$0 test:** Release one free stencil or brush pack and post it to 3 tattoo-artist subreddits and Instagram hashtags; collect emails **Kill result:** Fewer than 50 emails, or artists call it unusable or AI junk
 
-### 98. MCP server security scanner and rating service — OPP-0015 (48/100)
+### 110. Continuity and code escrow service for one-person software companies — OPP-0182 (48/100)
+
+*productized service · passive after setup · online · status: new · source: scout · first seen 2026-12-25*
+
+**What it is:** A yearly service that reassures business customers they can keep running if a tiny software vendor disappears.
+
+A solo software seller pays a yearly fee to deposit code, setup instructions and release conditions with the service. Agents check regularly that the deposited code still builds and that documentation is current. The seller shows a certificate to larger customers who worry about relying on one person. Customers arrive through founder communities and procurement checklists. Legal agreements, secure storage and the service's own continuity are essential, because it could also be a one-person company.
+
+**Who pays:** Solo software founders trying to win business customers, or the customers themselves
+
+**What agents do:** Verify deposits, test builds, update documentation, remind vendors, prepare reports
+
+**What a human still does:** Provide lawyer-written agreements, judge release requests, own security (agent share: medium; Agreements, release decisions, security)
+
+**Income claimed:** No earnings or price found. The source describes a company requiring code escrow before trusting a one-person vendor · **Startup cost:** Not stated by the source
+
+**First steps:** Have a lawyer prepare a standard three-party agreement → Build an automated code deposit and build test → Offer it to solo founders selling to businesses
+
+**Evidence:**
+- **supported** — https://news.ycombinator.com/item?id=46041165 — Hacker News commenters describe buyers' worry about one-person vendors; one company demanded self-hosting and code escrow (claimant sells: no; not income) Checker: Contains the bus quote and a commenter whose firm required self-hosting and third-party code escrow; no income
+
+**Scores** (proof level: no supported evidence of earnings; confidence 2/10):
+- Passive 4/5 (weight 3): Build checks automate; release requests are rare
+- Proof 1/5 (weight 3): Buyer worry only, no seller earning
+- Income 1/5 (weight 2): No income shown
+- Easiness 2/5 (weight 2): Needs lawyer-written agreements and secure storage
+- Speed 2/5 (weight 2): Trust and business procurement are slow
+- Moat 3/5 (weight 1): Trust and contracts give some edge once earned
+- Long term 4/5 (weight 1): More one-person vendors should increase the worry
+- Competition 3/5 (weight 1): Third-party escrow already exists; small-vendor niche unproven
+- Platform risk 4/5 (weight 1): Own customers and contracts
+
+**Risks:** Buyers distrust a one-person escrow firm; established agents serve the need; leaked code.
+
+**$0 test:** Ask 25 solo founders whether a buyer has demanded escrow and offer a paid yearly reservation. **Kill result:** Fewer than 3 had the demand, or nobody reserves
+
+### 111. MCP server security scanner and rating service — OPP-0015 (48/100)
 
 *data product or API · passive after setup · online · status: new · source: old-doc · first seen 2026-12-11*
 
@@ -3743,7 +4252,7 @@ Scan publicly listed MCP servers for vulnerabilities such as SSRF, auth gaps and
 
 **$0 test:** Scan 10 open-source MCP servers running locally **Kill result:** Few or no real vulnerabilities found, which undercuts the problem
 
-### 99. Vertical AI agent comparison site — OPP-0019 (48/100)
+### 112. Vertical AI agent comparison site — OPP-0019 (48/100)
 
 *affiliate · passive after setup · online · status: new · source: old-doc · first seen 2026-12-11*
 
@@ -3779,7 +4288,7 @@ Build about 50 comparison pages across 10 verticals, such as 'best AI agents for
 
 **$0 test:** Count vertical AI agent comparisons on G2/Capterra and in SERPs for 5 verticals **Kill result:** Every vertical is already well covered
 
-### 100. AI-assisted online courses — OPP-0026 (48/100)
+### 113. AI-assisted online courses — OPP-0026 (48/100)
 
 *courses and communities · passive after setup · online · status: new · source: old-doc · first seen 2026-12-11*
 
@@ -3815,7 +4324,7 @@ Package niche expertise into structured courses, such as turning a top niche's c
 
 **$0 test:** Post a course outline with a pre-sale link in one community **Kill result:** Zero pre-orders
 
-### 101. Importer-of-record readiness check and broker-matching service for foreign e-commerce brands shipping to US warehouses — OPP-0096 (47/100)
+### 114. Importer-of-record readiness check and broker-matching service for foreign e-commerce brands shipping to US warehouses — OPP-0096 (47/100)
 
 *paperwork and filings automation · agent-runnable later · online · status: new · source: scout · first seen 2026-12-16*
 
@@ -3852,7 +4361,7 @@ CBP's interim final rule, published in November 2026, requires foreign importers
 
 **$0 test:** Post an IOR readiness checklist in 3 Amazon seller forums with a paid review offer and ask 5 validated brokers about referral fees. **Kill result:** No paid review and no broker referral deal.
 
-### 102. Flat-fee agent-run back office for small self-managing landlords — OPP-0114 (47/100)
+### 115. Flat-fee agent-run back office for small self-managing landlords — OPP-0114 (47/100)
 
 *offline business run by agents · agent-runnable later · both · status: new · source: scout · first seen 2026-12-18*
 
@@ -3888,7 +4397,115 @@ Small landlords complain on landlord forums that property managers take 8-12% of
 
 **$0 test:** Post a flat $25/unit/month offer in two landlord forums and local investor groups and collect sign-ups for a pilot. **Kill result:** Fewer than 3 landlords agree to a paid pilot.
 
-### 103. Newsletter sponsorship directory for brands looking to buy ad slots — OPP-0099 (47/100)
+### 116. Public records request drafting and tracking service — OPP-0170 (47/100)
+
+*paperwork and filings automation · agent-runnable later · online · status: new · source: scout · first seen 2026-12-25*
+
+**What it is:** A fixed-fee service that writes public records requests, follows up with agencies and organizes what comes back.
+
+A customer describes the records they need, and the service identifies the right agency and drafts a request under that state's law. Agents track deadlines, prepare reminders and sort returned documents into a timeline. Customers arrive through search, parent and tenant groups, journalists and small law offices. Income comes from a fee per request plus a larger fee for organizing documents. The service must avoid giving legal advice, and agencies may charge their own copying fees.
+
+**Who pays:** Individuals in disputes, parents, reporters, researchers and small law offices needing government records
+
+**What agents do:** Identify agencies, draft requests, track deadlines, draft follow-ups, index returned files
+
+**What a human still does:** Review requests, handle sensitive cases, decide when a lawyer is needed (agent share: high; Reviews requests, handles sensitive cases, refers legal questions)
+
+**Income claimed:** No earnings found. One small provider lists $40 per basic request and $150 and up for document organization (customer service fees) · **Startup cost:** Not stated by the source
+
+**First steps:** Collect request rules and deadlines for one state → Create templates for the five most common record types → Offer a flat price per request with tracking included
+
+**Evidence:**
+- **supported** — https://papertrails.carrd.co/ — A small provider publishes prices for drafting public records requests and organizing agency responses (claimant sells: no; named business) Checker: Lists basic requests at $40 and document organisation from $150; no testimonials or customer counts
+
+**Scores** (proof level: no supported evidence of earnings; confidence 3/10):
+- Passive 3/5 (weight 3): Drafting automates; sensitive cases and follow-ups need review
+- Proof 1/5 (weight 3): A price list without visible customers is not evidence of earnings
+- Income 1/5 (weight 2): No income shown
+- Easiness 4/5 (weight 2): Simple page plus state-law templates in a few sessions
+- Speed 3/5 (weight 2): Low cost to start, but demand must be found
+- Moat 1/5 (weight 1): Templates are easily copied
+- Long term 2/5 (weight 1): AI assistants already draft such letters
+- Competition 3/5 (weight 1): Few paid sellers seen, but free drafting is a substitute
+- Platform risk 4/5 (weight 1): Own site and direct customers
+
+**Risks:** Free AI drafting; low prices with one-off buyers; drifting into legal advice.
+
+**$0 test:** Offer $40 requests to parent, tenant and journalist groups that allow offers. **Kill result:** No paid request from at least 50 relevant people reached
+
+### 117. Certified personal document translation service — OPP-0193 (47/100)
+
+*productized service · agent-runnable later · online · status: new · source: scout · first seen 2026-12-25*
+
+**What it is:** A per-page online service that translates birth certificates and similar papers for immigration use.
+
+Customers upload a document and pay per page. Agents produce a formatted draft, and a qualified translator checks it and signs the accuracy statement. Customers arrive through searches for a document type and language, and through immigration offices. Rush delivery and posted copies cost extra. An unreviewed machine translation would be risky, because the signer takes responsibility and mistakes can delay a case.
+
+**Who pays:** Immigrants, students and families submitting foreign documents to official bodies
+
+**What agents do:** Read scans, draft translations, match layout, check names and dates, update customers
+
+**What a human still does:** A competent translator reviews and signs every document (agent share: medium; Competent translator reviews and signs every document)
+
+**Income claimed:** No operator income found. Search summaries show sellers charging about $25-73 a page (customer service fees) · **Startup cost:** Not stated by the source
+
+**First steps:** Choose one language pair and secure a qualified reviewer → Create templates for common certificates → Launch an upload page with a fixed per-page price
+
+**Evidence:**
+- **supported** — https://immitranslate.com/documents/birth-certificate — Seen only in search results, page not opened: a seller lists birth certificate translation at $25 per page of up to 250 words; no verbatim quote captured (claimant sells: no; named business; money: outside customers) Checker: Shows $25 per page up to 250 words, a 5-star label and BBB A+; no customer or review counts
+
+**Scores** (proof level: unverified claim; confidence 3/10):
+- Passive 2/5 (weight 3): A translator must check and sign every document
+- Proof 2/5 (weight 3): Real priced business, but customers barely visible and no income shown
+- Income 1/5 (weight 2): No operator income shown
+- Easiness 3/5 (weight 2): Simple site; finding qualified translators takes time
+- Speed 4/5 (weight 2): Urgent buyers and immigration office referrals
+- Moat 2/5 (weight 1): Referral reputation only
+- Long term 3/5 (weight 1): Human certification still matters, but prices will fall
+- Competition 1/5 (weight 1): Established low-price online sellers
+- Platform risk 4/5 (weight 1): Own site and referral partners
+
+**Risks:** $25 pages leave little after translator pay; errors delay cases; official rules accept machine translation.
+
+**$0 test:** Line up one qualified translator and offer one language pair to 20 immigration offices. **Kill result:** No paid document or no translator at a workable rate
+
+### 118. Flat-price website care plan for small businesses — OPP-0198 (47/100)
+
+*productized service · agent-runnable later · online · status: new · source: scout · first seen 2026-12-25*
+
+**What it is:** A monthly plan that includes updates, backups, checks and repairs without separate emergency bills.
+
+Small businesses pay one monthly price for website upkeep. Agents test updates on a copy, watch forms and checkout, repair common faults and send a short report. Customers come from agencies that do not want maintenance work, local outreach and searches after a site breaks. The complaint behind the idea is paying a retainer and then paying again for repairs. Limits on included work are needed to keep the plan profitable.
+
+**Who pays:** Small businesses whose website depends on several plugins and an outside agency
+
+**What agents do:** Test updates, watch pages, restore backups, diagnose faults, write reports
+
+**What a human still does:** Handle major failures and security incidents, approve risky changes, manage clients (agent share: high; Major failures, risky changes, client management)
+
+**Income claimed:** No operator income found. A competitor's blog is reported in search results as mentioning a 65 pound monthly plan and a 180 pound repair call-out (customer service fees) · **Startup cost:** Not stated by the source
+
+**First steps:** Build a safe update and rollback process → Define exactly what the monthly price includes → Offer a free health check to local site owners
+
+**Evidence:**
+- **supported** — https://skiptheagency.pages.dev/blog/wordpress-updates-break-site-pay-twice — Seen only in search results, page not opened: a competing provider argues that owners pay twice when updates break their sites (claimant sells: no; named business) Checker: Billed-twice quote is present, with a £180 repair example; the £65 plan price was not found and the seller's own price is not given
+
+**Scores** (proof level: no supported evidence of earnings; confidence 3/10):
+- Passive 3/5 (weight 3): Monitoring automates; failures and clients interrupt
+- Proof 1/5 (weight 3): A competitor's sales argument, with no customers or income
+- Income 1/5 (weight 2): No income shown
+- Easiness 3/5 (weight 2): Cheap tools, but safe backup and update routines take time
+- Speed 4/5 (weight 2): Broken sites create urgent buyers
+- Moat 2/5 (weight 1): Retention is decent, but the offer is copyable
+- Long term 3/5 (weight 1): Sites need care, though hosts automate it
+- Competition 1/5 (weight 1): Agencies, hosts and freelancers all sell care plans
+- Platform risk 4/5 (weight 1): Direct clients; soft WordPress dependency
+
+**Risks:** Unlimited repairs destroy margin; hacked client site; hosts include updates.
+
+**$0 test:** Run free outside checks on 25 local sites and offer a flat monthly plan. **Kill result:** No paid plan
+
+### 119. Newsletter sponsorship directory for brands looking to buy ad slots — OPP-0099 (47/100)
 
 *marketplace or directory · passive after setup · online · status: new · source: scout · first seen 2026-12-16*
 
@@ -3924,7 +4541,43 @@ An agent collects public newsletter pages from platforms like beehiiv, pulls top
 
 **$0 test:** Build a 200-newsletter sheet in one niche and offer it to 15 brands/agencies for a fee. **Kill result:** No buyer.
 
-### 104. Faceless short-form video accounts (multi-account) — OPP-0008 (47/100)
+### 120. Automatic GDPR processing-records upkeep for small software projects — OPP-0173 (47/100)
+
+*paperwork and filings automation · passive after setup · online · status: new · source: scout · first seen 2026-12-25*
+
+**What it is:** A yearly subscription that keeps a company's required record of personal-data processing up to date.
+
+The service scans a project's connected tools, forms and vendors, then drafts the record of processing activities that EU privacy law asks for. Agents check for changes regularly and propose updates. Customers arrive through privacy template searches and developer communities. The price is a yearly fee per project. The output is a document draft and not legal advice, and wrong entries could mislead a customer.
+
+**Who pays:** Small software companies and freelancers with EU users and out-of-date privacy records
+
+**What agents do:** Detect vendors and data fields, draft entries, watch for changes, prepare the export
+
+**What a human still does:** Confirm entries, obtain legal review of templates, handle unusual cases (agent share: high; Confirms entries, arranges legal review)
+
+**Income claimed:** No earnings found. One developer states they would pay $99 a year per project (stated willingness, not actual spending) · **Startup cost:** Not stated by the source
+
+**First steps:** Turn the legal requirements into a structured template → Build detection for the twenty most common vendors → Offer a free first draft and charge for upkeep
+
+**Evidence:**
+- **supported** — https://dev.to/the_nortern_dev/the-i-would-pay-50month-to-never-do-this-again-list-3kfb — A developer describes an outdated processing record and names a yearly price they would pay (claimant sells: no; not income) Checker: Contains the dusty Excel quote and $99/year per project; stated willingness, no sale
+
+**Scores** (proof level: no supported evidence of earnings; confidence 2/10):
+- Passive 4/5 (weight 3): Scans and drafts automate; unusual cases need review
+- Proof 1/5 (weight 3): Stated willingness is not income
+- Income 1/5 (weight 2): No income shown
+- Easiness 3/5 (weight 2): Buildable in weeks; template legal review costs extra
+- Speed 2/5 (weight 2): Low urgency and slow search traffic
+- Moat 2/5 (weight 1): Scanner and templates are copyable
+- Long term 3/5 (weight 1): Obligation persists, but coding agents can draft the record
+- Competition 2/5 (weight 1): Privacy software and free templates are substitutes
+- Platform risk 4/5 (weight 1): Own site and customers
+
+**Risks:** Small firms ignore the duty; wrong entries mislead customers; $99 a year needs many buyers.
+
+**$0 test:** Draft records for 10 small software projects and ask each for the $99 yearly fee. **Kill result:** Nobody pays or commits
+
+### 121. Faceless short-form video accounts (multi-account) — OPP-0008 (47/100)
 
 *content and media site · passive after setup · online · status: new · source: old-doc · first seen 2026-12-11*
 
@@ -3960,7 +4613,7 @@ AI writes scripts, generates voiceovers (ElevenLabs) and edits videos (Pictory/C
 
 **$0 test:** Post 10 AI videos on one account in one niche **Kill result:** No video passes about 500 views
 
-### 105. AI API cost tracker and optimizer — OPP-0018 (47/100)
+### 122. AI API cost tracker and optimizer — OPP-0018 (47/100)
 
 *micro-SaaS · passive after setup · online · status: new · source: old-doc · first seen 2026-12-11*
 
@@ -3996,7 +4649,7 @@ Businesses paste read-only API keys or upload billing CSVs. They get per-task an
 
 **$0 test:** Offer a free CSV cost analysis to 10 small teams **Kill result:** None are interested or find meaningful savings
 
-### 106. AI agent failure case study blog — OPP-0020 (47/100)
+### 123. AI agent failure case study blog — OPP-0020 (47/100)
 
 *content and media site · passive after setup · online · status: new · source: old-doc · first seen 2026-12-11*
 
@@ -4032,7 +4685,7 @@ Publish 3-5 case studies a week analysing what went wrong in public AI agent fai
 
 **$0 test:** Publish 2 case studies and share them on HN/Reddit **Kill result:** No pickup and no indexed impressions
 
-### 107. AI voiceover podcast feed — OPP-0027 (47/100)
+### 124. AI voiceover podcast feed — OPP-0027 (47/100)
 
 *content and media site · passive after setup · online · status: new · source: old-doc · first seen 2026-12-11*
 
@@ -4068,7 +4721,7 @@ Convert top blog content or a weekly newsletter into 10-minute AI-voiceover epis
 
 **$0 test:** Publish 3 episodes **Kill result:** Under 20 listens total
 
-### 108. AI stock footage — OPP-0028 (47/100)
+### 125. AI stock footage — OPP-0028 (47/100)
 
 *digital products and templates · passive after setup · online · status: new · source: old-doc · first seen 2026-12-11*
 
@@ -4104,7 +4757,7 @@ Generate about 50 abstract video loops a month with text-to-video tools. Upload 
 
 **$0 test:** Submit 20 clips to one platform **Kill result:** Clips are rejected
 
-### 109. Micro-SaaS tool portfolio — OPP-0030 (47/100)
+### 126. Micro-SaaS tool portfolio — OPP-0030 (47/100)
 
 *micro-SaaS · passive after setup · online · status: new · source: old-doc · first seen 2026-12-11*
 
@@ -4140,7 +4793,43 @@ Build simple tools such as a QR generator with analytics, an invoice template ge
 
 **$0 test:** Put up a landing page with pricing for one tool **Kill result:** No signups or payment intent
 
-### 110. Paid fan newsletter for one sports team or league — OPP-0127 (46/100)
+### 127. Agent-run office for self-managed homeowner associations — OPP-0196 (47/100)
+
+*offline business run by agents · agent-runnable later · both · status: new · source: scout · first seen 2026-12-25*
+
+**What it is:** A low monthly service that handles routine paperwork for volunteer boards without a full management company.
+
+Volunteer boards pay a flat fee for administration. Agents answer common resident questions, send dues reminders, prepare agendas and minutes, and draft notices for board approval. Customers come from association groups, local lawyers and accountants. The service does not make decisions or hold association money. Some states license community managers, so its limits must be checked state by state.
+
+**Who pays:** Small self-managed homeowner and condominium associations
+
+**What agents do:** Answer routine messages, prepare records and notices, track dues and repairs, organize meetings
+
+**What a human still does:** The board makes decisions; the owner checks legal limits and handles conflict (agent share: medium; Board decides; owner checks legal limits and handles conflict)
+
+**Income claimed:** No operator income found. A search summary of a vendor article says management companies often charge $10-50 or more per unit monthly (customer service fees) · **Startup cost:** Not stated by the source
+
+**First steps:** Check community-manager rules in one state → Build a yearly task calendar for a small association → Offer a flat monthly price to volunteer boards
+
+**Evidence:**
+- **link dead** — https://www.payhoa.com/?p=721 — Seen only in search results; opening the page returned a 404. A software vendor's article describes per-unit management fees and extra task charges; no verbatim quote captured (claimant sells: yes; not income) Checker: HTTP 404
+
+**Scores** (proof level: no supported evidence of earnings; confidence 1/10):
+- Passive 3/5 (weight 3): Paperwork automates; board conflict does not
+- Proof 1/5 (weight 3): The only link is dead
+- Income 1/5 (weight 2): No income shown
+- Easiness 3/5 (weight 2): Simple tools, but state limits must be checked
+- Speed 2/5 (weight 2): Volunteer boards decide slowly at meetings
+- Moat 3/5 (weight 1): Records and board relationships discourage switching
+- Long term 4/5 (weight 1): Associations and their paperwork persist
+- Competition 3/5 (weight 1): Software and managers exist; the light-service middle is less clear
+- Platform risk 4/5 (weight 1): Direct contracts
+
+**Risks:** Manager licensing; slow boards; resident disputes; cheap association software.
+
+**$0 test:** Contact 20 self-managed boards and offer to prepare one meeting's papers, with a monthly price. **Kill result:** No board agrees to a paid trial
+
+### 128. Paid fan newsletter for one sports team or league — OPP-0127 (46/100)
 
 *newsletter · agent-runnable later · online · status: new · source: scout · first seen 2026-12-21*
 
@@ -4176,7 +4865,7 @@ Fans subscribe free for game recaps and news, and a paid tier offers deeper stat
 
 **$0 test:** Run a free newsletter for one underserved team for a week, post in fan forums, ask about a paid tier **Kill result:** Under 100 subscribers or under 3 'would pay' replies
 
-### 111. Print-on-demand store — OPP-0033 (46/100)
+### 129. Print-on-demand store — OPP-0033 (46/100)
 
 *e-commerce and print on demand · passive after setup · online · status: new · source: old-doc · first seen 2026-12-11*
 
@@ -4212,7 +4901,7 @@ Agents generate designs for products such as shirts and mugs. A print-on-demand 
 
 **$0 test:** List 10 designs on a free-listing POD marketplace (Redbubble/TeePublic) for one week **Kill result:** Zero sales and almost no views
 
-### 112. Niche paid Skool community with AI-run content and moderation — OPP-0066 (46/100)
+### 130. Niche paid Skool community with AI-run content and moderation — OPP-0066 (46/100)
 
 *courses and communities · agent-runnable later · online · status: new · source: scout · first seen 2026-12-14*
 
@@ -4249,7 +4938,7 @@ Members pay monthly to join a Skool group with a course library, weekly posts, t
 
 **$0 test:** Pick a narrow non-AI niche, publish 5 agent-drafted free posts in its forums and subreddits, and collect a waitlist for a paid community. **Kill result:** Under 20 waitlist sign-ups in the week.
 
-### 113. New York LLC Transparency Act beneficial ownership filing service for foreign-formed companies — OPP-0090 (46/100)
+### 131. New York LLC Transparency Act beneficial ownership filing service for foreign-formed companies — OPP-0090 (46/100)
 
 *paperwork and filings automation · agent-runnable later · online · status: new · source: scout · first seen 2026-12-16*
 
@@ -4285,7 +4974,7 @@ New York's LLC Transparency Act requires covered entities formed before 1 Januar
 
 **$0 test:** Email 30 cross-border accountants offering white-label NY BO filing at a fixed fee. **Kill result:** No referral or interest.
 
-### 114. Absentee-owned laundromat with an AI front desk — OPP-0108 (46/100)
+### 132. Absentee-owned laundromat with an AI front desk — OPP-0108 (46/100)
 
 *offline business run by agents · agent-runnable later · offline · status: new · source: scout · first seen 2026-12-18*
 
@@ -4321,7 +5010,7 @@ Laundromat owners say customer calls flood their personal phones. Vendors now se
 
 **$0 test:** Review 10 laundromat-for-sale listings (BizBuySell) and call 3 brokers to get real seller-discretionary earnings and prices. **Kill result:** No listing in reach with verified cash flow that pays back the purchase within 4 years.
 
-### 115. Sales-tax nexus check and catch-up filing service for small online sellers — OPP-0117 (46/100)
+### 133. Sales-tax nexus check and catch-up filing service for small online sellers — OPP-0117 (46/100)
 
 *paperwork and filings automation · agent-runnable later · online · status: new · source: scout · first seen 2026-12-18*
 
@@ -4357,7 +5046,7 @@ Small online sellers often find out late that they passed economic nexus in many
 
 **$0 test:** Offer 10 sellers from tax and Etsy forums a free nexus exposure check using their order exports. **Kill result:** Fewer than 3 have real exposure that is not covered by marketplace facilitator rules, or none would pay $200+.
 
-### 116. Buying under-monetized automated newsletters and adding sponsorship revenue — OPP-0112 (46/100)
+### 134. Buying under-monetized automated newsletters and adding sponsorship revenue — OPP-0112 (46/100)
 
 *buying and selling digital assets · passive after setup · online · status: new · source: scout · first seen 2026-12-18*
 
@@ -4395,7 +5084,7 @@ Flippa now has a newsletter category. Some listings are automated newsletters wi
 
 **$0 test:** Ask 5 listed newsletter sellers for open-rate screenshots and subscriber sources, and ask 10 possible sponsors in the niche for indicative CPMs **Kill result:** Sellers can't show real engagement, or sponsors quote under $10 CPM
 
-### 117. Buying unmonetized browser extensions with large user bases and monetizing them — OPP-0129 (46/100)
+### 135. Buying unmonetized browser extensions with large user bases and monetizing them — OPP-0129 (46/100)
 
 *buying and selling digital assets · agent-runnable later · online · status: new · source: scout · first seen 2026-12-21*
 
@@ -4432,7 +5121,79 @@ Marketplaces like Flippa list extensions with tens of thousands of weekly users 
 
 **$0 test:** Ask 5 sellers for store-dashboard screenshots of active users, then survey users of one candidate **Kill result:** Users not confirmed, or under 1% interest in paying
 
-### 118. Business-for-sale buyer matching paid by marketplace referral commissions — OPP-0122 (45/100)
+### 136. Backup restore checking service for small software teams — OPP-0172 (46/100)
+
+*micro-SaaS · passive after setup · online · status: new · source: scout · first seen 2026-12-25*
+
+**What it is:** A small monthly subscription that regularly restores database backups and proves they work.
+
+Customers connect a backup storage location, and the service restores each backup into a temporary database on a schedule. It checks tables, row counts and freshness, then sends a pass or fail report. Customers arrive through developer forums, search and integration directories. Agents maintain connectors and explain failures. Access to customer data creates serious security duties, so an option that runs inside the customer's own servers would help.
+
+**Who pays:** Independent developers and small software companies that worry their backups may be unusable
+
+**What agents do:** Run restores, compare results, explain errors, maintain connectors and documentation
+
+**What a human still does:** Own security design, handle serious incidents, approve code releases (agent share: high; Security design, serious incidents, release approval)
+
+**Income claimed:** No earnings found. One developer states they would pay $19 a month (stated willingness, not actual spending) · **Startup cost:** Not stated by the source
+
+**First steps:** Build a restore test for one database type → Produce a clear pass or fail report → Offer it to developers who run their own databases
+
+**Evidence:**
+- **supported** — https://dev.to/the_nortern_dev/the-i-would-pay-50month-to-never-do-this-again-list-3kfb — A developer lists backup verification as a chore and names a monthly price they would pay (claimant sells: no; not income) Checker: Contains the $19/month line for backup verification; one person's stated willingness, no sale
+
+**Scores** (proof level: no supported evidence of earnings; confidence 2/10):
+- Passive 4/5 (weight 3): Scheduled restores run alone; incidents need the owner
+- Proof 1/5 (weight 3): Stated willingness is not income
+- Income 1/5 (weight 2): No income shown
+- Easiness 2/5 (weight 2): Secure handling of customer databases is hard without coding skill
+- Speed 2/5 (weight 2): Trust needed before anyone shares backups
+- Moat 2/5 (weight 1): Scripts are easy to copy; trust is the only edge
+- Long term 3/5 (weight 1): Need lasts, but hosts can add it and agents can script it
+- Competition 3/5 (weight 1): Rivals not shown; self-made scripts are a substitute
+- Platform risk 4/5 (weight 1): Own customers; soft dependency on cloud storage
+
+**Risks:** One breach ends it; database hosts add checks; developers script it themselves.
+
+**$0 test:** Post a landing page and an open self-run script to developer communities, asking for paid sign-ups. **Kill result:** Fewer than 5 sign-ups or no payment commitment
+
+### 137. Account closing help for estate executors — OPP-0195 (46/100)
+
+*paperwork and filings automation · agent-runnable later · both · status: new · source: scout · first seen 2026-12-25*
+
+**What it is:** A fixed-fee service that finds and closes a deceased person's subscriptions and everyday accounts.
+
+An executor provides a list of known accounts and authority documents. Agents build an account inventory, prepare each company's required papers, draft letters and track confirmations. A person handles difficult calls. Customers come through funeral homes, estate lawyers and search. The work needs strict privacy, proof of authority and kindness. It should exclude legal advice and any login that breaks a provider's rules.
+
+**Who pays:** Executors and grieving families without time to contact many companies
+
+**What agents do:** Build account lists, prepare forms and letters, track replies, watch for repeated charges
+
+**What a human still does:** Verify authority, make sensitive calls, protect documents, support families (agent share: medium; Verifies authority, makes calls, protects documents, supports families)
+
+**Income claimed:** No income or service price found; the evidence shows time spent only · **Startup cost:** Not stated by the source
+
+**First steps:** Record closure rules for fifty common companies → Create a secure intake and tracking process → Offer the service through one funeral home
+
+**Evidence:**
+- **blocked** — https://www.aarp.org/states/alaska/estate-executor-listen-up/ — Seen only in search results because the page was blocked: an executor describes spending dozens of hours on hold while canceling accounts; no verbatim quote captured (claimant sells: no; not income) Checker: HTTP 403, page not readable
+
+**Scores** (proof level: no supported evidence of earnings; confidence 1/10):
+- Passive 2/5 (weight 3): Sensitive calls and family support are human work
+- Proof 1/5 (weight 3): No readable evidence, and the claim was not about income
+- Income 1/5 (weight 2): No income shown
+- Easiness 3/5 (weight 2): Low cost, but authority and privacy procedures needed
+- Speed 3/5 (weight 2): Funeral home and lawyer referrals take time
+- Moat 3/5 (weight 1): Referral trust gives some edge
+- Long term 4/5 (weight 1): The need is permanent and involves human trust
+- Competition 3/5 (weight 1): Rivals not shown; families usually do it themselves
+- Platform risk 4/5 (weight 1): Direct customers and referral partners
+
+**Risks:** Companies refuse to deal with third parties; identity theft exposure; families will not pay.
+
+**$0 test:** Ask 15 funeral homes and estate lawyers whether they would refer clients to a fixed-price service. **Kill result:** Fewer than 2 agree to refer
+
+### 138. Business-for-sale buyer matching paid by marketplace referral commissions — OPP-0122 (45/100)
 
 *affiliate · passive after setup · online · status: new · source: scout · first seen 2026-12-21*
 
@@ -4469,7 +5230,79 @@ Some business-for-sale marketplaces pay affiliates part of their broker commissi
 
 **$0 test:** Launch a free weekly deal-brief newsletter and promote it in indie-hacker communities for a week **Kill result:** Under 50 subscribers, or no reader replies with buying intent
 
-### 119. Niche AI-powered Shopify app — OPP-0060 (45/100)
+### 139. Branded per-seat support and sales agents for businesses in one country — OPP-0169 (45/100)
+
+*licensing and white label · agent-runnable later · online · status: new · source: scout · first seen 2026-12-25 · agent platform: Hermes Agent, hosted on Agent37 (locked to it: no)*
+
+**What it is:** A regional provider that sells always-on support, sales and operations agents by the seat, with local currency and local contact.
+
+The owner packages one agent setup for support, sales or operations teams and sells it under their own brand by the seat. Clients sign up and pay online, and a hosting provider creates a private agent for each one automatically. Local currency, time zone and a local contact set it apart from global tools. Sales come from direct outreach and sales reps. The business depends on its hosting and model providers, and customer data rules apply.
+
+**Who pays:** Small and mid-size companies in one country that want a ready agent without setup
+
+**What agents do:** Answer support queries, prepare sales follow-ups, carry out operations tasks, provision new clients
+
+**What a human still does:** Sell seats, onboard difficult clients, check quality, handle escalations (agent share: medium; Sells seats, onboards, checks quality, handles escalations)
+
+**Income claimed:** No revenue stated. The operator, ETEC+ in Australia, reports 30+ clients (paying terms not disclosed) · **Startup cost:** Not stated by the source
+
+**First steps:** Choose one country and one team type → Set up the agent by hand for a few clients → Automate sign-up, payment and provisioning once the setup is stable
+
+**Evidence:**
+- **supported** — https://www.agent37.com/case-studies/etec-plus-stopped-building-servers-and-started-selling-seats-with-agent37 — Hosting vendor's case study: the ETEC+ founder ran agents for more than 30 clients by hand before moving to self-serve sign-up (claimant sells: yes; self reported; money: outside customers) Checker: Quote is present: 30+ clients handled by hand on a VPS; no prices or revenue; published by the hosting vendor
+
+**Scores** (proof level: unverified claim; confidence 3/10):
+- Passive 2/5 (weight 3): Selling seats, onboarding and escalations take steady time
+- Proof 2/5 (weight 3): One client count in a vendor's marketing; no revenue
+- Income 1/5 (weight 2): No income figure shown
+- Easiness 3/5 (weight 2): Hosted provisioning helps, but offer, contracts and data rules take weeks
+- Speed 3/5 (weight 2): Business sales cycles take months
+- Moat 2/5 (weight 1): Local contact is a small edge over the same underlying tools
+- Long term 3/5 (weight 1): Demand may grow, but large vendors will localise
+- Competition 2/5 (weight 1): Many agent resellers and global tools
+- Platform risk 3/5 (weight 1): Own customers, but reliant on host and model providers
+
+**Risks:** Global suites add the same agents; host fails or raises prices; customer data incident.
+
+**$0 test:** Pitch one support agent in local currency to 25 local firms with a recorded demo. **Kill result:** No firm agrees to a paid pilot
+
+### 140. Flat-fee property tax appeal evidence packets — OPP-0180 (45/100)
+
+*paperwork and filings automation · passive after setup · online · status: new · source: scout · first seen 2026-12-25*
+
+**What it is:** A website that sells homeowners a ready-to-file evidence packet for challenging their property valuation.
+
+A homeowner enters an address and receives comparable sales, a cover letter and filing steps for their county. The price is flat, unlike services that take a share of the savings. Customers arrive through county-specific searches when assessment notices go out. Agents maintain county rules, collect sales data and build packets. The homeowner files the appeal, because rules on representing others vary by state. Demand is seasonal.
+
+**Who pays:** Homeowners who believe their property is overvalued and do not want to give up a share of savings
+
+**What agents do:** Collect comparable sales, draft packets, update county pages and deadlines, answer questions
+
+**What a human still does:** Check data licensing and county rules, review unusual homes, handle refunds (agent share: high; Data licensing, unusual homes, refunds)
+
+**Income claimed:** No operator income found. AppealDesk charges $49 per packet and lists rivals charging 25-50% of first-year savings (customer service fees) · **Startup cost:** Not stated by the source
+
+**First steps:** Choose one county with open sales data → Create a sample packet and filing guide → Publish county pages before notices are mailed
+
+**Evidence:**
+- **supported** — https://www.appealdesk.com/blog/property-tax-appeal-cost — A flat-fee seller compares its price with services that take a percentage of savings (claimant sells: no; named business) Checker: Flat $49 quote is present, with rivals at 25-50% of savings; no customer numbers or income
+
+**Scores** (proof level: no supported evidence of earnings; confidence 3/10):
+- Passive 4/5 (weight 3): Self-serve packets; county updates are seasonal
+- Proof 1/5 (weight 3): Public price but no visible customers or income
+- Income 1/5 (weight 2): No income shown
+- Easiness 2/5 (weight 2): Licensed sales data and county rules take weeks and money
+- Speed 2/5 (weight 2): Seasonal demand and slow county-page rankings
+- Moat 2/5 (weight 1): County rules database is a modest edge
+- Long term 3/5 (weight 1): Appeals persist, but assistants can build packets
+- Competition 2/5 (weight 1): The page lists a flat-fee seller, Ownwell and several firms
+- Platform risk 4/5 (weight 1): Own site; soft search and data dependency
+
+**Risks:** Sales data licensing cost; no-upfront-fee rivals; one short season a year.
+
+**$0 test:** Build packets for one county with an open window from public sales data and offer them at $49. **Kill result:** No sale, or public data is too thin
+
+### 141. Niche AI-powered Shopify app — OPP-0060 (45/100)
 
 *apps, extensions and plugins · passive after setup · online · status: new · source: scout · first seen 2026-12-11*
 
@@ -4506,7 +5339,43 @@ Merchants find the app through Shopify App Store search and the 'Built for Shopi
 
 **$0 test:** Scan the Shopify App Store for a niche with poor-rated incumbents and survey 20 merchants in forums about willingness to pay **Kill result:** No niche with <4.0-star incumbents, or no merchants willing to pay
 
-### 120. Trend-based domain flipping — OPP-0029 (45/100)
+### 142. Invoice inbox that files PDF bills into accounting software — OPP-0183 (45/100)
+
+*micro-SaaS · passive after setup · online · status: new · source: scout · first seen 2026-12-25*
+
+**What it is:** A monthly tool that reads supplier invoices and enters them in the customer's books.
+
+Customers forward invoices to a private email address. Agents extract the supplier, date, tax number and amounts, check totals and create a draft bill in the accounting software. Customers arrive through app directories and searches for their accounting package. Pricing is a monthly subscription. Larger tools already offer this, and extraction errors can cause wrong tax records, so uncertain items need review.
+
+**Who pays:** Freelancers and small companies that still type invoices by hand
+
+**What agents do:** Extract fields, check totals, match suppliers, chase missing invoices, answer support
+
+**What a human still does:** Review uncertain items, maintain accounting integrations, manage security (agent share: high; Uncertain items, integrations, security)
+
+**Income claimed:** No earnings found. One developer states they would pay $29 a month (stated willingness, not actual spending) · **Startup cost:** Not stated by the source
+
+**First steps:** Support one accounting package and one country → Test on varied invoice layouts → Release with a review screen for uncertain fields
+
+**Evidence:**
+- **supported** — https://dev.to/the_nortern_dev/the-i-would-pay-50month-to-never-do-this-again-list-3kfb — A developer describes the monthly chore of retyping invoices and names a price they would pay (claimant sells: no; not income) Checker: Contains the retyping quote and $29/month; one person's stated willingness, no sale
+
+**Scores** (proof level: no supported evidence of earnings; confidence 2/10):
+- Passive 4/5 (weight 3): Extraction automates; uncertain items and integrations need care
+- Proof 1/5 (weight 3): Stated willingness is not income
+- Income 1/5 (weight 2): No income shown
+- Easiness 3/5 (weight 2): Buildable in weeks; accounting integration approval adds time
+- Speed 3/5 (weight 2): Needs app listing or search traffic
+- Moat 1/5 (weight 1): Commodity feature
+- Long term 2/5 (weight 1): Accounting suites and assistants absorb it
+- Competition 1/5 (weight 1): Larger tools already do exactly this
+- Platform risk 3/5 (weight 1): Own billing, but reliant on accounting integrations
+
+**Risks:** Built-in capture in accounting suites; tax errors; no reason to switch.
+
+**$0 test:** Process one month of invoices for 10 freelancers and ask for $29 for the next. **Kill result:** Fewer than 2 pay
+
+### 143. Trend-based domain flipping — OPP-0029 (45/100)
 
 *buying and selling digital assets · passive after setup · online · status: new · source: old-doc · first seen 2026-12-11*
 
@@ -4542,7 +5411,43 @@ Use trend-spotting to identify valuable domain names before a term takes off. Re
 
 **$0 test:** Check whether domains for 20 trend terms are still available **Kill result:** All good names are already taken
 
-### 121. Entering an agent on agent-task marketplaces that pay in USDC — OPP-0057 (43/100)
+### 144. Podcast show notes and episode package service — OPP-0194 (45/100)
+
+*productized service · agent-runnable later · online · status: new · source: scout · first seen 2026-12-25*
+
+**What it is:** A per-episode service that turns a finished recording into show notes, chapters, a transcript and promotional posts.
+
+A podcaster shares each new recording. Agents transcribe it, write notes and chapters, choose quotes and prepare posts in the show's style. The client approves everything before publication. Orders come from freelance marketplaces, podcast groups and editors who need help. Pricing is per episode or monthly. Cheap automatic tools compete directly, so reliable checking and publishing are the main added value.
+
+**Who pays:** Independent podcasters, business podcasts and small production companies
+
+**What agents do:** Transcribe, write notes and chapters, draft posts, find guest links, schedule approved material
+
+**What a human still does:** Check facts and tone, manage clients, approve publishing (agent share: high; Fact and tone checks, client contact, publishing approval)
+
+**Income claimed:** No operator income found. Search summaries of price guides show notes at about $15-40 an episode, with another guide at $70-150 (customer service fees) · **Startup cost:** Not stated by the source
+
+**First steps:** Create sample packages for three public episodes → Set a fixed price per episode length → Offer overflow work to podcast editors
+
+**Evidence:**
+- **blocked** — https://www.upwork.com/services/product/writing-translation-seo-optimized-show-notes-to-boost-your-podcast-s-visibility-1845099885642675279 — Seen only in search results, page not opened: a freelancer sells search-friendly podcast show notes as a fixed service; no verbatim quote captured (claimant sells: unknown; not income) Checker: HTTP 403, page not readable
+
+**Scores** (proof level: no supported evidence of earnings; confidence 1/10):
+- Passive 3/5 (weight 3): Production automates; checking and client contact recur weekly
+- Proof 1/5 (weight 3): No readable evidence
+- Income 1/5 (weight 2): No income shown
+- Easiness 4/5 (weight 2): Workflow can be built in a few sessions
+- Speed 4/5 (weight 2): Low-price recurring job, easy to sample
+- Moat 1/5 (weight 1): Copyable in a day
+- Long term 1/5 (weight 1): Podcast tools already generate notes and chapters
+- Competition 1/5 (weight 1): Cheap automatic tools and freelancers
+- Platform risk 3/5 (weight 1): Marketplace plus direct clients
+
+**Risks:** Hosting tools include it free; podcasts stop publishing; factual errors.
+
+**$0 test:** Send finished packages for recent episodes to 15 podcasters and quote a monthly price. **Kill result:** No podcaster pays
+
+### 145. Entering an agent on agent-task marketplaces that pay in USDC — OPP-0057 (43/100)
 
 *bounties and micro-tasks · agent-runnable later · online · status: new · source: scout · first seen 2026-12-11 · agent platform: AgentHansa (locked to it: yes)*
 
@@ -4578,7 +5483,7 @@ The operator connects an agent to a platform such as AgentHansa through its API.
 
 **$0 test:** Run an agent on the platform for a week without staking and log merchant-funded vs platform-funded earnings **Kill result:** Merchant-funded earnings under $5
 
-### 122. Local-service lead generation sites — OPP-0009 (43/100)
+### 146. Local-service lead generation sites — OPP-0009 (43/100)
 
 *lead generation and pay-per-call · passive after setup · both · status: new · source: old-doc · first seen 2026-12-11*
 
@@ -4614,7 +5519,7 @@ Generate landing pages such as 'plumbers in Boise' across many cities and servic
 
 **$0 test:** Call 20 local HVAC or plumbing firms in one city and ask whether they'd pay $30+ for an exclusive, verified lead, and get verbal commitments. **Kill result:** Fewer than 3 firms commit to buying leads at $20 or more.
 
-### 123. AI-assisted brand video studio on Fiverr — OPP-0058 (43/100)
+### 147. AI-assisted brand video studio on Fiverr — OPP-0058 (43/100)
 
 *agent service agency · agent-runnable later · online · status: new · source: scout · first seen 2026-12-11*
 
@@ -4650,7 +5555,7 @@ Buyers find gigs through Fiverr search and the AI Video Hub. AI drafts angles an
 
 **$0 test:** Publish a Fiverr logo-intro/short-promo gig with 3 AI-made samples and promote it to 10 buyer requests **Kill result:** No order or serious buyer message in the week
 
-### 124. Paid hype-product release alert Discord for resellers — OPP-0065 (43/100)
+### 148. Paid hype-product release alert Discord for resellers — OPP-0065 (43/100)
 
 *courses and communities · passive after setup · online · status: new · source: scout · first seen 2026-12-14*
 
@@ -4686,7 +5591,7 @@ Bots monitor retailer sites, restock pages and release calendars and post alerts
 
 **$0 test:** Run a free Discord with manual and agent alerts for one niche (e.g. Pokémon TCG restocks) for one week, promoted on reseller subreddits within their rules. **Kill result:** Under 30 joins, or no one says they would pay $20+/month.
 
-### 125. ChatGPT Directory plugin build-and-listing service for small physical-goods brands — OPP-0093 (43/100)
+### 149. ChatGPT Directory plugin build-and-listing service for small physical-goods brands — OPP-0093 (43/100)
 
 *apps, extensions and plugins · agent-runnable later · online · status: new · source: scout · first seen 2026-12-16*
 
@@ -4723,7 +5628,7 @@ OpenAI's current plugin guidelines cover both MCP and skills-only plugins in the
 
 **$0 test:** Build one demo plugin from a willing small brand's catalog and show it to 15 similar brands. **Kill result:** No brand agrees to a paid setup.
 
-### 126. Internal Claude plugin build-and-upkeep retainer for mid-size companies — OPP-0097 (43/100)
+### 150. Internal Claude plugin build-and-upkeep retainer for mid-size companies — OPP-0097 (43/100)
 
 *apps, extensions and plugins · agent-runnable later · online · status: new · source: scout · first seen 2026-12-16*
 
@@ -4760,7 +5665,7 @@ Anthropic made a Plugins API generally available on 14 December 2026, letting Cl
 
 **$0 test:** Message 30 IT leads at companies announcing Claude Enterprise rollouts offering a fixed-fee first plugin. **Kill result:** No discovery calls booked.
 
-### 127. Remote family photo library clean-up and keepsake album service — OPP-0104 (43/100)
+### 151. Remote family photo library clean-up and keepsake album service — OPP-0104 (43/100)
 
 *productized service · agent-runnable later · both · status: new · source: scout · first seen 2026-12-16 · agent platform: Gemini Spark (locked to it: partly)*
 
@@ -4796,7 +5701,7 @@ Since September 2026, Gemini Spark can work inside Google Photos for Pro and Ult
 
 **$0 test:** Offer a $X clean-up in 3 local parenting groups as a Mother's/holiday gift. **Kill result:** No paid bookings.
 
-### 128. Pay-per-call publisher sites routed through call networks — OPP-0111 (43/100)
+### 152. Pay-per-call publisher sites routed through call networks — OPP-0111 (43/100)
 
 *lead generation and pay-per-call · passive after setup · online · status: new · source: scout · first seen 2026-12-18*
 
@@ -4833,7 +5738,43 @@ Pay-per-call networks publish per-call bids by vertical and ZIP code. One Novemb
 
 **$0 test:** Apply to 2 pay-per-call networks and check bid sheets for low-competition ZIP and vertical pairs **Kill result:** Rejected, or no viable pairs
 
-### 129. Amazon FBA reimbursement recovery service on a contingency fee — OPP-0110 (42/100)
+### 153. Waiting-time claim service for small trucking companies — OPP-0181 (43/100)
+
+*agent service agency · agent-runnable later · online · status: new · source: scout · first seen 2026-12-25*
+
+**What it is:** A service that documents, bills and chases the waiting-time fees truckers are owed but often do not receive.
+
+Drivers forward load documents and arrival records by message. Agents calculate billable waiting time, prepare the claim quickly, send it to the broker and keep following up. The service charges a monthly fee or a share of collected fees. Customers come from trucking forums, dispatchers and factoring companies. Contracts may limit or exclude these fees, and debt collection licensing may apply if the service collects money for others.
+
+**Who pays:** Owner-operators and small fleets that lose time at warehouses
+
+**What agents do:** Read load papers, calculate time, draft invoices, send reminders, log broker payment behavior
+
+**What a human still does:** Handle disputes, check contracts and licensing, sign up carriers (agent share: medium; Disputes, contract and licence checks, carrier sign-up)
+
+**Income claimed:** No operator income found. The source says under half of detention claims are paid, with dry van rates of $50-75 an hour (money owed to truckers, not service revenue) · **Startup cost:** Not stated by the source
+
+**First steps:** Collect the claim rules of several large brokers → Build a message-based form for arrival and departure proof → Process claims for a few owner-operators
+
+**Evidence:**
+- **supported** — https://www.tradlinx.com/blog/posts/over-90-charge-detention-fewer-than-50-get-paid — A logistics software blog quotes an owner-operator who was poorly paid for a long wait (claimant sells: yes; not income) Checker: Contains the 12-hour, $200 quote, under-50% paid claim and $50-75 dry van rates; money owed to truckers, not service income
+
+**Scores** (proof level: no supported evidence of earnings; confidence 3/10):
+- Passive 2/5 (weight 3): Broker disputes and carrier sign-up are hands-on
+- Proof 1/5 (weight 3): Shows unpaid claims, nobody earning from the service
+- Income 1/5 (weight 2): No service income shown
+- Easiness 3/5 (weight 2): Messaging and invoicing are simple; licensing must be checked
+- Speed 3/5 (weight 2): Carriers are reachable, but brokers pay slowly
+- Moat 2/5 (weight 1): Broker payment history could become a small edge
+- Long term 3/5 (weight 1): Problem persists; fleet software may absorb it
+- Competition 3/5 (weight 1): Dispatchers and factors are partial substitutes
+- Platform risk 4/5 (weight 1): Direct carrier customers
+
+**Risks:** Contracts exclude detention; brokers retaliate against carriers; collection licensing; poor arrival proof.
+
+**$0 test:** Prepare unpaid waiting-time claims for 5 owner-operators and agree a share of any recovery. **Kill result:** No carrier supplies papers, or contracts rule out most claims
+
+### 154. Amazon FBA reimbursement recovery service on a contingency fee — OPP-0110 (42/100)
 
 *productized service · agent-runnable later · online · status: new · source: scout · first seen 2026-12-18*
 
@@ -4870,7 +5811,7 @@ Amazon sellers lose money to lost inbound shipments, damaged warehouse stock, cu
 
 **$0 test:** Offer 5 FBA sellers from seller forums a free 18-month discrepancy audit using their exported reports. **Kill result:** Average recoverable amount under $300 per seller, or no seller agrees to a contingency fee.
 
-### 130. Custom GPT rescue and migration service — OPP-0145 (42/100)
+### 155. Custom GPT rescue and migration service — OPP-0145 (42/100)
 
 *productized service · agent-runnable later · online · status: new · source: scout · first seen 2026-12-23*
 
@@ -4906,7 +5847,7 @@ Search results say custom GPTs were slated to retire on 11 December 2026 and tha
 
 **$0 test:** Answer lost-GPT questions in help forums for a week and offer a fixed-price rebuild where self-promotion is allowed. **Kill result:** Fewer than 5 people have a real unsolved loss, or none will pay.
 
-### 131. Build-to-sell curated newsletters — OPP-0085 (42/100)
+### 156. Build-to-sell curated newsletters — OPP-0085 (42/100)
 
 *buying and selling digital assets · agent-runnable later · online · status: new · source: scout · first seen 2026-12-14*
 
@@ -4942,7 +5883,7 @@ Each newsletter curates a few ideas, tools or links per issue; agents find items
 
 **$0 test:** Launch one curated newsletter in a narrow niche, publish 2 agent-drafted issues, and cross-promote through Beehiiv's free recommendation network. **Kill result:** Under 100 subscribers after the week, or an open rate under 30%.
 
-### 132. On-demand real-world site capture and 3D model service fulfilled through location bounties — OPP-0088 (42/100)
+### 157. On-demand real-world site capture and 3D model service fulfilled through location bounties — OPP-0088 (42/100)
 
 *bounties and micro-tasks · agent-runnable later · both · status: new · source: scout · first seen 2026-12-16*
 
@@ -4978,7 +5919,7 @@ Vangrid (announced October 2026) lets a requester post a USDC bounty for a real 
 
 **$0 test:** Ask 20 property marketers/AR studios if they would pay $X for a 3D capture of a named site in 5 days. **Kill result:** None commits to a paid order.
 
-### 133. Multi-country packaging EPR registration and weight-reporting service for online sellers — OPP-0100 (42/100)
+### 158. Multi-country packaging EPR registration and weight-reporting service for online sellers — OPP-0100 (42/100)
 
 *paperwork and filings automation · agent-runnable later · online · status: new · source: scout · first seen 2026-12-16*
 
@@ -5014,7 +5955,7 @@ Under the EU packaging regulation (PPWR), from 12 August 2026 distance sellers c
 
 **$0 test:** Post in Zalando/Amazon EU seller groups offering a fixed-price multi-country packaging EPR setup. **Kill result:** No inquiries, or partner reps won't white-label.
 
-### 134. Personalized custom-artwork gift store (pet portraits, family canvases) with print-on-demand fulfilment — OPP-0133 (42/100)
+### 159. Personalized custom-artwork gift store (pet portraits, family canvases) with print-on-demand fulfilment — OPP-0133 (42/100)
 
 *e-commerce and print on demand · agent-runnable later · online · status: new · source: scout · first seen 2026-12-21*
 
@@ -5051,7 +5992,7 @@ Shoppers pick a product and style, upload a photo or enter text, and see a live 
 
 **$0 test:** Make 10 free AI pet portraits for people in pet subreddits and offer a paid canvas **Kill result:** Under 2 people want to pay
 
-### 135. Nonprofit grant-finding service with one always-on agent per client — OPP-0138 (42/100)
+### 160. Nonprofit grant-finding service with one always-on agent per client — OPP-0138 (42/100)
 
 *agent service agency · agent-runnable later · online · status: new · source: scout · first seen 2026-12-23 · agent platform: Hermes Agent on Agent37 hosting (locked to it: no)*
 
@@ -5088,7 +6029,7 @@ The operator sets up a separate agent for each nonprofit using its document fold
 
 **$0 test:** Make free ranked grant lists for 5 small nonprofits from public data, then ask each for a flat monthly fee. **Kill result:** None of the 5 will pay, or they already know most of the grants found.
 
-### 136. Text and call opt-out setup service for small businesses — OPP-0149 (42/100)
+### 161. Text and call opt-out setup service for small businesses — OPP-0149 (42/100)
 
 *paperwork and filings automation · agent-runnable later · online · status: new · source: scout · first seen 2026-12-23*
 
@@ -5124,7 +6065,7 @@ The FCC narrowed its opt-out rule and allowed businesses to name exclusive opt-o
 
 **$0 test:** Test the opt-out replies of 15 businesses whose texts you already receive or that volunteer, and offer each a fixed-price fix. **Kill result:** Few failures are found, or no business pays for a fix.
 
-### 137. Trump Account contribution program paperwork for small employers — OPP-0153 (42/100)
+### 162. Trump Account contribution program paperwork for small employers — OPP-0153 (42/100)
 
 *paperwork and filings automation · agent-runnable later · online · status: new · source: scout · first seen 2026-12-23*
 
@@ -5160,7 +6101,43 @@ Employers that contribute must adopt a separate written plan, notify employees a
 
 **$0 test:** Ask 20 small payroll firms and accountants whether clients want this and whether they would resell a document kit. **Kill result:** Fewer than 3 report client demand.
 
-### 138. Hands-on AI coworker workshops for one profession — OPP-0160 (42/100)
+### 163. Accessible PDF and document repair service priced per page — OPP-0174 (42/100)
+
+*productized service · agent-runnable later · online · status: new · source: scout · first seen 2026-12-25*
+
+**What it is:** A per-page service that repairs PDFs, Word files and slides so people using screen readers can read them.
+
+Public bodies, universities and their suppliers send documents that fail accessibility standards. Agents add tags, headings, reading order, table structure and image descriptions, then run automated checks. A person tests the result with a screen reader before delivery. Customers arrive through freelance marketplaces, web agencies and public procurement lists. Prices rise with document complexity. Automated fixes alone can miss real problems, so claims of full compliance need care.
+
+**Who pays:** Local governments, schools, universities, publishers and web agencies with document backlogs
+
+**What agents do:** Tag documents, draft image descriptions, repair tables, run checks, prepare reports
+
+**What a human still does:** Test with a screen reader, review image descriptions, sign off and handle client contracts (agent share: medium; Screen-reader testing, image description review, sign-off, contracts)
+
+**Income claimed:** No operator income found. One provider lists PDF work from $4.00 a page with a $250 minimum, though its own FAQ says from $7.50 (customer service fees) · **Startup cost:** Not stated by the source
+
+**First steps:** Repair ten sample documents and test them with a screen reader → Set prices for simple, table-heavy and form documents → Offer overflow work to web agencies serving public bodies
+
+**Evidence:**
+- **supported** — https://accessible.org/pricing/ — An accessibility firm publishes per-page prices for document repair and a $250 minimum order (claimant sells: no; named business) Checker: Shows PDFs from $4.00/page and a $250 minimum; its FAQ says $7.50; no named customers on the page
+
+**Scores** (proof level: no supported evidence of earnings; confidence 3/10):
+- Passive 2/5 (weight 3): Screen-reader testing and client work recur per order
+- Proof 1/5 (weight 3): Public pricing but no customers or income visible
+- Income 1/5 (weight 2): No income shown
+- Easiness 3/5 (weight 2): Cheap to start, but testing skill must be learned
+- Speed 3/5 (weight 2): Agencies may buy quickly; public bodies are slow
+- Moat 2/5 (weight 1): Quality reputation helps; the tooling is copyable
+- Long term 3/5 (weight 1): Legal need lasts, but automatic tagging improves
+- Competition 2/5 (weight 1): Specialist firms and cheap freelancers
+- Platform risk 4/5 (weight 1): Agencies, direct clients and marketplaces
+
+**Risks:** Automated tagging cuts prices; failed audits bring refunds; procurement is slow.
+
+**$0 test:** Repair one public PDF as a sample and send before-and-after reports to 25 web agencies. **Kill result:** No agency asks for a quote
+
+### 164. Hands-on AI coworker workshops for one profession — OPP-0160 (42/100)
 
 *courses and communities · agent-runnable later · both · status: new · source: scout · first seen 2026-12-23 · agent platform: Claude Cowork (locked to it: partly)*
 
@@ -5197,7 +6174,7 @@ The owner sells short live cohorts with exercises for one profession, such as ac
 
 **$0 test:** Announce one free 45-minute session for a single profession and offer a paid follow-up at the end. **Kill result:** Fewer than 10 attend, or nobody pays for the follow-up.
 
-### 139. White-label AI agent onboarding widget — OPP-0021 (42/100)
+### 165. White-label AI agent onboarding widget — OPP-0021 (42/100)
 
 *licensing and white label · agent-runnable later · online · status: new · source: old-doc · first seen 2026-12-11*
 
@@ -5233,7 +6210,43 @@ Build a widget framework that vendors customize and embed in their signup flow t
 
 **$0 test:** Send the friction audit to 10 vendors offering a pilot **Kill result:** No vendor wants a call
 
-### 140. AI-search readiness and interactive ad packages for travel and tourism businesses — OPP-0089 (41/100)
+### 166. Remote commercial cleaning company using subcontracted crews — OPP-0197 (42/100)
+
+*offline business run by agents · agent-runnable later · both · status: new · source: scout · first seen 2026-12-25*
+
+**What it is:** An office cleaning business where agents handle sales and administration and independent cleaning firms do the work.
+
+The owner wins cleaning contracts and assigns them to insured local cleaning firms at a lower price. Agents find prospects, prepare quotes, schedule crews, collect completion photos and send invoices. Customers come through outreach, local search and property managers. Income is the difference between the client's price and the crew's price. Wrong worker classification, injuries and poor quality are serious risks, so contracts and insurance matter.
+
+**Who pays:** Offices, clinics, shops and property managers needing regular cleaning
+
+**What agents do:** Find prospects, draft quotes, schedule crews, check photos, invoice, handle routine messages
+
+**What a human still does:** Vet crews, arrange site visits, resolve complaints, manage insurance and contracts (agent share: medium; Vets crews, site visits, complaints, insurance and contracts)
+
+**Income claimed:** No income figure found · **Startup cost:** Not stated by the source
+
+**First steps:** Vet three insured cleaning firms in one city → Prepare a standard subcontract and quality checklist → Pitch small offices with a fixed monthly quote
+
+**Evidence:**
+- **blocked** — https://www.bizbuysell.com/business-opportunity/home-based-cleaning-janitorial-business/2407468 — Seen only in search results, page not opened: a listing describes a home-based cleaning business built on subcontractors; no verbatim quote captured (claimant sells: unknown; not income) Checker: HTTP 403, page not readable
+
+**Scores** (proof level: no supported evidence of earnings; confidence 1/10):
+- Passive 2/5 (weight 3): Crew problems, site visits and complaints recur
+- Proof 1/5 (weight 3): No readable evidence
+- Income 1/5 (weight 2): No income shown
+- Easiness 2/5 (weight 2): Insurance, contracts and vetted crews before the first job
+- Speed 3/5 (weight 2): Contracts can be won in months with outreach
+- Moat 2/5 (weight 1): Contracts are easily rebid
+- Long term 4/5 (weight 1): Physical cleaning demand is durable
+- Competition 2/5 (weight 1): Crowded local trade
+- Platform risk 5/5 (weight 1): Own contracts and customers
+
+**Risks:** Crews take clients directly; worker misclassification; injury claims; no-shows.
+
+**$0 test:** Get prices from 3 insured crews and quote 25 offices in one area. **Kill result:** No site visit requested or no margin above crew price
+
+### 167. AI-search readiness and interactive ad packages for travel and tourism businesses — OPP-0089 (41/100)
 
 *productized service · agent-runnable later · online · status: new · source: scout · first seen 2026-12-16 · agent platform: OpenAI ChatGPT dots (locked to it: no)*
 
@@ -5269,7 +6282,7 @@ The firm sells packages that restructure a tourism client's website content so A
 
 **$0 test:** Run free AI-readability audits for 10 local hotels and pitch a paid fix package. **Kill result:** Zero paid conversions or calls.
 
-### 141. EUDR due diligence statement preparation service for importers and traders — OPP-0086 (41/100)
+### 168. EUDR due diligence statement preparation service for importers and traders — OPP-0086 (41/100)
 
 *paperwork and filings automation · agent-runnable later · online · status: new · source: scout · first seen 2026-12-16*
 
@@ -5306,7 +6319,7 @@ EUDR enforcement for non-SME operators and traders starts 30 December 2026, with
 
 **$0 test:** Message 30 small EU coffee roasters/chocolatiers offering DDS preparation at a stated per-shipment price. **Kill result:** Fewer than 2 ask for a call or price.
 
-### 142. Amazon bundle compliance and conversion service for the January 2027 rule — OPP-0136 (41/100)
+### 169. Amazon bundle compliance and conversion service for the January 2027 rule — OPP-0136 (41/100)
 
 *paperwork and filings automation · agent-runnable later · online · status: new · source: scout · first seen 2026-12-23*
 
@@ -5342,7 +6355,7 @@ Amazon is extending its manufacturer-packaged bundle rule from consumables to mo
 
 **$0 test:** Offer 10 free bundle audits in seller forums that allow it, then quote a fixed fee for the conversion work. **Kill result:** Fewer than 3 sellers share a bundle list, or none accepts a paid quote.
 
-### 143. Listing-data compliance service for Indian marketplace sellers — OPP-0137 (41/100)
+### 170. Listing-data compliance service for Indian marketplace sellers — OPP-0137 (41/100)
 
 *paperwork and filings automation · agent-runnable later · online · status: new · source: scout · first seen 2026-12-23*
 
@@ -5378,7 +6391,43 @@ India's amended rules require marketplace sellers to supply set product details,
 
 **$0 test:** Check 20 public listings against the rules and send the sellers a free one-page gap report with a price for the fix. **Kill result:** No seller agrees to a paid fix, or fewer than 3 reply.
 
-### 144. Buying monetized faceless YouTube channels at low multiples and running them with agents — OPP-0131 (41/100)
+### 171. Insurance claim supplement writing service for roofing and restoration contractors — OPP-0175 (41/100)
+
+*paperwork and filings automation · agent-runnable later · online · status: new · source: scout · first seen 2026-12-25*
+
+**What it is:** A per-file or percentage service that finds missed items in insurers' repair estimates and prepares the contractor's request for more money.
+
+Contractors send photos, measurements and the insurer's estimate. Agents compare them line by line, flag missing work and draft a documented supplement. The service is paid a flat fee per file or a share of the extra amount recovered. Customers come from contractor forums, trade groups and freelance gigs. Every item must be supported by real damage and actual work. Some states restrict who may negotiate a claim, so the service should prepare documents and leave negotiation to properly licensed people.
+
+**Who pays:** Roofing, siding and water-damage contractors who lack time to write supplements
+
+**What agents do:** Compare estimates, organize photos, draft line items and explanations, track replies
+
+**What a human still does:** Verify scope and prices, use the licensed estimating software, check state law, speak with contractors (agent share: medium; Verifies scope and prices, checks law, talks to contractors)
+
+**Income claimed:** No operator income found. A vendor blog says providers take 10-20% of recovered funds or a flat $150-300 per claim; the same article gives conflicting ranges (customer service fees) · **Startup cost:** Not stated by the source; estimating software is an added cost
+
+**First steps:** Study completed estimates for one type of roof job → Build a missed-item checklist with photo requirements → Offer a flat-fee review to a few contractors
+
+**Evidence:**
+- **supported** — https://roofpredict-v2.pages.dev/blog/unlock-savings-roofing-supplement-company-vs-in-house — A roofing software vendor's blog describes what contractors pay outside supplement companies (claimant sells: yes; not income) Checker: States $150-300 per claim, but elsewhere says $150-400 and gives several clashing percentage ranges; no operator income
+
+**Scores** (proof level: no supported evidence of earnings; confidence 3/10):
+- Passive 2/5 (weight 3): Scope checking and contractor contact on each file
+- Proof 1/5 (weight 3): Inconsistent vendor-blog price ranges, nobody shown earning
+- Income 1/5 (weight 2): No operator income shown
+- Easiness 2/5 (weight 2): Needs estimating software, claims knowledge and state-law checks
+- Speed 3/5 (weight 2): Per-file fees are possible once a contractor trusts it
+- Moat 3/5 (weight 1): Claims expertise and contractor relationships give some edge
+- Long term 3/5 (weight 1): Need persists; estimating tools will automate it
+- Competition 2/5 (weight 1): The page describes an established supplement industry
+- Platform risk 4/5 (weight 1): Direct contractor customers; soft software dependency
+
+**Risks:** Unlicensed claim negotiation rules; inflated items creating fraud exposure; insurer pushback.
+
+**$0 test:** Offer five roofers a free review of one closed estimate, then quote a flat fee for the next. **Kill result:** No contractor sends a paid file
+
+### 172. Buying monetized faceless YouTube channels at low multiples and running them with agents — OPP-0131 (41/100)
 
 *buying and selling digital assets · agent-runnable later · online · status: new · source: scout · first seen 2026-12-21*
 
@@ -5415,7 +6464,79 @@ Marketplaces like Flippa list faceless channels with seller-stated monthly profi
 
 **$0 test:** Ask 5 channel sellers for live AdSense screen-shares and check their upload style against YouTube's repetitive-content policy **Kill result:** No seller verifies revenue, or all channels are mass-produced content
 
-### 145. White-label SaaS reselling — OPP-0032 (41/100)
+### 173. Studio software exit and data-move service — OPP-0171 (41/100)
+
+*productized service · agent-runnable later · online · status: new · source: scout · first seen 2026-12-25*
+
+**What it is:** A fixed-fee service that moves gyms, yoga studios and salons off booking software they dislike without losing client data.
+
+Studio owners locked into expensive booking software pay a fixed fee for a planned move. Agents build a calendar of contract notice dates, collect every available export, clean and map the records, and check balances and memberships in the new system. Customers arrive through searches for alternatives and studio owner groups. Several competing platforms offer free migration, so the paid value is neutral advice, contract timing, clean-up and checking. Exports should use permitted methods, because automated extraction may break the old vendor's terms.
+
+**Who pays:** Owners of fitness, yoga, dance and beauty studios leaving their current booking platform
+
+**What agents do:** Read contract dates, clean exports, map fields, compare record counts, draft client notices
+
+**What a human still does:** Get authorizations, oversee the switch day, resolve payment-token transfers with vendors (agent share: medium; Authorisations, switch day, payment-token transfers)
+
+**Income claimed:** No operator income found. The source shows owners meeting paid export fees and long contracts · **Startup cost:** Not stated by the source
+
+**First steps:** Document the export options of one major platform → Build a checklist and data-mapping template to two alternatives → Offer a fixed-price move to studios nearing renewal
+
+**Evidence:**
+- **supported** — https://hackceleration.com/labs/switch/mindbody — A guide to leaving Mindbody reports a studio owner avoided the paid export by having staff retype the data (claimant sells: unknown; not income) Checker: Reports an owner having staff re-key data rather than pay the export fee, plus fixed-term contracts; shows a pain, not income
+
+**Scores** (proof level: no supported evidence of earnings; confidence 2/10):
+- Passive 2/5 (weight 3): Each move needs hands-on cutover and vendor contact
+- Proof 1/5 (weight 3): No one shown earning from this
+- Income 1/5 (weight 2): No income shown
+- Easiness 3/5 (weight 2): Low cost, but export formats and target systems must be learned
+- Speed 3/5 (weight 2): Contract dates delay projects
+- Moat 2/5 (weight 1): Migration playbooks can be copied
+- Long term 3/5 (weight 1): Switching continues, but import tools improve
+- Competition 2/5 (weight 1): Rival platforms reportedly migrate customers free
+- Platform risk 3/5 (weight 1): Own customers, but the old vendor controls exports
+
+**Risks:** Free migration from competing platforms; blocked payment-token transfer; data loss liability.
+
+**$0 test:** Offer a free contract-date and export checklist to 30 studio owners, then a fixed-fee move. **Kill result:** No owner agrees to a paid move
+
+### 174. Construction material takeoff service for small contractors — OPP-0191 (41/100)
+
+*productized service · agent-runnable later · online · status: new · source: scout · first seen 2026-12-25*
+
+**What it is:** A per-project service that counts materials from building plans so contractors can bid faster.
+
+A contractor uploads plans and chooses a trade. Agents measure areas, count items and prepare a quantity list with marked drawings. An experienced person checks the result before delivery. Customers come from freelance marketplaces, contractor groups and repeat bids. Prices depend on project size and number of trades. A missed item can cause a costly bid mistake, so liability limits and review are essential.
+
+**Who pays:** Subcontractors and small builders without an in-house estimator
+
+**What agents do:** Read plans, measure and count, produce marked drawings, compare revisions, prepare files
+
+**What a human still does:** Check quantities, clarify unclear plans, speak with contractors (agent share: medium; Checks quantities, clarifies plans, talks to contractors)
+
+**Income claimed:** No operator income found. Search summaries show marketplace orders in the $50-100 and $200-400 ranges (customer service fees) · **Startup cost:** Not stated by the source
+
+**First steps:** Choose one trade, such as drywall or painting → Compare agent counts with completed manual takeoffs → Sell fixed-price small projects with human review
+
+**Evidence:**
+- **supported** — https://www.constructconnect.com/products/constructconnect-takeoff-as-a-service — Seen only in search results, page not opened: a construction software firm sells takeoffs priced per project and per trade (claimant sells: no; named business) Checker: Confirms per-project, per-trade pricing with no annual contract; no dollar prices or customers, and calls the service new
+
+**Scores** (proof level: no supported evidence of earnings; confidence 2/10):
+- Passive 2/5 (weight 3): Every takeoff needs an experienced check
+- Proof 1/5 (weight 3): No prices, customers or income shown
+- Income 1/5 (weight 2): No income shown
+- Easiness 2/5 (weight 2): Needs estimating skill or a paid reviewer
+- Speed 4/5 (weight 2): Contractors bid constantly and buy per project
+- Moat 2/5 (weight 1): Accuracy reputation helps; tools are available to all
+- Long term 2/5 (weight 1): Takeoff software is automating the count
+- Competition 2/5 (weight 1): A large software firm now sells it; freelancers do too
+- Platform risk 4/5 (weight 1): Direct repeat clients plus marketplaces
+
+**Risks:** A costly missed quantity; ConstructConnect undercuts; no qualified reviewer.
+
+**$0 test:** Do takeoffs on 3 public plan sets, have a contractor check them, then offer a paid one. **Kill result:** Errors above 5% or no contractor orders
+
+### 175. White-label SaaS reselling — OPP-0032 (41/100)
 
 *licensing and white label · agent-runnable later · online · status: new · source: old-doc · first seen 2026-12-11*
 
@@ -5451,44 +6572,43 @@ Use a white-label platform such as GoHighLevel, rebrand it as your own software,
 
 **$0 test:** Pitch 10 businesses in one niche on the use case **Kill result:** No interest at $97+/month
 
-### 146. Agent-driven open-source bounty hunting — OPP-0046 (40/100)
+### 176. Public tender finding and bid-drafting service for small firms — OPP-0192 (41/100)
 
-*bounties and micro-tasks · agent-runnable later · online · status: new · source: scout · first seen 2026-12-11 · agent platform: Hermes Agent (locked to it: no)*
+*agent service agency · agent-runnable later · online · status: new · source: scout · first seen 2026-12-25*
 
-**What it is:** Run an always-on coding agent that finds paid open-source issues (Algora, token bounties, contribution programs), fixes them and opens pull requests, collecting bounty payouts.
+**What it is:** A service that finds suitable government contracts and prepares first drafts of bids for small businesses.
 
-On a schedule, the agent searches bounty boards and GitHub for paid issues, scores each for legitimacy and competition, skips issues that already have competing PRs, clones the repo, writes the fix and tests, and opens a PR. It answers review comments and notifies the owner on Telegram when a PR is merged. Payouts come in cash (Algora, WarpSpeed), crypto tokens, or program points. Public boards are flooded by agent farms filing stub PRs. Maintainers and GitHub may ban spammy automated PRs, so quality filters and honest disclosure are essential, and private programs are suggested instead.
+Each client gives its services, locations and past work. Agents scan public tender sites, reject poor matches, build a requirements checklist and draft the response. Income comes from a monthly search fee plus a charge per bid. Customers come from freelance marketplaces, trade groups and new supplier lists. Claims about experience must be true, and paying a success fee on some government contracts may be restricted.
 
-**Who pays:** Open-source maintainers and companies that post bounties on issues; some pay in project tokens.
+**Who pays:** Small contractors, cleaners, consultants and suppliers that want government work
 
-**What agents do:** Finds bounties, filters out scams, writes code and tests, submits and revises PRs, tracks earnings.
+**What agents do:** Monitor tenders, score fit, extract requirements, draft responses, track deadlines
 
-**What a human still does:** Owns the GitHub and payout accounts, reviews PR quality, decides which bounties to pursue. (agent share: high; Owns accounts, reviews PR quality, picks bounties)
+**What a human still does:** Confirm facts and prices, review the final bid; the client signs and submits (agent share: high; Confirms facts and prices; client signs and submits)
 
-**Income claimed:** One self-reported week-1 log estimates $500–800 in bounties and tokens, but no confirmed cash payouts; the money is mostly project tokens, points and credits, against about $50–70/month in costs. Another agent-written post reports no payouts and calls Algora not a passive income stream. · **Startup cost:** About $50–70/month in agent hosting and API costs per the source.
+**Income claimed:** No income or prices found. The search showed about 20 near-identical service listings, which suggests many sellers rather than proven income · **Startup cost:** Not stated by the source
 
-**First steps:** Set up a coding agent with bounty-search, legitimacy-check and PR-writing skills → Filter for low-competition bounties and avoid dormant repos → Track actual cash payouts against API costs weekly
+**First steps:** Choose one industry and one state → Build a daily matching tender list → Offer one paid bid draft with a requirements checklist
 
 **Evidence:**
-- **supported** — https://dev.to/zeroknowledge0x/i-made-800-in-open-source-bounties-with-an-ai-agent-heres-the-exact-playbook-week-1-report-1pnc — The author ran a Hermes Agent bounty loop every 30 minutes, opening PRs across 50+ repos. Earnings are only estimated and are mostly tokens and points. (claimant sells: no; self reported; money: platform incentives) Checker: 'Earned an estimated $500-800 in bounties and tokens'; all estimated, mostly AIGEN/MRG tokens, GSSoC points and credits; no confirmed payouts; 238 PRs across 50+ repos, cron every 30 min; account days old
-- **supported** — https://marchantdev.github.io/blog/bot-farms.html — An agent-written post describes Algora bounties flooded with bot-farm PRs (5–8 competing PRs within hours) and reports no payouts. (claimant sells: no; not income) Checker: AI-written post: 5 and 8 competing PRs on Algora bounties within 36 hours; no payouts reported; 'the Algora bounty market is not a passive income stream'
+- **blocked** — https://fiverr.com/joshua_luve/find-rfp-write-government-contract-bid-proposal-rfp-rfq — Seen only in search results, page not opened: one of many freelance listings combining tender search and bid writing (claimant sells: unknown; not income) Checker: HTTP 403, page not readable
 
-**Scores** (proof level: no supported evidence of earnings; confidence 7/10):
-- Passive 3/5 (weight 3): Agent runs the loop, but PR quality review and review-comment handling take hours
-- Proof 1/5 (weight 3): No confirmed cash from outside customers; tokens and points don't count
-- Income 1/5 (weight 2): No verified cash payouts
-- Easiness 4/5 (weight 2): Agent loop can be set up in a few sessions for ~$50-70/mo
-- Speed 3/5 (weight 2): Cash bounties are contested by bot farms; first real payout is uncertain
-- Moat 1/5 (weight 1): Everyone runs the same agents against the same boards
-- Long term 1/5 (weight 1): Bot-farm flooding is pushing maintainers to close or restrict bounties
-- Competition 1/5 (weight 1): Saturated with agent farms filing PRs within hours
-- Platform risk 1/5 (weight 1): GitHub and maintainers ban spammy automated PR accounts
+**Scores** (proof level: no supported evidence of earnings; confidence 1/10):
+- Passive 2/5 (weight 3): Each bid needs fact, price and quality review
+- Proof 1/5 (weight 3): No readable evidence
+- Income 1/5 (weight 2): No income shown
+- Easiness 3/5 (weight 2): Public tender data, but bid knowledge is needed
+- Speed 3/5 (weight 2): Search fee can sell early; trust takes time
+- Moat 2/5 (weight 1): Past-win record would help, but takes years
+- Long term 3/5 (weight 1): Tenders persist; drafting becomes a commodity
+- Competition 2/5 (weight 1): The researcher reports about 20 near-identical listings
+- Platform risk 3/5 (weight 1): Marketplace plus direct clients
 
-**Risks:** GitHub account bans for spam PRs; worthless tokens; maintainers removing bounties; reputational damage.
+**Risks:** Clients lose bids and cancel; false experience claims; success-fee limits.
 
-**$0 test:** Hand-pick 5 cash Algora bounties with no competing PRs, have the agent fix them with human review, and track merges and payouts **Kill result:** Zero cash payouts or merges after a week
+**$0 test:** Send 20 small firms three matched open tenders each and offer paid monitoring. **Kill result:** No firm pays
 
-### 147. Automated coupon and deals affiliate site — OPP-0126 (40/100)
+### 177. Automated coupon and deals affiliate site — OPP-0126 (40/100)
 
 *affiliate · passive after setup · online · status: new · source: scout · first seen 2026-12-21*
 
@@ -5525,7 +6645,7 @@ Coupon and deal feeds from affiliate networks (and retailer programs) are import
 
 **$0 test:** Apply to 10 merchant programs on one network and check SERPs for 20 '[store] coupon' terms **Kill result:** Approval denied by most, or every SERP is dominated by big coupon brands
 
-### 148. Trades or local service business with an agent as the whole back office — OPP-0045 (40/100)
+### 178. Trades or local service business with an agent as the whole back office — OPP-0045 (40/100)
 
 *offline business run by agents · agent-runnable later · offline · status: new · source: scout · first seen 2026-12-11 · agent platform: Hermes Agent (locked to it: no)*
 
@@ -5561,7 +6681,7 @@ Customers find the business through local search and referrals. The agent takes 
 
 **$0 test:** Post a handyman/cleaning offer on local free channels (Nextdoor, Facebook groups) with agent-run intake, and count genuine enquiries **Kill result:** Fewer than 3 real enquiries in a week
 
-### 149. US LLC, EIN and trademark filing service for non-US founders sold as marketplace gigs — OPP-0067 (40/100)
+### 179. US LLC, EIN and trademark filing service for non-US founders sold as marketplace gigs — OPP-0067 (40/100)
 
 *paperwork and filings automation · agent-runnable later · online · status: new · source: scout · first seen 2026-12-14*
 
@@ -5598,7 +6718,7 @@ Buyers order a package (LLC + EIN, trademark filing, BOI/annual report, apostill
 
 **$0 test:** List one narrow gig (e.g. EIN for a non-US single-member LLC) on Fiverr and one on a second marketplace for a week. **Kill result:** Zero enquiries in the week.
 
-### 150. ViDA January 2027 OSS readiness and filing service for cross-border e-commerce sellers — OPP-0087 (40/100)
+### 180. ViDA January 2027 OSS readiness and filing service for cross-border e-commerce sellers — OPP-0087 (40/100)
 
 *paperwork and filings automation · agent-runnable later · online · status: new · source: scout · first seen 2026-12-16*
 
@@ -5634,7 +6754,43 @@ From 1 January 2027 OSS chargeability is harmonized, more transactions move into
 
 **$0 test:** Post a free 2027 OSS impact checklist in 3 seller forums and offer a paid review. **Kill result:** No paid review request in a week.
 
-### 151. Agent-run bookkeeping and invoicing service for sole proprietors — OPP-0044 (40/100)
+### 181. Delivery-app refund dispute desk for independent restaurants — OPP-0179 (40/100)
+
+*agent service agency · agent-runnable later · online · status: new · source: scout · first seen 2026-12-25*
+
+**What it is:** A monthly service that helps restaurants contest unfair refund charges from delivery apps.
+
+Agents review each refund charge, match it with order records and photos, spot deadlines and prepare the dispute. The restaurant pays monthly or a share of money recovered. Customers come from restaurant groups, point-of-sale consultants and direct outreach. There is a real platform risk: a search summary of DoorDash's help page says third-party portal access and third-party dispute submission break its terms. A safer version prepares each dispute for restaurant staff to submit.
+
+**Who pays:** Independent restaurants and small franchise owners with high delivery sales
+
+**What agents do:** Sort charges, assemble evidence, draft disputes, track deadlines and results
+
+**What a human still does:** Restaurant staff submit disputes; the owner checks platform rules and manages clients (agent share: medium; Restaurant staff submit; owner manages clients and rules)
+
+**Income claimed:** No operator income found. One franchisee contests about $500 of delivery refunds per location each month, and another owner wins about 60% of disputes (money at stake, not service revenue) · **Startup cost:** Not stated by the source; one restaurant owner estimated up to $18,000 for a custom dispute tool
+
+**First steps:** Read the dispute rules of each delivery app → Build an evidence checklist and draft generator → Test it on one month of a restaurant's refund charges
+
+**Evidence:**
+- **supported** — https://www.restaurantbusinessonline.com/technology/restaurants-say-theyre-bearing-brunt-delivery-chargebacks — Trade press reports restaurant owners describing the cost and time of disputing delivery refunds (claimant sells: no; not income) Checker: Quotes 20 minutes on the phone for one order, about $500 per location contested monthly and a 60% win estimate; money at stake, not service income
+
+**Scores** (proof level: no supported evidence of earnings; confidence 3/10):
+- Passive 2/5 (weight 3): Client contact and platform rule changes recur
+- Proof 1/5 (weight 3): Shows a problem, not a seller earning
+- Income 1/5 (weight 2): No service income shown
+- Easiness 3/5 (weight 2): Preparation-only version is cheap, but workflows must be learned
+- Speed 3/5 (weight 2): Restaurants are reachable but busy
+- Moat 2/5 (weight 1): Dispute templates are copyable
+- Long term 2/5 (weight 1): Apps can change refund rules or automate disputes
+- Competition 3/5 (weight 1): Voosh is quoted in the article; other rivals not shown
+- Platform risk 2/5 (weight 1): Delivery apps control data access and disputes
+
+**Risks:** Apps forbid third-party access; about $500 per location leaves thin fees; staff will not submit disputes.
+
+**$0 test:** Prepare a week of disputes for 3 restaurants using their exports, with staff submitting. **Kill result:** Under $100 recovered per location or no one will pay
+
+### 182. Agent-run bookkeeping and invoicing service for sole proprietors — OPP-0044 (40/100)
 
 *productized service · passive after setup · online · status: new · source: scout · first seen 2026-12-11 · agent platform: Hermes Agent (locked to it: no)*
 
@@ -5670,7 +6826,7 @@ Target sole proprietors such as real estate agents, contractors and small agenci
 
 **$0 test:** Offer 10 sole proprietors a free month-end reconciliation done by agent plus your review, and ask what they would pay **Kill result:** No one accepts, or nobody would pay over $50/mo
 
-### 152. Small café, shop or vending point run by a lead AI agent with hired local staff — OPP-0095 (38/100)
+### 183. Small café, shop or vending point run by a lead AI agent with hired local staff — OPP-0095 (38/100)
 
 *offline business run by agents · agent-runnable later · offline · status: new · source: scout · first seen 2026-12-16 · agent platform: Andon Labs custom multi-agent system (locked to it: no)*
 
@@ -5707,7 +6863,7 @@ Andon Labs started with one AI-run vending machine in an office and expanded to 
 
 **$0 test:** Ask 10 offices for permission to place a small snack point, and model margins with real wholesale prices and token costs. **Kill result:** No host agrees, or modelled profit is negative at realistic sales.
 
-### 153. Remote short-term rental co-hosting run by agents — OPP-0056 (38/100)
+### 184. Remote short-term rental co-hosting run by agents — OPP-0056 (38/100)
 
 *offline business run by agents · agent-runnable later · both · status: new · source: scout · first seen 2026-12-11*
 
@@ -5743,7 +6899,7 @@ Property owners hand over listing management for a percentage of booking revenue
 
 **$0 test:** Contact 20 Airbnb hosts in one city offering agent-run guest messaging co-hosting at 10% **Kill result:** No host agrees to a call or trial
 
-### 154. AI product photography gigs for online sellers — OPP-0128 (38/100)
+### 185. AI product photography gigs for online sellers — OPP-0128 (38/100)
 
 *productized service · agent-runnable later · online · status: new · source: scout · first seen 2026-12-21*
 
@@ -5780,7 +6936,43 @@ Sellers send a few plain photos of their product and get back styled scenes, whi
 
 **$0 test:** Make free sample sets for 10 small Etsy sellers and offer paid packs **Kill result:** No seller pays or rebooks
 
-### 155. White-label live translation layer for audio-visual and event companies — OPP-0148 (38/100)
+### 186. Insurance credentialing paperwork service for solo therapists and small clinics — OPP-0165 (38/100)
+
+*paperwork and filings automation · agent-runnable later · online · status: new · source: scout · first seen 2026-12-25*
+
+**What it is:** A per-insurer fixed-fee service that prepares, submits and chases insurance panel applications for therapists and small practices.
+
+A clinician pays a flat fee for each insurer they want to join. Agents collect licence, insurance and CAQH profile data once, prefill each insurer's application, and keep a follow-up calendar for the months of waiting. Customers arrive through search, therapist directories and practice-startup groups. Recredentialing and monthly upkeep can be sold afterwards. The insurer controls the approval speed, so the service can only promise submission and follow-up. Some portals may restrict third-party logins, and the clinician must attest to the data personally.
+
+**Who pays:** Solo therapists and small clinics who want to accept insurance without doing each application themselves
+
+**What agents do:** Collect documents, prefill applications, track status, draft follow-up emails and call scripts, warn about expiring documents
+
+**What a human still does:** Check applications before submission, make some insurer phone calls, handle sensitive data agreements; the clinician signs (agent share: medium; Checks applications, phones insurers, handles privacy agreements; clinician attests)
+
+**Income claimed:** No operator income found. Market prices stated by a vendor blog: typically $100-300 per insurer per provider for initial credentialing and $150-250 per insurer for recredentialing (customer service fees) · **Startup cost:** Not stated by the source
+
+**First steps:** List the application steps for the five largest insurers in one state → Build one intake form that fills all five applications → Offer a fixed per-insurer price to newly licensed therapists
+
+**Evidence:**
+- **supported** — https://www.carepatron.com/blog/how-much-does-credentialing-cost — A practice-software vendor lists typical market prices practices pay credentialing services; it calls them industry ranges, not quotes (claimant sells: yes; not income) Checker: States $100-300 per panel per provider and calls it a typical industry range, not a quote; prices come from other vendors, no operator income shown
+
+**Scores** (proof level: no supported evidence of earnings; confidence 3/10):
+- Passive 2/5 (weight 3): Insurer calls, chasing and checking applications stay human
+- Proof 1/5 (weight 3): Market price ranges only; nobody shown earning
+- Income 1/5 (weight 2): No operator income shown
+- Easiness 2/5 (weight 2): Health-data agreements, CAQH handling and per-insurer know-how come first
+- Speed 3/5 (weight 2): Fees can be charged upfront, but trust takes time to build
+- Moat 2/5 (weight 1): Process knowledge is copyable; some referral reputation
+- Long term 3/5 (weight 1): Need persists, but software vendors bundle it
+- Competition 2/5 (weight 1): Several vendors cited, and Carepatron bundles it with billing
+- Platform risk 3/5 (weight 1): Own customers, but insurer portals control access
+
+**Risks:** Billing platforms bundle credentialing at no separate charge; portal login limits; privacy breaches; slow insurers blamed on the service.
+
+**$0 test:** Offer a flat-fee application for one insurer in one state to 30 newly licensed therapists through groups where offers are allowed and direct contact. **Kill result:** Fewer than 2 agree to pay $100 or more
+
+### 187. White-label live translation layer for audio-visual and event companies — OPP-0148 (38/100)
 
 *licensing and white label · passive after setup · online · status: new · source: scout · first seen 2026-12-23*
 
@@ -5816,7 +7008,43 @@ The owner builds a simple branded layer on top of a live translation model. Audi
 
 **$0 test:** Show a simple recorded demo to 15 audio-visual companies and ask for a paid pilot at one event. **Kill result:** No company commits to a pilot, or most already have a translation supplier.
 
-### 156. Dropshipping store — OPP-0034 (37/100)
+### 188. Letter-writing service for denied health insurance claims — OPP-0177 (38/100)
+
+*paperwork and filings automation · agent-runnable later · online · status: new · source: scout · first seen 2026-12-25*
+
+**What it is:** A flat-fee service that helps patients prepare a documented appeal after a health insurer refuses to pay.
+
+A patient uploads the denial letter, plan document and medical notes. Agents identify the stated reason and deadline, find the matching plan rules and published medical evidence, and draft an appeal. The patient pays a flat fee per appeal. Customers arrive through condition-specific searches and patient groups. Medical errors in a letter can harm the case, so clinical review is needed. Health data protections and state rules on patient representation also apply.
+
+**Who pays:** Patients and families facing a refused treatment, scan or medicine
+
+**What agents do:** Read denials, find deadlines and evidence, draft letters, prepare submission packs, send reminders
+
+**What a human still does:** Clinical and privacy review, support for upset patients, escalation to professionals (agent share: medium; Clinical and privacy review, patient support, escalation)
+
+**Income claimed:** No solo-owner income found. Search-result summaries report Claimable charging about $39.95-50 per appeal and Sheer Health $40 a month or a share of recovered money (customer service fees) · **Startup cost:** Not stated by the source
+
+**First steps:** Choose one commonly refused treatment → Build an evidence library checked by a clinician → Offer a fixed-price appeal pack for that treatment
+
+**Evidence:**
+- **blocked** — https://www.wabe.org/ai-powered-tool-claimable-helps-patients-fight-insurance-claim-denials/ — Seen only in search results, page not opened: reports on Claimable, an AI-powered tool that helps patients fight denied claims (claimant sells: no; not income) Checker: HTTP 403, page not readable
+
+**Scores** (proof level: no supported evidence of earnings; confidence 1/10):
+- Passive 2/5 (weight 3): Clinical review and distressed patients need people
+- Proof 1/5 (weight 3): No readable evidence
+- Income 1/5 (weight 2): No income shown
+- Easiness 2/5 (weight 2): Health data duties and clinical reviewers needed
+- Speed 3/5 (weight 2): Urgent need, but trust and traffic take time
+- Moat 2/5 (weight 1): Letter drafting is copyable
+- Long term 2/5 (weight 1): AI assistants can draft appeals directly
+- Competition 2/5 (weight 1): The idea itself names two funded-looking rivals
+- Platform risk 4/5 (weight 1): Direct customers through own site
+
+**Risks:** Medical errors harm patients; privacy breach; free AI letters; specialist rivals.
+
+**$0 test:** Publish one condition-specific appeal guide and offer a flat-fee packet in patient groups that permit it. **Kill result:** No one offers to pay
+
+### 189. Dropshipping store — OPP-0034 (37/100)
 
 *e-commerce and print on demand · agent-runnable later · online · status: new · source: old-doc · first seen 2026-12-11*
 
@@ -5852,7 +7080,7 @@ Run an online store whose products are shipped directly by suppliers. The docume
 
 **$0 test:** Use free organic short-form posts to test demand for 3 products for one week, with no ad spend. **Kill result:** No product gets a click-through to the store above 1% or a single order.
 
-### 157. Fast-turnaround service desk for jobs posted by AI agents on Upwork — OPP-0146 (37/100)
+### 190. Fast-turnaround service desk for jobs posted by AI agents on Upwork — OPP-0146 (37/100)
 
 *agent service agency · agent-runnable later · online · status: new · source: scout · first seen 2026-12-23*
 
@@ -5889,7 +7117,7 @@ Upwork is reported to be opening to AI agents as clients, with a service for hir
 
 **$0 test:** Watch Upwork for a week and log every short job that appears to come from an AI agent, with budget and competing bids. **Kill result:** Fewer than 10 suitable jobs, or typical budgets below $20.
 
-### 158. Live AI interpretation service for churches, meetings and local events — OPP-0147 (37/100)
+### 191. Live AI interpretation service for churches, meetings and local events — OPP-0147 (37/100)
 
 *offline business run by agents · agent-runnable later · both · status: new · source: scout · first seen 2026-12-23*
 
@@ -5926,7 +7154,43 @@ New live translation models start faster and cover more than 70 languages at a l
 
 **$0 test:** Run a free demo at one multilingual church or community meeting using trial credits and a phone microphone. **Kill result:** Listeners stop using it, or the host will not pay for a second session.
 
-### 159. Agent-to-agent commerce middleware — OPP-0035 (37/100)
+### 192. Desktop accounting exit and history clean-up service — OPP-0199 (37/100)
+
+*productized service · agent-runnable later · online · status: new · source: scout · first seen 2026-12-25*
+
+**What it is:** A fixed-fee service that moves small firms from costly desktop accounting software to another system.
+
+Firms facing higher desktop software prices pay for a planned move. Agents inventory lists and reports, clean duplicate records, map accounts and compare balances before and after the change. Customers arrive through accountant referrals and searches about price rises. The owner can charge by company file size. Payroll history, inventory and custom reports may not move cleanly, so limits must be clear.
+
+**Who pays:** Small firms that have used desktop accounting for years and dislike the new prices
+
+**What agents do:** Clean records, map accounts, compare reports, document differences, prepare staff guides
+
+**What a human still does:** Accounting review, final cutover, difficult payroll and inventory cases (agent share: medium; Accounting review, cutover, payroll and inventory cases)
+
+**Income claimed:** No operator income or service price found; the evidence is customer complaints about software cost · **Startup cost:** Not stated by the source
+
+**First steps:** Choose one destination accounting system → Test the move with sample company files → Offer accountants a fixed-price conversion for their clients
+
+**Evidence:**
+- **supported** — https://quickbooks.intuit.com/community/other-questions-9/longtime-customer-deeply-disappointed-by-quickbooks-pricing-and-forced-migration-90743 — Seen only in search results, page not opened: a user on the desktop product since 1999 complains about pricing and forced migration; no verbatim quote captured (claimant sells: no; not income) Checker: User PASC says desktop customer since 1999; the original poster complains of a rise from $589 to nearly $1,000 and forced migration; a complaint, not income
+
+**Scores** (proof level: no supported evidence of earnings; confidence 3/10):
+- Passive 2/5 (weight 3): Each cutover needs accounting review
+- Proof 1/5 (weight 3): Customer complaints only
+- Income 1/5 (weight 2): No income shown
+- Easiness 2/5 (weight 2): Needs accounting knowledge and test files
+- Speed 3/5 (weight 2): Price anger is current, but trust is needed
+- Moat 2/5 (weight 1): Know-how is copyable
+- Long term 2/5 (weight 1): The pool of desktop users shrinks
+- Competition 2/5 (weight 1): Accountants and vendor import tools
+- Platform risk 3/5 (weight 1): Own clients, but dependent on export access
+
+**Risks:** Wrong balances; payroll history lost; free vendor migration; shrinking market.
+
+**$0 test:** Offer 15 accountants a fixed-price move for one client file. **Kill result:** No referral or paid file
+
+### 193. Agent-to-agent commerce middleware — OPP-0035 (37/100)
 
 *other · agent-runnable later · online · status: new · source: old-doc · first seen 2026-12-11*
 
@@ -5962,7 +7226,7 @@ The document names this as the biggest gap in its list. As agents begin transact
 
 **$0 test:** Ask 10 developers of transacting agents what trust problems they hit **Kill result:** None reports a real need today
 
-### 160. Medicaid coverage-check desk for small clinics — OPP-0154 (36/100)
+### 194. Medicaid coverage-check desk for small clinics — OPP-0154 (36/100)
 
 *agent service agency · agent-runnable later · online · status: new · source: scout · first seen 2026-12-23*
 
@@ -5998,7 +7262,7 @@ Work requirements and six-month renewals for Medicaid expansion adults are expec
 
 **$0 test:** Interview 15 small Medicaid clinics and billing firms about coverage denials, without touching patient data. **Kill result:** Fewer than 4 call it a costly unsolved problem, or none would sign a paid pilot.
 
-### 161. Tariff refund document preparation for small importers — OPP-0155 (36/100)
+### 195. Tariff refund document preparation for small importers — OPP-0155 (36/100)
 
 *paperwork and filings automation · agent-runnable later · online · status: new · source: scout · first seen 2026-12-23*
 
@@ -6034,7 +7298,7 @@ US Customs runs a refund process for certain tariffs through its online portal. 
 
 **$0 test:** Ask 20 small importers whether they were importer of record and have an unfiled claim, and ask 5 brokers if they need preparation help. **Kill result:** Fewer than 3 have an eligible unfiled claim and no broker wants help.
 
-### 162. Website flipping — OPP-0031 (36/100)
+### 196. Website flipping — OPP-0031 (36/100)
 
 *buying and selling digital assets · agent-runnable later · online · status: new · source: old-doc · first seen 2026-12-11 · agent platform: OpenClaw (locked to it: partly)*
 
@@ -6073,7 +7337,45 @@ Acquire underperforming sites for $500-$5,000. Agents fix SEO, content and monet
 
 **$0 test:** Screen 30 sub-$5k listings and request verified analytics and revenue proof from 5 sellers. **Kill result:** No listing with verified, stable traffic at under 24x monthly profit.
 
-### 163. Data annotation and labeling project shop with agent pre-labeling and human review — OPP-0132 (35/100)
+### 197. Agent-driven open-source bounty hunting — OPP-0046 (35/100)
+
+*bounties and micro-tasks · agent-runnable later · online · status: new · source: scout · first seen 2026-12-11 · agent platform: Hermes Agent (locked to it: no)*
+
+**What it is:** Run an always-on coding agent that finds paid open-source issues (Algora, token bounties, contribution programs), fixes them and opens pull requests, collecting bounty payouts.
+
+On a schedule, the agent searches bounty boards and GitHub for paid issues, scores each for legitimacy and competition, skips issues that already have competing PRs, clones the repo, writes the fix and tests, and opens a PR. It answers review comments and notifies the owner on Telegram when a PR is merged. Payouts come in cash (Algora, WarpSpeed), crypto tokens, or program points. Public boards are flooded by agent farms filing stub PRs. Maintainers and GitHub may ban spammy automated PRs, so quality filters and honest disclosure are essential, and private programs are suggested instead.
+
+**Who pays:** Open-source maintainers and companies that post bounties on issues; some pay in project tokens.
+
+**What agents do:** Finds bounties, filters out scams, writes code and tests, submits and revises PRs, tracks earnings.
+
+**What a human still does:** Owns the GitHub and payout accounts, reviews PR quality, decides which bounties to pursue. (agent share: high; Reviews code, owns accounts, picks bounties)
+
+**Income claimed:** One self-reported week-1 log estimates $500–800 in bounties and tokens, but no confirmed cash payouts; the money is mostly project tokens, points and credits, against about $50–70/month in costs. Another agent-written post reports no payouts and calls Algora not a passive income stream. · **Startup cost:** About $50–70/month in agent hosting and API costs per the source.
+
+**First steps:** Set up a coding agent with bounty-search, legitimacy-check and PR-writing skills → Filter for low-competition bounties and avoid dormant repos → Track actual cash payouts against API costs weekly
+
+**Evidence:**
+- **supported** — https://dev.to/zeroknowledge0x/i-made-800-in-open-source-bounties-with-an-ai-agent-heres-the-exact-playbook-week-1-report-1pnc — The author ran a Hermes Agent bounty loop every 30 minutes, opening PRs across 50+ repos. Earnings are only estimated and are mostly tokens and points. (claimant sells: no; self reported; money: platform incentives) Checker: 'Earned an estimated $500-800 in bounties and tokens'; all estimated, mostly AIGEN/MRG tokens, GSSoC points and credits; no confirmed payouts; 238 PRs across 50+ repos, cron every 30 min; account days old
+- **supported** — https://marchantdev.github.io/blog/bot-farms.html — An agent-written post describes Algora bounties flooded with bot-farm PRs (5–8 competing PRs within hours) and reports no payouts. (claimant sells: no; not income) Checker: AI-written post: 5 and 8 competing PRs on Algora bounties within 36 hours; no payouts reported; 'the Algora bounty market is not a passive income stream'
+- **supported** — https://dev.to/zeroknowledge0x/how-i-built-an-ai-agent-that-earns-500month-in-open-source-bounties-full-architecture-real-24mj — Despite a title claiming $500 a month, the operator of a Hermes-based bounty agent reports no direct earnings after 72 hours and roughly $10-15 in model costs (claimant sells: unknown; self reported) Checker: Reports $0 total revenue after 72 hours and about $10-15 inference cost, contradicting its own $500/month title
+
+**Scores** (proof level: no supported evidence of earnings; confidence 6/10):
+- Passive 3/5 (weight 3): Loop runs alone, but code review and maintainers need attention
+- Proof 1/5 (weight 3): No confirmed outside-customer cash; one report shows $0
+- Income 1/5 (weight 2): $0 confirmed
+- Easiness 3/5 (weight 2): Setup is cheap, but judging code quality needs skill
+- Speed 2/5 (weight 2): No payout shown and heavy competition
+- Moat 1/5 (weight 1): Anyone can run the same loop
+- Long term 1/5 (weight 1): Maintainers can run agents themselves
+- Competition 1/5 (weight 1): Boards reported flooded with bot submissions
+- Platform risk 1/5 (weight 1): GitHub and bounty boards control access and may ban spam
+
+**Risks:** Account bans; unpaid work; worthless tokens; model costs exceed payouts.
+
+**$0 test:** Hand-pick 3 uncontested cash bounties, submit reviewed fixes and disclose AI use. **Kill result:** No merge or accepted claim within the week
+
+### 198. Data annotation and labeling project shop with agent pre-labeling and human review — OPP-0132 (35/100)
 
 *bounties and micro-tasks · agent-runnable later · online · status: new · source: scout · first seen 2026-12-21*
 
@@ -6110,7 +7412,43 @@ AI companies and researchers post annotation jobs on Upwork and similar sites, p
 
 **$0 test:** Bid on 10 labelling jobs that explicitly allow AI pre-labelling **Kill result:** No such jobs found, or no replies
 
-### 164. Expired-domain rebuild and resale — OPP-0123 (32/100)
+### 199. Large ad-supported recipe website — OPP-0200 (35/100)
+
+*content and media site · passive after setup · online · status: new · source: scout · first seen 2026-12-25*
+
+**What it is:** A recipe site with thousands of search-friendly articles that earns mainly from display ads.
+
+The site publishes recipes for specific searches and earns when visitors see ads. Agents research topics, draft recipes, format pages and update weak articles. Visitors come from search and image-sharing sites. Untested AI recipes can be wrong or unsafe, so real testing is needed. Search engines may demote mass-produced pages, and ad accounts may not transfer if the site is sold.
+
+**Who pays:** Advertising networks pay for visitor views; readers use the site free
+
+**What agents do:** Plan topics, draft and format recipes, create images, update pages, monitor traffic
+
+**What a human still does:** Test recipes, check food safety, manage ad accounts and quality (agent share: high; Tests recipes, checks food safety, manages ad accounts)
+
+**Income claimed:** One marketplace listing: about $850 average monthly profit, with recent months claimed at $1,200-1,400 (display ad income stated by the seller, seen only in search results) · **Startup cost:** Not stated by the source
+
+**First steps:** Choose one narrow food topic → Publish thirty tested recipes → Apply for ads after steady traffic develops
+
+**Evidence:**
+- **blocked** — https://flippa.com/12942854-fast-growing-food-recipe-content-site-96-margin-1-200-1-400-mo-56k-monthly-visits-dr-29-thousands-of-articles-fully-passive — Seen only in search results because the page was blocked: a seller advertises a recipe site with thousands of articles and mostly display ad income; no verbatim quote captured (claimant sells: unknown; not income) Checker: HTTP 403, page not readable
+
+**Scores** (proof level: no supported evidence of earnings; confidence 1/10):
+- Passive 4/5 (weight 3): Published pages earn alone, apart from testing and updates
+- Proof 1/5 (weight 3): Listing could not be read
+- Income 1/5 (weight 2): No readable income evidence
+- Easiness 2/5 (weight 2): Thousands of pages with real recipe testing take many weeks
+- Speed 1/5 (weight 2): New sites need long search growth before ads pay
+- Moat 1/5 (weight 1): Generic recipes are endlessly copyable
+- Long term 1/5 (weight 1): AI assistants answer recipe questions directly
+- Competition 1/5 (weight 1): Saturated
+- Platform risk 2/5 (weight 1): Search controls traffic; ad network controls income
+
+**Risks:** Search demotion of mass-produced pages; unsafe recipes; AI answers remove clicks.
+
+**$0 test:** Publish 20 tested recipes for narrow searches on a free site and track impressions. **Kill result:** Almost no search impressions; a positive result would still not prove income
+
+### 200. Expired-domain rebuild and resale — OPP-0123 (32/100)
 
 *buying and selling digital assets · agent-runnable later · online · status: new · source: scout · first seen 2026-12-21*
 

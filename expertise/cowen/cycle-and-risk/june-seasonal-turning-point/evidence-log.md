@@ -1,8 +1,8 @@
 ---
 topic_slug: june-seasonal-turning-point
 group: cycle-and-risk
-last_updated: 2026-12-12
-entry_count: 18
+last_updated: 2026-12-22
+entry_count: 19
 ---
 
 # Evidence log: June Seasonal Turning Point
@@ -44,3 +44,5 @@ Append-only. Newest entries at bottom.
 - 2026-08-13 (6V6rlIV2Zek): Cowen says the June/July low and July rally fit the 2018 and 2022 pattern (red May/June, green July), and that midterm-year Augusts average roughly -10-11% and Septembers about -8%, which from ~$63K would mean ~56K and then the low 50s. He adds that the ROI-from-low model (now day 1360, prior lows on days 1432 and 1436) and bear-market-length comparisons put a cycle low around October, with November possible. "I would say the odds of the low being in October are probably equivalent to the odds of the low being in every other month combined." [11:09]
 
 - 2026-12-12 (BgIZGStJ6CU): In a short video, Cowen says 2026 is still tracking the 2018 analog in the near term, implying a few more weeks of stock-market weakness before interest returns, perhaps in early 2027. He also notes pre-election years (i.e. 2027) are on average the most bullish in the US election cycle, barring a recession or scare like 2015, but defers that discussion to next year. He labels the call low-conviction: "That's my dubious speculation on the" [00:42].
+
+- 2026-12-22 (XxW1KzUENe4): This brief does not address June or seasonal timing directly; its relevance is the cycle backdrop, where Cowen argues tight liquidity explains BTC's weak relative performance and notes global net liquidity has fallen from about $30T to $24.8T, a decline and consolidation he likens to a larger version of 2018–2020. He ties sustained outperformance to a liquidity reset: [11:23] "I assume that Bitcoin's sustained outperformance".
