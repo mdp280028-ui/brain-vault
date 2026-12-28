@@ -1,8 +1,8 @@
 ---
 topic_slug: june-seasonal-turning-point
 group: cycle-and-risk
-last_updated: 2026-12-22
-entry_count: 19
+last_updated: 2026-12-24
+entry_count: 20
 ---
 
 # Evidence log: June Seasonal Turning Point
@@ -46,3 +46,5 @@ Append-only. Newest entries at bottom.
 - 2026-12-12 (BgIZGStJ6CU): In a short video, Cowen says 2026 is still tracking the 2018 analog in the near term, implying a few more weeks of stock-market weakness before interest returns, perhaps in early 2027. He also notes pre-election years (i.e. 2027) are on average the most bullish in the US election cycle, barring a recession or scare like 2015, but defers that discussion to next year. He labels the call low-conviction: "That's my dubious speculation on the" [00:42].
 
 - 2026-12-22 (XxW1KzUENe4): This brief does not address June or seasonal timing directly; its relevance is the cycle backdrop, where Cowen argues tight liquidity explains BTC's weak relative performance and notes global net liquidity has fallen from about $30T to $24.8T, a decline and consolidation he likens to a larger version of 2018–2020. He ties sustained outperformance to a liquidity reset: [11:23] "I assume that Bitcoin's sustained outperformance".
+
+- 2026-12-24 (nV7tjtX9bRE): Cowen says his approach of starting to DCA in the summer of the midterm year below the 0.3 risk level, expecting a Q3 rally and then lower Q4 prices, played out. He notes historical four-year cycle lows fell between about November 21 and January 14, though a low could come before or after that window, and says he is not pinpointing the bottom: [16:16] "All I'm doing here is telling you which way"

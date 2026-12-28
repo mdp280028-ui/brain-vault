@@ -1,7 +1,7 @@
 ---
 asset: btc
-last_updated: 2026-12-24
-row_count: 171
+last_updated: 2026-12-27
+row_count: 174
 ---
 
 # BTC outlook history (Casper)
@@ -181,3 +181,6 @@ Append-only. Newest entries at bottom.
 | 2026-12-23 | months | ↑ | 2 | The analyst thinks Bitcoin is forming a bottoming range (about $37K–$55K) and, after rejecting near $49.1K, expects a possible pullback toward $45K before a move to $55K–$58K, with a break of the $... | 1Xm8zWrmvwE | /Users/mmm2/brain/channels/casper/briefs/2026-12-23_1Xm8zWrmvwE.md |
 | 2026-12-23 | weeks | → | 3 | The analyst thinks Bitcoin is forming a bottoming range (about $37K–$55K) and, after rejecting near $49.1K, expects a possible pullback toward $45K before a move to $55K–$58K, with a break of the $... | 1Xm8zWrmvwE | /Users/mmm2/brain/channels/casper/briefs/2026-12-23_1Xm8zWrmvwE.md |
 | 2026-12-23 | days | ↓ | 3 | The analyst thinks Bitcoin is forming a bottoming range (about $37K–$55K) and, after rejecting near $49.1K, expects a possible pullback toward $45K before a move to $55K–$58K, with a break of the $... | 1Xm8zWrmvwE | /Users/mmm2/brain/channels/casper/briefs/2026-12-23_1Xm8zWrmvwE.md |
+| 2026-12-27 | months | ↑ | 3 | The analyst sees unusually strong higher-timeframe bullish signals but expects a possible fake-out above the current triangle and a pullback to about $44.4K–$46K before a move to $55K–$58K, where r... | qA008vFStvg | /Users/mmm2/brain/channels/casper/briefs/2026-12-27_qA008vFStvg.md |
+| 2026-12-27 | weeks | ↑ | 3 | The analyst sees unusually strong higher-timeframe bullish signals but expects a possible fake-out above the current triangle and a pullback to about $44.4K–$46K before a move to $55K–$58K, where r... | qA008vFStvg | /Users/mmm2/brain/channels/casper/briefs/2026-12-27_qA008vFStvg.md |
+| 2026-12-27 | days | ↓ | 3 | The analyst sees unusually strong higher-timeframe bullish signals but expects a possible fake-out above the current triangle and a pullback to about $44.4K–$46K before a move to $55K–$58K, where r... | qA008vFStvg | /Users/mmm2/brain/channels/casper/briefs/2026-12-27_qA008vFStvg.md |
