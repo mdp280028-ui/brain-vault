@@ -1,7 +1,7 @@
 ---
 asset: eth
-last_updated: 2026-12-24
-row_count: 18
+last_updated: 2026-12-28
+row_count: 20
 ---
 
 # ETH outlook history (Casper)
@@ -28,3 +28,5 @@ Append-only. Newest entries at bottom.
 | 2026-11-03 | months | ↑ | 3 | Bitcoin is holding a key support zone with bullish divergences and squeezable shorts, so the analyst is long and expects a bounce toward historic resistance, but he also flags a possible fake-out l... | UdH-uHQlzsg | /Users/mmm2/brain/channels/casper/briefs/2026-11-03_UdH-uHQlzsg.md |
 | 2026-12-23 | months | ↑ | 2 | The analyst thinks Bitcoin is forming a bottoming range (about $37K–$55K) and, after rejecting near $49.1K, expects a possible pullback toward $45K before a move to $55K–$58K, with a break of the $... | 1Xm8zWrmvwE | /Users/mmm2/brain/channels/casper/briefs/2026-12-23_1Xm8zWrmvwE.md |
 | 2026-12-23 | days | ↓ | 2 | The analyst thinks Bitcoin is forming a bottoming range (about $37K–$55K) and, after rejecting near $49.1K, expects a possible pullback toward $45K before a move to $55K–$58K, with a break of the $... | 1Xm8zWrmvwE | /Users/mmm2/brain/channels/casper/briefs/2026-12-23_1Xm8zWrmvwE.md |
+| 2026-12-27 | months | ↑ | 3 | The analyst is bullish on Bitcoin over the coming years and expects an eventual move to $55K–$58K, but is prepared for an early-week drop to about $44.5K–$45.5K first and plans to short the $55K–$5... | zcpAG7wbbJg | /Users/mmm2/brain/channels/casper/briefs/2026-12-27_zcpAG7wbbJg.md |
+| 2026-12-27 | weeks | ↓ | 2 | The analyst is bullish on Bitcoin over the coming years and expects an eventual move to $55K–$58K, but is prepared for an early-week drop to about $44.5K–$45.5K first and plans to short the $55K–$5... | zcpAG7wbbJg | /Users/mmm2/brain/channels/casper/briefs/2026-12-27_zcpAG7wbbJg.md |

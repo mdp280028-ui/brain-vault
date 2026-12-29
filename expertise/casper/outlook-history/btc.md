@@ -1,7 +1,7 @@
 ---
 asset: btc
-last_updated: 2026-12-27
-row_count: 174
+last_updated: 2026-12-28
+row_count: 180
 ---
 
 # BTC outlook history (Casper)
@@ -184,3 +184,9 @@ Append-only. Newest entries at bottom.
 | 2026-12-27 | months | ↑ | 3 | The analyst sees unusually strong higher-timeframe bullish signals but expects a possible fake-out above the current triangle and a pullback to about $44.4K–$46K before a move to $55K–$58K, where r... | qA008vFStvg | /Users/mmm2/brain/channels/casper/briefs/2026-12-27_qA008vFStvg.md |
 | 2026-12-27 | weeks | ↑ | 3 | The analyst sees unusually strong higher-timeframe bullish signals but expects a possible fake-out above the current triangle and a pullback to about $44.4K–$46K before a move to $55K–$58K, where r... | qA008vFStvg | /Users/mmm2/brain/channels/casper/briefs/2026-12-27_qA008vFStvg.md |
 | 2026-12-27 | days | ↓ | 3 | The analyst sees unusually strong higher-timeframe bullish signals but expects a possible fake-out above the current triangle and a pullback to about $44.4K–$46K before a move to $55K–$58K, where r... | qA008vFStvg | /Users/mmm2/brain/channels/casper/briefs/2026-12-27_qA008vFStvg.md |
+| 2026-12-27 | months | ↑ | 4 | The analyst is bullish on Bitcoin over the coming years and expects an eventual move to $55K–$58K, but is prepared for an early-week drop to about $44.5K–$45.5K first and plans to short the $55K–$5... | zcpAG7wbbJg | /Users/mmm2/brain/channels/casper/briefs/2026-12-27_zcpAG7wbbJg.md |
+| 2026-12-27 | weeks | ↑ | 3 | The analyst is bullish on Bitcoin over the coming years and expects an eventual move to $55K–$58K, but is prepared for an early-week drop to about $44.5K–$45.5K first and plans to short the $55K–$5... | zcpAG7wbbJg | /Users/mmm2/brain/channels/casper/briefs/2026-12-27_zcpAG7wbbJg.md |
+| 2026-12-27 | days | ↓ | 2 | The analyst is bullish on Bitcoin over the coming years and expects an eventual move to $55K–$58K, but is prepared for an early-week drop to about $44.5K–$45.5K first and plans to short the $55K–$5... | zcpAG7wbbJg | /Users/mmm2/brain/channels/casper/briefs/2026-12-27_zcpAG7wbbJg.md |
+| 2026-12-28 | months | ↑ | 4 | The analyst says historic weekly bottom signals mean the low is very close and a surprise upside move is possible this week, but expects rejection around $55K–$58K to form a bull trap before one la... | AGsW11iBo7g | /Users/mmm2/brain/channels/casper/briefs/2026-12-28_AGsW11iBo7g.md |
+| 2026-12-28 | weeks | ↑ | 3 | The analyst says historic weekly bottom signals mean the low is very close and a surprise upside move is possible this week, but expects rejection around $55K–$58K to form a bull trap before one la... | AGsW11iBo7g | /Users/mmm2/brain/channels/casper/briefs/2026-12-28_AGsW11iBo7g.md |
+| 2026-12-28 | days | → | 2 | The analyst says historic weekly bottom signals mean the low is very close and a surprise upside move is possible this week, but expects rejection around $55K–$58K to form a bull trap before one la... | AGsW11iBo7g | /Users/mmm2/brain/channels/casper/briefs/2026-12-28_AGsW11iBo7g.md |
