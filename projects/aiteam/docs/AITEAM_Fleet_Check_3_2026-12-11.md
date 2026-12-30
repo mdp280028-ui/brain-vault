@@ -2,6 +2,15 @@
 
 Claude Code (Opus 5.5) on the Mac mini. Started 2026-12-11 ~21:00 PT. Fix cutoff (R9): 2026-12-12 05:00 PT.
 
+> **STATUS 2026-12-29 19:10 PT: UNFINISHED.** The session stopped for a machine shutdown. Phases 1 and 2 are done. Phase 3 and Phase 4 are not.
+>
+> - **Fixes are durable.** All 13 fix commits are in the real repos' HEAD (checked 12-29): ssg-content `add689e` and agents `bfc9f68 a5ef22d 6835c86 b118d1e 11613ac`, both pushed; ssg-site-care `3611ce5 7b784c2 36a31a0` and domain-hunter-lab `05abc76 4c0b0f9 d03c61f 59cf21e`, local only (those repos have no remote).
+> - **Real-run sign-offs on 12-11:** ✅ FC3-05, FC3-06 (check.sh), FC3-04 (watchdog, 22:00 alert), FC3-01 (job 15, 23:30 run flagged /fleet-tracking/), FC3-15 (backup 23:30: sources=10, ssg-site-care mirrored). Nothing else was confirmed on a real run.
+> - **Phase 3 (independent verifier) did not finish.** It was still re-running the lab tests when the shutdown came. No fix has been independently confirmed or reverted. Re-run Phase 3 from the SHAs above.
+> - **Phase 4 not done.** There is no final summary, MARK DECIDES block or final Telegram. OPEN_ITEMS, HANDOFF, LESSONS and DEFERRED (next free D143) are not updated. The drafts are in `docs/fc3_unfinished/`; they date from 12-11, so check them first.
+> - **Staged items** (not applied, need Mark) are in `docs/staged/FC3-*`.
+> - **Still broken as of 12-11:** FC3-01 wrong Service Fusion prices live (hub and 2 guides); FC3-02 34 corrected guides unshipped; FC3-06 3 guides held; FC3-07 job 8 never succeeds; FC3-08 job 2 cap; FC3-09 no site-care watchdog entries; FC3-10 transcript 429s. None of these has been re-checked since 12-11.
+
 _Summary goes here at close (Phase 4)._
 
 ---

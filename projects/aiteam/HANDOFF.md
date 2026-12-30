@@ -1,3 +1,5 @@
+> **NOTE 2026-12-29 (FLEET-CHECK-3, unfinished):** This handoff is older than FLEET-CHECK-3 (12-11). For current state, read `docs/AITEAM_Fleet_Check_3_2026-12-11.md`; its top block says what is done and what is not. The unapplied new handoff, lessons and OPEN_ITEMS edits are in `docs/fc3_unfinished/`.
+
 # AITEAM Project Handoff
 **Last updated:** 2026-10-31 ~16:15 PT (FIX-AND-AUDIT-1, Claude Code)
 **Last session summary:** The Mac was moved to a new room on 2026-10-31 (clean shutdown 14:41, boot 15:29); WAKE-UP-CHECK-1 passed with two hardware items for Mark (Wi-Fi instead of wired, no UPS seen). FIX-AND-AUDIT-1 then applied fixes F1-F8, each tested and committed, and ran a read-only fleet audit. Report: `docs/AITEAM_Fix_And_Audit_2026-10-31.md` (copy in `~/Downloads/`).
