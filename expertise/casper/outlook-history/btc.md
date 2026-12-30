@@ -1,7 +1,7 @@
 ---
 asset: btc
-last_updated: 2026-12-28
-row_count: 180
+last_updated: 2026-12-29
+row_count: 183
 ---
 
 # BTC outlook history (Casper)
@@ -190,3 +190,6 @@ Append-only. Newest entries at bottom.
 | 2026-12-28 | months | ↑ | 4 | The analyst says historic weekly bottom signals mean the low is very close and a surprise upside move is possible this week, but expects rejection around $55K–$58K to form a bull trap before one la... | AGsW11iBo7g | /Users/mmm2/brain/channels/casper/briefs/2026-12-28_AGsW11iBo7g.md |
 | 2026-12-28 | weeks | ↑ | 3 | The analyst says historic weekly bottom signals mean the low is very close and a surprise upside move is possible this week, but expects rejection around $55K–$58K to form a bull trap before one la... | AGsW11iBo7g | /Users/mmm2/brain/channels/casper/briefs/2026-12-28_AGsW11iBo7g.md |
 | 2026-12-28 | days | → | 2 | The analyst says historic weekly bottom signals mean the low is very close and a surprise upside move is possible this week, but expects rejection around $55K–$58K to form a bull trap before one la... | AGsW11iBo7g | /Users/mmm2/brain/channels/casper/briefs/2026-12-28_AGsW11iBo7g.md |
+| 2026-12-28 | months | ↑ | 4 | The analyst says Bitcoin is in a bottom zone with a historic weekly bullish signal that could lift it to about $55K–$58K, but still expects a revisit of the low within an accumulation range before ... | MmI1BdMflro | /Users/mmm2/brain/channels/casper/briefs/2026-12-28_MmI1BdMflro.md |
+| 2026-12-28 | weeks | ↑ | 3 | The analyst says Bitcoin is in a bottom zone with a historic weekly bullish signal that could lift it to about $55K–$58K, but still expects a revisit of the low within an accumulation range before ... | MmI1BdMflro | /Users/mmm2/brain/channels/casper/briefs/2026-12-28_MmI1BdMflro.md |
+| 2026-12-28 | days | ↑ | 2 | The analyst says Bitcoin is in a bottom zone with a historic weekly bullish signal that could lift it to about $55K–$58K, but still expects a revisit of the low within an accumulation range before ... | MmI1BdMflro | /Users/mmm2/brain/channels/casper/briefs/2026-12-28_MmI1BdMflro.md |
